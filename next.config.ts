@@ -1,6 +1,28 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+    /* Security headers for every page */
+    async headers() {
+        return [
+            {
+                source: "/:path*",
+                headers: [
+                    // Stops other sites showing this site inside a frame (clickjacking)
+                    { key: "X-Frame-Options", value: "DENY" },
+                    // Stops browsers guessing file types
+                    { key: "X-Content-Type-Options", value: "nosniff" },
+                    // Shares only the domain (not full URLs) with other sites
+                    { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+                    // The site never needs camera, microphone or location
+                    {
+                        key: "Permissions-Policy",
+                        value: "camera=(), microphone=(), geolocation=()",
+                    },
+                ],
+            },
+        ];
+    },
+
     /* Send old Google results for removed services to live pages */
     async redirects() {
         return [

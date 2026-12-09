@@ -5,6 +5,7 @@ import "./globals.css";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import ScrollToTop from "@/components/common/ScrollToTop";
+import { Analytics } from "@vercel/analytics/next";
 
 const geistSans = Geist({
     variable: "--font-geist-sans",
@@ -99,6 +100,9 @@ export default function RootLayout({
         <Footer />
 
         <ScrollToTop />
+
+        {/* Privacy-friendly visitor stats (no cookies). View in Vercel -> Analytics */}
+        <Analytics />
         </body>
         </html>
     );

@@ -965,7 +965,15 @@ export default function ContactCTA() {
 
                                 <p className="text-center text-xs leading-5 text-gray-500">
                                     We'll review your enquiry and get back to you
-                                    as soon as possible.
+                                    as soon as possible. By submitting this form,
+                                    you agree to our{" "}
+                                    <a
+                                        href="/privacy-policy"
+                                        className="font-medium text-blue-700 underline hover:text-blue-800"
+                                    >
+                                        Privacy Policy
+                                    </a>
+                                    .
                                 </p>
 
                             </form>
