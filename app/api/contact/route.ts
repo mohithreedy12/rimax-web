@@ -1,6 +1,70 @@
 import { NextResponse } from "next/server";
 import { Resend } from "resend";
 
+/* ==================================================
+   LIMITS & ALLOWED VALUES
+================================================== */
+
+const MAX_LENGTHS = {
+    name: 100,
+    company: 150,
+    email: 254,
+    phone: 25,
+    country: 80,
+    service: 60,
+    otherService: 150,
+    message: 5000,
+};
+
+const ALLOWED_SERVICES = [
+    "Live Chat Support",
+    "Email Support",
+    "Customer Support",
+    "Business Operations Support",
+    "Social Media Management",
+    "Digital Marketing Support",
+    "Other",
+];
+
+const EMAIL_REGEX = /^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$/;
+const PHONE_REGEX = /^[+]?[0-9()\-\s]{7,20}$/;
+
+/* ==================================================
+   BASIC RATE LIMIT
+   Max 5 enquiries per IP address every 10 minutes.
+   Note: on Vercel this memory resets between server
+   instances, so it slows bots down rather than being a
+   hard guarantee. The honeypot below stops most bots.
+================================================== */
+
+const RATE_LIMIT = 5;
+const RATE_WINDOW_MS = 10 * 60 * 1000;
+const recentRequests = new Map<string, number[]>();
+
+const isRateLimited = (ip: string) => {
+    const now = Date.now();
+    const timestamps = (recentRequests.get(ip) ?? []).filter(
+        (time) => now - time < RATE_WINDOW_MS
+    );
+
+    timestamps.push(now);
+    recentRequests.set(ip, timestamps);
+
+    // Keep memory small: drop old entries once the map grows
+    if (recentRequests.size > 1000) {
+        for (const [key, times] of recentRequests) {
+            if (times.every((time) => now - time >= RATE_WINDOW_MS)) {
+                recentRequests.delete(key);
+            }
+        }
+    }
+
+    return timestamps.length > RATE_LIMIT;
+};
+
+const badRequest = (message = "Please complete all required fields.") =>
+    NextResponse.json({ success: false, message }, { status: 400 });
+
 export async function POST(request: Request) {
     try {
         const apiKey = process.env.RESEND_API_KEY;
@@ -14,9 +78,48 @@ export async function POST(request: Request) {
             );
         }
 
-        const resend = new Resend(apiKey);
+        const ip =
+            request.headers.get("x-forwarded-for")?.split(",")[0].trim() ||
+            request.headers.get("x-real-ip") ||
+            "unknown";
 
-        const body = await request.json();
+        if (isRateLimited(ip)) {
+            return NextResponse.json(
+                {
+                    success: false,
+                    message: "Too many enquiries. Please try again in a few minutes.",
+                },
+                { status: 429 }
+            );
+        }
+
+        let body: Record<string, unknown>;
+
+        try {
+            body = await request.json();
+        } catch {
+            return badRequest("Invalid request.");
+        }
+
+        if (!body || typeof body !== "object") {
+            return badRequest("Invalid request.");
+        }
+
+        // Honeypot: a hidden field real visitors never see or fill in.
+        // Bots usually fill every field. Pretend success so they move on.
+        if (typeof body.rmx_hp === "string" && body.rmx_hp.trim() !== "") {
+            console.warn("Contact form: honeypot triggered, enquiry ignored", {
+                ip,
+                email: typeof body.email === "string" ? body.email : "",
+            });
+
+            return NextResponse.json({
+                success: true,
+                message: "Your enquiry has been submitted successfully.",
+            });
+        }
+
+        const resend = new Resend(apiKey);
 
         const {
             name,
@@ -38,25 +141,39 @@ export async function POST(request: Request) {
             typeof country !== "string" ||
             typeof service !== "string" ||
             typeof message !== "string" ||
-            !name.trim() ||
-            !company.trim() ||
-            !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim()) ||
-            !phone.trim() ||
+            name.trim().length < 3 ||
+            company.trim().length < 2 ||
+            !EMAIL_REGEX.test(email.trim()) ||
+            !PHONE_REGEX.test(phone.trim()) ||
             !country.trim() ||
-            !service.trim() ||
+            !ALLOWED_SERVICES.includes(service) ||
             message.trim().length < 20 ||
             (service === "Other" &&
                 (typeof otherService !== "string" ||
-                    !otherService.trim()))
+                    otherService.trim().length < 3))
         ) {
-            return NextResponse.json(
-                {
-                    success: false,
-                    message: "Please complete all required fields.",
-                },
-                { status: 400 }
-            );
+            return badRequest();
         }
+
+        // Reject oversized values
+        const tooLong =
+            name.length > MAX_LENGTHS.name ||
+            company.length > MAX_LENGTHS.company ||
+            email.length > MAX_LENGTHS.email ||
+            phone.length > MAX_LENGTHS.phone ||
+            country.length > MAX_LENGTHS.country ||
+            service.length > MAX_LENGTHS.service ||
+            (typeof otherService === "string" &&
+                otherService.length > MAX_LENGTHS.otherService) ||
+            message.length > MAX_LENGTHS.message;
+
+        if (tooLong) {
+            return badRequest("One or more fields are too long.");
+        }
+
+        // Remove line breaks from values used in single-line places
+        const singleLine = (value: string) =>
+            value.replace(/[\r\n\t]+/g, " ").trim();
 
         // Escape submitted values before inserting them into HTML
         const escapeHtml = (value: string) =>
@@ -87,9 +204,9 @@ export async function POST(request: Request) {
 
             to: ["contact@rimaxtech.com"],
 
-            replyTo: email.trim(),
+            replyTo: singleLine(email),
 
-            subject: `New Website Enquiry - ${company.trim()}`,
+            subject: `New Website Enquiry - ${singleLine(company)}`,
 
             html: `
                 <div style="font-family:Arial,sans-serif;max-width:650px;margin:auto;color:#1e293b;">

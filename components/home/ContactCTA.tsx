@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import toast, { Toaster } from "react-hot-toast";
 import {
     Mail,
@@ -232,6 +232,49 @@ const countries = [
 ];
 
 /* ==================================================
+   COUNTRY SEARCH ALIASES
+   Lets visitors find a country by its common
+   short name (e.g. "USA" -> United States).
+================================================== */
+
+const countryAliases: Record<string, string[]> = {
+    "United States": ["usa", "us", "u.s.", "u.s.a.", "america", "united states of america"],
+    "United Kingdom": ["uk", "u.k.", "britain", "great britain", "england", "scotland", "wales", "northern ireland"],
+    "United Arab Emirates": ["uae", "u.a.e.", "emirates", "dubai", "abu dhabi"],
+    "Netherlands": ["holland", "the netherlands", "nl"],
+    "Australia": ["aus", "au"],
+    "Saudi Arabia": ["ksa"],
+    "South Korea": ["korea"],
+    "Czechia": ["czech republic"],
+    "Turkey": ["turkiye", "türkiye"],
+    "Côte d'Ivoire": ["ivory coast", "cote d'ivoire"],
+    "Eswatini": ["swaziland"],
+    "Myanmar": ["burma"],
+    "Cabo Verde": ["cape verde"],
+    "Timor-Leste": ["east timor"],
+    "North Macedonia": ["macedonia"],
+    "Democratic Republic of the Congo": ["drc", "dr congo"],
+    "Vatican City": ["holy see"],
+    "New Zealand": ["nz"],
+};
+
+const matchesCountry = (country: string, rawSearch: string) => {
+    const search = rawSearch.trim().toLowerCase();
+
+    if (!search) {
+        return true;
+    }
+
+    if (country.toLowerCase().includes(search)) {
+        return true;
+    }
+
+    return (countryAliases[country] ?? []).some(
+        (alias) => alias === search || (search.length > 2 && alias.startsWith(search))
+    );
+};
+
+/* ==================================================
    TYPES
 ================================================== */
 
@@ -244,6 +287,7 @@ type FormData = {
     service: string;
     otherService: string;
     message: string;
+    rmx_hp: string; // honeypot - hidden from real visitors
 };
 
 type Errors = Partial<Record<keyof FormData, string>>;
@@ -257,6 +301,7 @@ const initialForm: FormData = {
     service: "",
     otherService: "",
     message: "",
+    rmx_hp: "",
 };
 
 /* ==================================================
@@ -270,6 +315,42 @@ export default function ContactCTA() {
 
     const [countrySearch, setCountrySearch] = useState("");
     const [countryOpen, setCountryOpen] = useState(false);
+
+    const countryRef = useRef<HTMLDivElement>(null);
+    const countrySearchRef = useRef<HTMLInputElement>(null);
+
+    /* Close the country dropdown on outside click or Escape,
+       and put the cursor in the search box when it opens. */
+    useEffect(() => {
+        if (!countryOpen) {
+            return;
+        }
+
+        countrySearchRef.current?.focus();
+
+        const handleClickOutside = (event: MouseEvent) => {
+            if (
+                countryRef.current &&
+                !countryRef.current.contains(event.target as Node)
+            ) {
+                setCountryOpen(false);
+            }
+        };
+
+        const handleEscape = (event: KeyboardEvent) => {
+            if (event.key === "Escape") {
+                setCountryOpen(false);
+            }
+        };
+
+        document.addEventListener("mousedown", handleClickOutside);
+        document.addEventListener("keydown", handleEscape);
+
+        return () => {
+            document.removeEventListener("mousedown", handleClickOutside);
+            document.removeEventListener("keydown", handleEscape);
+        };
+    }, [countryOpen]);
 
     const emailRegex =
         /^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$/;
@@ -420,13 +501,41 @@ export default function ContactCTA() {
                 : "border-gray-300 focus:border-blue-600"
         }`;
 
-    const filteredCountries = countries.filter((country) =>
-        country.toLowerCase().includes(countrySearch.toLowerCase())
-    );
+    /* Best matches first: exact short name (USA, UK, UAE),
+       then names that start with the search, then the rest. */
+    const countryRank = (country: string) => {
+        const search = countrySearch.trim().toLowerCase();
+
+        if ((countryAliases[country] ?? []).includes(search)) {
+            return 0;
+        }
+
+        if (country.toLowerCase().startsWith(search)) {
+            return 1;
+        }
+
+        return 2;
+    };
+
+    const filteredCountries = countries
+        .filter((country) => matchesCountry(country, countrySearch))
+        .sort((a, b) => countryRank(a) - countryRank(b));
+
+    /* Accessibility props shared by every required field */
+    const fieldA11y = (field: keyof Errors) => ({
+        required: true,
+        "aria-required": true,
+        "aria-invalid": Boolean(errors[field]),
+        "aria-describedby": errors[field] ? `${field}-error` : undefined,
+    });
 
     return (
         <>
-            <Toaster position="top-right" />
+            {/* Toasts sit below the sticky navbar so they never cover it */}
+            <Toaster
+                position="top-center"
+                containerStyle={{ top: 96 }}
+            />
 
             <section
                 id="contact"
@@ -479,6 +588,31 @@ export default function ContactCTA() {
                                 noValidate
                             >
 
+                                {/* HONEYPOT - hidden spam trap. Real visitors never see
+                                    this field; bots that fill it in are ignored. */}
+
+                                <div
+                                    aria-hidden="true"
+                                    style={{
+                                        position: "absolute",
+                                        left: "-10000px",
+                                        width: "1px",
+                                        height: "1px",
+                                        overflow: "hidden",
+                                    }}
+                                >
+                                    <label htmlFor="rmx_hp">Leave this field empty</label>
+                                    <input
+                                        id="rmx_hp"
+                                        type="text"
+                                        name="rmx_hp"
+                                        tabIndex={-1}
+                                        autoComplete="off"
+                                        value={formData.rmx_hp}
+                                        onChange={handleChange}
+                                    />
+                                </div>
+
                                 {/* NAME + COMPANY */}
 
                                 <div className="grid gap-5 sm:grid-cols-2">
@@ -500,10 +634,11 @@ export default function ContactCTA() {
                                             value={formData.name}
                                             onChange={handleChange}
                                             className={inputClass("name")}
+                                            {...fieldA11y("name")}
                                         />
 
                                         {errors.name && (
-                                            <p className="mt-1 text-sm text-red-600">
+                                            <p id="name-error" className="mt-1 text-sm text-red-600">
                                                 {errors.name}
                                             </p>
                                         )}
@@ -526,10 +661,11 @@ export default function ContactCTA() {
                                             value={formData.company}
                                             onChange={handleChange}
                                             className={inputClass("company")}
+                                            {...fieldA11y("company")}
                                         />
 
                                         {errors.company && (
-                                            <p className="mt-1 text-sm text-red-600">
+                                            <p id="company-error" className="mt-1 text-sm text-red-600">
                                                 {errors.company}
                                             </p>
                                         )}
@@ -558,10 +694,11 @@ export default function ContactCTA() {
                                             value={formData.email}
                                             onChange={handleChange}
                                             className={inputClass("email")}
+                                            {...fieldA11y("email")}
                                         />
 
                                         {errors.email && (
-                                            <p className="mt-1 text-sm text-red-600">
+                                            <p id="email-error" className="mt-1 text-sm text-red-600">
                                                 {errors.email}
                                             </p>
                                         )}
@@ -584,10 +721,11 @@ export default function ContactCTA() {
                                             value={formData.phone}
                                             onChange={handleChange}
                                             className={inputClass("phone")}
+                                            {...fieldA11y("phone")}
                                         />
 
                                         {errors.phone && (
-                                            <p className="mt-1 text-sm text-red-600">
+                                            <p id="phone-error" className="mt-1 text-sm text-red-600">
                                                 {errors.phone}
                                             </p>
                                         )}
@@ -601,13 +739,18 @@ export default function ContactCTA() {
 
                                     {/* COUNTRY */}
 
-                                    <div className="relative">
+                                    <div className="relative" ref={countryRef}>
 
-                                        <label className="mb-2 block text-sm font-semibold text-gray-700">
+                                        <label
+                                            id="country-label"
+                                            htmlFor="country"
+                                            className="mb-2 block text-sm font-semibold text-gray-700"
+                                        >
                                             Country *
                                         </label>
 
                                         <button
+                                            id="country"
                                             type="button"
                                             onClick={() => {
                                                 setCountryOpen(!countryOpen);
@@ -616,6 +759,10 @@ export default function ContactCTA() {
                                             className={`${inputClass("country")} flex items-center justify-between text-left`}
                                             aria-expanded={countryOpen}
                                             aria-haspopup="listbox"
+                                            aria-labelledby="country-label country"
+                                            aria-required="true"
+                                            aria-invalid={Boolean(errors.country)}
+                                            aria-describedby={errors.country ? "country-error" : undefined}
                                         >
                       <span
                           className={
@@ -644,7 +791,9 @@ export default function ContactCTA() {
                                                     />
 
                                                     <input
+                                                        ref={countrySearchRef}
                                                         type="text"
+                                                        aria-label="Search country"
                                                         value={countrySearch}
                                                         onChange={(e) =>
                                                             setCountrySearch(e.target.value)
@@ -699,7 +848,7 @@ export default function ContactCTA() {
                                         )}
 
                                         {errors.country && (
-                                            <p className="mt-1 text-sm text-red-600">
+                                            <p id="country-error" className="mt-1 text-sm text-red-600">
                                                 {errors.country}
                                             </p>
                                         )}
@@ -721,6 +870,7 @@ export default function ContactCTA() {
                                             value={formData.service}
                                             onChange={handleChange}
                                             className={inputClass("service")}
+                                            {...fieldA11y("service")}
                                         >
                                             <option value="">
                                                 Select service
@@ -737,7 +887,7 @@ export default function ContactCTA() {
                                         </select>
 
                                         {errors.service && (
-                                            <p className="mt-1 text-sm text-red-600">
+                                            <p id="service-error" className="mt-1 text-sm text-red-600">
                                                 {errors.service}
                                             </p>
                                         )}
@@ -764,10 +914,11 @@ export default function ContactCTA() {
                                             value={formData.otherService}
                                             onChange={handleChange}
                                             className={inputClass("otherService")}
+                                            {...fieldA11y("otherService")}
                                         />
 
                                         {errors.otherService && (
-                                            <p className="mt-1 text-sm text-red-600">
+                                            <p id="otherService-error" className="mt-1 text-sm text-red-600">
                                                 {errors.otherService}
                                             </p>
                                         )}
@@ -792,10 +943,11 @@ export default function ContactCTA() {
                                         value={formData.message}
                                         onChange={handleChange}
                                         className={`${inputClass("message")} resize-y`}
+                                        {...fieldA11y("message")}
                                     />
 
                                     {errors.message && (
-                                        <p className="mt-1 text-sm text-red-600">
+                                        <p id="message-error" className="mt-1 text-sm text-red-600">
                                             {errors.message}
                                         </p>
                                     )}
@@ -932,7 +1084,7 @@ export default function ContactCTA() {
                                         </h4>
 
                                         <p className="mt-1 text-gray-700">
-                                            Monday – Friday
+                                            Monday – Friday, 7 AM – 5 PM (EST)
                                         </p>
 
                                         <p className="mt-1 text-sm text-gray-500">

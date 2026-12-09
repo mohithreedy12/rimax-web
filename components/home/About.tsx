@@ -1,5 +1,3 @@
-import Image from "next/image";
-
 import {
     CheckCircle2,
     ChevronDown,
@@ -14,9 +12,9 @@ import {
 
 const faqs = [
     {
-        question: "Who founded RiMax Technologies?",
+        question: "How did RiMax Technologies start?",
         answer:
-            "RiMax Technologies was founded by Veera (Founder) and Harshavardhan Reddy (Co-Founder) with a shared vision of helping businesses grow through reliable operational support and effective digital solutions.",
+            "RiMax started after seeing how many growing brands struggled to manage customer support, daily operations, and marketing at the same time. We set out to be a reliable partner that takes on these responsibilities, so businesses can focus on growth.",
     },
     {
         question: "Why was RiMax established?",
@@ -97,27 +95,6 @@ const values = [
 ];
 
 /* ==================================
-   FOUNDERS DATA
-================================== */
-
-const founders = [
-    {
-        name: "Veera",
-        role: "Founder",
-        image: "/images/veera.jpg",
-        description:
-            "Committed to helping growing businesses simplify operations and reach their maximum potential.",
-    },
-    {
-        name: "Harshavardhan Reddy",
-        role: "Co-Founder",
-        image: "/images/harsha.png",
-        description:
-            "Focused on building reliable services and effective digital solutions for growing businesses.",
-    },
-];
-
-/* ==================================
    ABOUT COMPONENT
 ================================== */
 
@@ -155,7 +132,7 @@ export default function About() {
                 </div>
 
                 {/* ==================================
-                    OUR STORY + FOUNDERS
+                    OUR STORY + SUPPORT ILLUSTRATION
                 ================================== */}
 
                 <div className="mb-16 grid items-start gap-10 lg:grid-cols-2 lg:gap-14">
@@ -176,9 +153,8 @@ export default function About() {
                         </h3>
 
                         <p className="mb-4 leading-8 text-gray-600">
-                            RiMax Technologies was founded by Mohith Reddy
-                            and Harshavardhan Reddy with a shared vision
-                            of helping businesses grow through reliable
+                            RiMax Technologies was founded with a shared
+                            vision of helping businesses grow through reliable
                             operational support and effective digital solutions.
                         </p>
 
@@ -198,81 +174,92 @@ export default function About() {
 
                     </div>
 
-                    {/* RIGHT COLUMN - FOUNDERS */}
+                    {/* RIGHT COLUMN - SUPPORT ILLUSTRATION */}
 
-                    <div>
+                    <figure className="mx-auto w-full max-w-lg">
 
-                        <div className="mb-7 text-center">
+                        <svg
+                            viewBox="0 0 480 400"
+                            className="h-auto w-full drop-shadow-md"
+                            fontFamily="Arial, sans-serif"
+                            role="img"
+                            aria-label="Illustration of a customer support chat on a laptop, with headset, email, resolved and rating badges"
+                        >
+                            {/* background */}
+                            <defs>
+                                <clipPath id="about-illustration-bg">
+                                    <rect x="0" y="0" width="480" height="400" rx="28"/>
+                                </clipPath>
+                            </defs>
+                            <g clipPath="url(#about-illustration-bg)">
+                                <rect x="0" y="0" width="480" height="400" fill="#eff6ff"/>
+                                <circle cx="400" cy="70" r="90" fill="#dbeafe"/>
+                                <circle cx="60" cy="350" r="70" fill="#dbeafe"/>
+                            </g>
 
-                            <p className="mb-3 font-semibold uppercase tracking-widest text-blue-700">
-                                The People Behind RiMax
-                            </p>
+                            {/* laptop */}
+                            <rect x="110" y="110" width="260" height="170" rx="12" fill="#1e3a8a"/>
+                            <rect x="120" y="120" width="240" height="150" rx="6" fill="#ffffff"/>
+                            <path d="M90 280 h300 l-18 22 h-264 z" fill="#1e40af"/>
+                            <rect x="215" y="282" width="50" height="6" rx="3" fill="#93c5fd"/>
 
-                            <h3 className="text-3xl font-bold text-gray-900">
-                                Meet Our{" "}
-                                <span className="text-blue-700">
-                                    Founders
-                                </span>
-                            </h3>
+                            {/* chat window header */}
+                            <rect x="120" y="120" width="240" height="26" rx="6" fill="#1d4ed8"/>
+                            <rect x="120" y="134" width="240" height="12" fill="#1d4ed8"/>
+                            <circle cx="136" cy="133" r="4" fill="#93c5fd"/>
+                            <rect x="146" y="129" width="60" height="8" rx="4" fill="#bfdbfe"/>
+                            <circle cx="346" cy="133" r="4" fill="#22c55e"/>
 
-                            <p className="mx-auto mt-3 max-w-md text-sm leading-6 text-gray-600">
-                                United by a shared vision to help businesses
-                                grow through dependable support and
-                                meaningful partnerships.
-                            </p>
+                            {/* customer message */}
+                            <rect x="134" y="158" width="130" height="28" rx="10" fill="#f1f5f9"/>
+                            <rect x="144" y="166" width="100" height="5" rx="2.5" fill="#94a3b8"/>
+                            <rect x="144" y="175" width="70" height="5" rx="2.5" fill="#94a3b8"/>
 
-                        </div>
+                            {/* agent reply */}
+                            <rect x="210" y="196" width="136" height="28" rx="10" fill="#1d4ed8"/>
+                            <rect x="220" y="204" width="110" height="5" rx="2.5" fill="#bfdbfe"/>
+                            <rect x="220" y="213" width="80" height="5" rx="2.5" fill="#bfdbfe"/>
 
-                        {/* FOUNDER CARDS */}
+                            {/* typing indicator */}
+                            <rect x="134" y="234" width="50" height="22" rx="10" fill="#f1f5f9"/>
+                            <circle cx="148" cy="245" r="3" fill="#64748b"/>
+                            <circle cx="159" cy="245" r="3" fill="#94a3b8"/>
+                            <circle cx="170" cy="245" r="3" fill="#cbd5e1"/>
 
-                        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
+                            {/* headset badge */}
+                            <circle cx="98" cy="118" r="38" fill="#ffffff" stroke="#bfdbfe" strokeWidth="2"/>
+                            <path d="M78 122 v-6 a20 20 0 0 1 40 0 v6" fill="none" stroke="#1d4ed8" strokeWidth="5" strokeLinecap="round"/>
+                            <rect x="72" y="116" width="11" height="18" rx="4" fill="#1d4ed8"/>
+                            <rect x="113" y="116" width="11" height="18" rx="4" fill="#1d4ed8"/>
+                            <path d="M118 134 q0 10 -14 10 h-6" fill="none" stroke="#1d4ed8" strokeWidth="3" strokeLinecap="round"/>
+                            <circle cx="96" cy="144" r="4" fill="#f97316"/>
 
-                            {founders.map((founder) => (
+                            {/* email badge */}
+                            <rect x="352" y="64" width="78" height="56" rx="14" fill="#ffffff" stroke="#bfdbfe" strokeWidth="2"/>
+                            <rect x="368" y="78" width="46" height="30" rx="4" fill="#ffedd5" stroke="#f97316" strokeWidth="2.5"/>
+                            <path d="M368 80 l23 16 l23 -16" fill="none" stroke="#f97316" strokeWidth="2.5" strokeLinejoin="round"/>
 
-                                <div
-                                    key={founder.name}
-                                    className="overflow-hidden rounded-2xl border border-gray-100 bg-white shadow-md transition-all duration-300 hover:-translate-y-1 hover:shadow-xl"
-                                >
+                            {/* rating badge */}
+                            <rect x="330" y="300" width="120" height="48" rx="14" fill="#ffffff" stroke="#bfdbfe" strokeWidth="2"/>
+                            <g fill="#f97316">
+                                <path d="M350 314 l3.5 7 7.5 1 -5.5 5.2 1.3 7.6 -6.8 -3.6 -6.8 3.6 1.3 -7.6 -5.5 -5.2 7.5 -1 z"/>
+                                <path d="M373 314 l3.5 7 7.5 1 -5.5 5.2 1.3 7.6 -6.8 -3.6 -6.8 3.6 1.3 -7.6 -5.5 -5.2 7.5 -1 z"/>
+                                <path d="M396 314 l3.5 7 7.5 1 -5.5 5.2 1.3 7.6 -6.8 -3.6 -6.8 3.6 1.3 -7.6 -5.5 -5.2 7.5 -1 z"/>
+                                <path d="M419 314 l3.5 7 7.5 1 -5.5 5.2 1.3 7.6 -6.8 -3.6 -6.8 3.6 1.3 -7.6 -5.5 -5.2 7.5 -1 z"/>
+                            </g>
 
-                                    {/* FOUNDER IMAGE */}
+                            {/* resolved badge */}
+                            <rect x="40" y="300" width="128" height="48" rx="14" fill="#ffffff" stroke="#bfdbfe" strokeWidth="2"/>
+                            <circle cx="66" cy="324" r="13" fill="#dcfce7"/>
+                            <path d="M59 324 l5 5 l9 -10" fill="none" stroke="#16a34a" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"/>
+                            <text x="86" y="329" fontSize="14" fontWeight="700" fill="#1e3a8a">Resolved</text>
+                        </svg>
 
-                                    <div className="relative h-64 w-full bg-gray-100">
+                        <figcaption className="mt-4 text-center text-sm font-semibold uppercase tracking-widest text-blue-700">
+                            Your Brand&apos;s Support Team
+                        </figcaption>
 
-                                        <Image
-                                            src={founder.image}
-                                            alt={`${founder.name} - ${founder.role} of RiMax Technologies`}
-                                            fill
-                                            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 300px"
-                                            className="object-cover object-top"
-                                        />
-
-                                    </div>
-
-                                    {/* FOUNDER DETAILS */}
-
-                                    <div className="p-5 text-center">
-
-                                        <h4 className="text-lg font-bold text-gray-900">
-                                            {founder.name}
-                                        </h4>
-
-                                        <p className="mt-1 font-semibold text-blue-700">
-                                            {founder.role}
-                                        </p>
-
-                                        <p className="mt-3 text-sm leading-6 text-gray-600">
-                                            {founder.description}
-                                        </p>
-
-                                    </div>
-
-                                </div>
-
-                            ))}
-
-                        </div>
-
-                    </div>
+                    </figure>
 
                 </div>
 

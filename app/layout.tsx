@@ -16,33 +16,66 @@ const geistMono = Geist_Mono({
     subsets: ["latin"],
 });
 
+/* The live site redirects rimaxtech.com -> www.rimaxtech.com,
+   so all absolute URLs use the www address. */
+const SITE_URL = "https://www.rimaxtech.com";
+
 export const metadata: Metadata = {
+    metadataBase: new URL(SITE_URL),
+
     title: {
-        default: "RiMax Technologies",
+        default: "RiMax Technologies | Customer Support & Business Solutions",
         template: "%s | RiMax Technologies",
     },
+
     description:
-        "RiMax Technologies provides professional customer support, live chat support, email support, technical support, dedicated teams, AI automation, and scalable technology solutions worldwide.",
+        "RiMax Technologies helps businesses grow through professional live chat support, email support, customer support, business operations support, social media management, and digital marketing support.",
+
     keywords: [
+        "RiMax Technologies",
         "Customer Support",
         "Live Chat Support",
         "Email Support",
-        "Technical Support",
-        "Dedicated Teams",
-        "AI Automation",
+        "Business Operations Support",
+        "Social Media Management",
+        "Digital Marketing Support",
+        "Customer Service Outsourcing",
         "Business Process Outsourcing",
-        "BPO",
-        "RiMax Technologies",
+        "BPO Services",
+        "E-commerce Customer Support",
+        "D2C Customer Support",
+        "Business Support Services",
     ],
+
     authors: [
         {
             name: "RiMax Technologies",
         },
     ],
+
     creator: "RiMax Technologies",
     publisher: "RiMax Technologies",
+
     icons: {
         icon: "/favicon.ico",
+    },
+
+    openGraph: {
+        title: "RiMax Technologies | Customer Support & Business Solutions",
+        description:
+            "Helping businesses grow through dependable customer support, business operations, social media management, and digital marketing support.",
+        url: SITE_URL,
+        siteName: "RiMax Technologies",
+        locale: "en_US",
+        type: "website",
+        /* The preview image comes automatically from app/opengraph-image.tsx */
+    },
+
+    twitter: {
+        card: "summary_large_image",
+        title: "RiMax Technologies | Customer Support & Business Solutions",
+        description:
+            "Professional customer support, business operations, social media management, and digital marketing support for growing businesses.",
     },
 };
 

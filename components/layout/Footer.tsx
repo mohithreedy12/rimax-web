@@ -42,7 +42,7 @@ const services = [
     },
     {
         label: "Business Operations Support",
-        href: "/services/business-operations-support",
+        href: "/services/business-operations",
     },
     {
         label: "Social Media Management",
@@ -50,7 +50,7 @@ const services = [
     },
     {
         label: "Digital Marketing Support",
-        href: "/services/digital-marketing-support",
+        href: "/services/digital-marketing",
     },
 ];
 
