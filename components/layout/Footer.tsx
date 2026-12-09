@@ -229,10 +229,25 @@ export default function Footer() {
 
                 <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-6 py-6 text-center md:flex-row md:text-left">
 
-                    <p className="text-sm text-gray-400">
-                        © {new Date().getFullYear()} RiMax Technologies.
-                        All Rights Reserved.
-                    </p>
+                    <div className="flex flex-col items-center gap-2 text-sm text-gray-400 md:flex-row md:gap-4">
+
+                        <p>
+                            © {new Date().getFullYear()} RiMax Technologies.
+                            All Rights Reserved.
+                        </p>
+
+                        <span className="hidden text-slate-700 md:inline" aria-hidden="true">
+                            |
+                        </span>
+
+                        <Link
+                            href="/privacy-policy"
+                            className="transition hover:text-white hover:underline"
+                        >
+                            Privacy Policy
+                        </Link>
+
+                    </div>
 
                     <p className="text-sm text-gray-400">
                         Designed with ❤️ by RiMax Technologies
