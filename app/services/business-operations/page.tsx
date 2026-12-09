@@ -1,3 +1,6 @@
+import { pageMetadata, serviceSeo } from "@/lib/seo";
+export const metadata = pageMetadata(serviceSeo.businessOperations);
+
 import Link from "next/link";
 import {
     BriefcaseBusiness,
@@ -226,7 +229,7 @@ function SectionHeading({
 
 export default function BusinessOperationsPage() {
     return (
-        <main className="overflow-hidden bg-white">
+        <div className="overflow-hidden bg-white">
 
             {/* ==================================
                 HERO
@@ -740,6 +743,6 @@ export default function BusinessOperationsPage() {
                 </div>
             </section>
 
-        </main>
+        </div>
     );
 }

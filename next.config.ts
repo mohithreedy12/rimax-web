@@ -19,6 +19,18 @@ const nextConfig: NextConfig = {
                 destination: "/services/customer-support",
                 permanent: true,
             },
+
+            /* Old footer links that used to 404 */
+            {
+                source: "/services/business-operations-support",
+                destination: "/services/business-operations",
+                permanent: true,
+            },
+            {
+                source: "/services/digital-marketing-support",
+                destination: "/services/digital-marketing",
+                permanent: true,
+            },
         ];
     },
 };

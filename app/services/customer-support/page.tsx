@@ -1,3 +1,6 @@
+import { pageMetadata, serviceSeo } from "@/lib/seo";
+export const metadata = pageMetadata(serviceSeo.customerSupport);
+
 import Link from "next/link";
 import {
     Headphones,
@@ -224,7 +227,7 @@ function SectionHeading({
 
 export default function CustomerSupportPage() {
     return (
-        <main className="overflow-hidden bg-white">
+        <div className="overflow-hidden bg-white">
 
             {/* ==================================
                 HERO
@@ -704,6 +707,6 @@ export default function CustomerSupportPage() {
                 </div>
             </section>
 
-        </main>
+        </div>
     );
 }

@@ -1,3 +1,6 @@
+import { pageMetadata, serviceSeo } from "@/lib/seo";
+export const metadata = pageMetadata(serviceSeo.emailSupport);
+
 import Link from "next/link";
 
 import {
@@ -229,7 +232,7 @@ function SectionHeading({
 
 export default function EmailSupportPage() {
     return (
-        <main className="overflow-hidden bg-white">
+        <div className="overflow-hidden bg-white">
 
             {/* ==================================
                 HERO
@@ -709,6 +712,6 @@ export default function EmailSupportPage() {
 
             </section>
 
-        </main>
+        </div>
     );
 }
