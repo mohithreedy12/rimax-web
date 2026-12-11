@@ -1,5 +1,8 @@
+"use client";
+
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import {
     Mail,
     MapPin,
@@ -12,15 +15,16 @@ import {
 
 const quickLinks = [
     { label: "Home", href: "/" },
-    { label: "About", href: "/#about" },
-    { label: "Services", href: "/#services" },
+    { label: "About", href: "/about" },
+    { label: "Services", href: "/services" },
 
     // Temporarily hidden until RiMax expands
-    // { label: "Industries", href: "/#industries" },
+    // { label: "Industries", href: "/industries" },
 
-    { label: "Why RiMax", href: "/#why-rimax" },
-    { label: "Our Process", href: "/#process" },
-    { label: "Contact", href: "/#contact" },
+    /* These two sections now live on the About page */
+    { label: "Why RiMax", href: "/about#why-rimax" },
+    { label: "Our Process", href: "/about#process" },
+    { label: "Contact", href: "/contact" },
 ];
 
 /* ==========================================
@@ -59,6 +63,16 @@ const services = [
 ========================================== */
 
 export default function Footer() {
+    const pathname = usePathname();
+
+    /* Clicking a link to the page you're already on scrolls back to the top
+       (same behaviour as the navbar) */
+    const scrollTopIfSamePage = (href: string) => {
+        if (pathname === href) {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+    };
+
     return (
         <footer className="bg-slate-950 text-white">
 
@@ -70,25 +84,23 @@ export default function Footer() {
 
                 <div className="lg:col-span-2">
 
-                    <Link href="/" className="inline-block">
+                    <Link href="/" onClick={() => scrollTopIfSamePage("/")} className="inline-block" aria-label="RiMax home">
 
                         <Image
-                            src="/logos/rimax-logo-v2.png"
-                            alt="RiMax Technologies"
-                            width={180}
-                            height={70}
-                            className="mb-6 rounded-xl bg-white p-3"
+                            src="/logos/rimax-logo-dark.svg"
+                            alt="RiMax"
+                            width={141}
+                            height={56}
+                            unoptimized
+                            className="mb-5 h-11 w-auto"
                         />
 
                     </Link>
 
-                    <p className="mb-8 max-w-md text-sm leading-8 text-gray-400">
-                        RiMax Technologies provides flexible business
-                        support solutions, including customer service,
-                        live chat, email support, business operations,
-                        social media management, and digital marketing
-                        support. We help businesses streamline daily
-                        operations and strengthen customer experiences.
+                    {/* One short line - the full story is on the About page */}
+                    <p className="mb-8 max-w-sm text-sm leading-7 text-gray-400">
+                        Customer support, operations and marketing teams
+                        for growing businesses.
                     </p>
 
                     {/* CONTACT DETAILS */}
@@ -143,6 +155,7 @@ export default function Footer() {
 
                                 <Link
                                     href={link.href}
+                                    onClick={() => scrollTopIfSamePage(link.href)}
                                     className="group flex items-center gap-2 text-sm text-gray-400 transition hover:text-white"
                                 >
 
@@ -177,6 +190,7 @@ export default function Footer() {
 
                                 <Link
                                     href={service.href}
+                                    onClick={() => scrollTopIfSamePage(service.href)}
                                     className="group flex items-start gap-2 text-sm text-gray-400 transition hover:text-white"
                                 >
 
@@ -242,6 +256,7 @@ export default function Footer() {
 
                         <Link
                             href="/privacy-policy"
+                            onClick={() => scrollTopIfSamePage("/privacy-policy")}
                             className="transition hover:text-white hover:underline"
                         >
                             Privacy Policy

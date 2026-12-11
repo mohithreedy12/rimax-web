@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
+  --background: #e9eef5; /* soft blue-grey, easier on the eyes than white */
   --foreground: #171717;
 }
 
@@ -30,6 +30,34 @@ body {
   /* Prevent Safari from automatically changing text colors */
   -webkit-text-size-adjust: 100%;
   text-rendering: optimizeLegibility;
+}
+
+
+/* =====================================================
+   LIGHT MODE BACKGROUNDS
+   No pure white anywhere: a soft blue-grey page, slightly
+   lighter off-white cards, and a faint dot grid with soft
+   blue/orange glows (the logo colours) on the home hero.
+   Only applies in light mode; dark mode is below.
+===================================================== */
+html:not(.dark) .bg-white {
+  background-color: #f7f9fc; /* cards, top bar, buttons: off-white */
+}
+html:not(.dark) section.bg-white {
+  background-color: #e9eef5;
+}
+html:not(.dark) section.bg-gray-50,
+html:not(.dark) section.bg-\[\#f8fafc\] {
+  background-color: #dfe6ef;
+}
+html:not(.dark) #home {
+  background-color: #e6ecf6;
+  background-image:
+          radial-gradient(circle at 1px 1px, rgba(30, 58, 138, 0.12) 1px, transparent 0),
+          radial-gradient(900px 520px at 88% 8%, rgba(56, 189, 248, 0.2), transparent 60%),
+          radial-gradient(700px 480px at 4% 96%, rgba(249, 115, 22, 0.12), transparent 60%),
+          linear-gradient(180deg, #e3eaf7 0%, #e9eef5 100%);
+  background-size: 26px 26px, auto, auto, auto;
 }
 
 /* =====================================================
