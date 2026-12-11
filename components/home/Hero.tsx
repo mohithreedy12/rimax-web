@@ -1,4 +1,12 @@
+import { CheckCircle2 } from "lucide-react";
 import HeroIllustration from "./HeroIllustration";
+
+/* Short, honest facts shown under the buttons */
+const quickFacts = [
+    "Free consultation",
+    "Works inside your tools",
+    "Mon–Fri, 7 AM–5 PM (EST)",
+];
 
 export default function Hero() {
     return (
@@ -19,24 +27,23 @@ export default function Hero() {
                 {/* Left Side */}
                 <div className="max-w-xl">
 
+                    {/* What we are, in a few words */}
                     <p className="mb-5 text-sm font-bold uppercase tracking-[4px] text-blue-700">
-                        Welcome to RiMax Technologies
+                        Outsourced support &amp; operations
                     </p>
 
-                    <h1 className="mb-8 text-4xl font-extrabold leading-[1.15] tracking-tight text-gray-900 sm:text-5xl lg:text-6xl">                        Your Operations.
-                        <br />
-                        Our Expertise.
-                        <br />
+                    {/* Says plainly what RiMax does and for whom */}
+                    <h1 className="mb-8 text-4xl font-extrabold leading-[1.15] tracking-tight text-gray-900 sm:text-5xl lg:text-6xl">
+                        Customer support &amp; operations teams{" "}
                         <span className="text-blue-700">
-                        Your Growth.
+                            for growing businesses.
                         </span>
                     </h1>
 
                     <p className="mb-10 text-lg leading-9 text-gray-600">
-                        Reliable customer support, business operations and
-                        digital marketing solutions that help your business
-                        deliver better customer experiences and grow with
-                        confidence.
+                        A dedicated RiMax team handles your customer chats,
+                        emails, orders and daily admin, so you can focus on
+                        growing your business.
                     </p>
 
                     <div className="flex flex-wrap gap-5">
@@ -58,6 +65,20 @@ export default function Hero() {
                         </a>
 
                     </div>
+
+                    {/* Quick facts */}
+                    <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-3 text-sm font-medium text-gray-600">
+                        {quickFacts.map((fact) => (
+                            <li key={fact} className="flex items-center gap-2">
+                                <CheckCircle2
+                                    size={18}
+                                    className="shrink-0 text-emerald-600"
+                                    aria-hidden="true"
+                                />
+                                {fact}
+                            </li>
+                        ))}
+                    </ul>
 
                 </div>
 

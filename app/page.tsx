@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 
 import Hero from "@/components/home/Hero";
 import Services from "@/components/home/Services";
+import HowWeStart from "@/components/home/HowWeStart";
 // import Industries from "@/components/home/Industries";
 import ContactCTA from "@/components/home/ContactCTA";
 
@@ -32,6 +33,9 @@ export default function Home() {
 
             {/* Services */}
             <Services />
+
+            {/* How we start - 3 simple steps */}
+            <HowWeStart />
 
             {/* Industries - Temporarily Hidden */}
             {/* <Industries /> */}
