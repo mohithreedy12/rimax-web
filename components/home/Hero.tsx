@@ -4,6 +4,7 @@ import HeroIllustration from "./HeroIllustration";
 /* Short, honest facts shown under the buttons */
 const quickFacts = [
     "Free consultation",
+    "Team size based on your needs",
     "Works inside your tools",
     "Mon–Fri, 7 AM–5 PM (EST)",
 ];
@@ -33,7 +34,7 @@ export default function Hero() {
                     </p>
 
                     {/* Says plainly what RiMax does and for whom */}
-                    <h1 className="mb-8 text-4xl font-extrabold leading-[1.15] tracking-tight text-gray-900 sm:text-5xl lg:text-6xl">
+                    <h1 className="mb-8 text-3xl font-extrabold leading-[1.15] tracking-tight text-gray-900 sm:text-5xl lg:text-6xl">
                         Customer support &amp; operations teams{" "}
                         <span className="text-blue-700">
                             for growing businesses.
