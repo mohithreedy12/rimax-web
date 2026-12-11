@@ -78,11 +78,13 @@ export default function Footer() {
 
             {/* MAIN FOOTER */}
 
-            <div className="mx-auto grid max-w-7xl gap-10 px-6 py-10 md:grid-cols-2 lg:grid-cols-12 lg:gap-8">
+            {/* Brand on the left, then Quick Links and Services with equal space
+                between them, so the footer looks balanced */}
+            <div className="mx-auto flex max-w-7xl flex-col gap-10 px-6 py-10 md:flex-row md:flex-wrap md:justify-between lg:flex-nowrap">
 
                 {/* COMPANY */}
 
-                <div className="md:col-span-2 lg:col-span-4">
+                <div className="md:w-full lg:w-auto lg:max-w-sm">
 
                     <Link href="/" onClick={() => scrollTopIfSamePage("/")} className="inline-block" aria-label="RiMax home">
 
@@ -92,7 +94,7 @@ export default function Footer() {
                             width={141}
                             height={56}
                             unoptimized
-                            className="mb-4 h-10 w-auto"
+                            className="mb-4 h-12 w-auto"
                         />
 
                     </Link>
@@ -142,13 +144,13 @@ export default function Footer() {
 
                 {/* QUICK LINKS */}
 
-                <div className="lg:col-span-3">
+                <div>
 
                     <h3 className="mb-4 text-base font-bold">
                         Quick Links
                     </h3>
 
-                    <ul className="grid grid-flow-col grid-cols-2 grid-rows-3 gap-x-6 gap-y-2.5">
+                    <ul className="grid grid-flow-col grid-cols-[auto_auto] grid-rows-3 gap-x-10 gap-y-2.5">
 
                         {quickLinks.map((link) => (
                             <li key={link.label}>
@@ -177,13 +179,13 @@ export default function Footer() {
 
                 {/* SERVICES */}
 
-                <div className="lg:col-span-5">
+                <div>
 
                     <h3 className="mb-4 text-base font-bold">
                         Our Services
                     </h3>
 
-                    <ul className="grid grid-flow-col grid-cols-2 grid-rows-3 gap-x-6 gap-y-2.5">
+                    <ul className="grid grid-flow-col grid-cols-[auto_auto] grid-rows-3 gap-x-10 gap-y-2.5">
 
                         {services.map((service) => (
                             <li key={service.label}>
@@ -264,9 +266,6 @@ export default function Footer() {
 
                     </div>
 
-                    <p className="text-sm text-gray-400">
-                        Designed with ❤️ by RiMax Technologies
-                    </p>
 
                 </div>
 
