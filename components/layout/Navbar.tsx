@@ -4,6 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { Menu, X } from "lucide-react";
+import ThemeToggle from "@/components/common/ThemeToggle";
 
 const menuItems = [
     { label: "Home", href: "/" },
@@ -29,20 +30,31 @@ export default function Navbar() {
 
                 <div className="mx-auto flex h-14 max-w-7xl items-center justify-between px-4 lg:h-[68px] lg:px-8">
 
-                    {/* Logo */}
+                    {/* Logo: navy version in light mode, white version in dark mode */}
 
                     <Link
                         href="/"
                         className="flex items-center"
+                        aria-label="RiMax home"
                         onClick={closeMenu}
                     >
                         <Image
-                            src="/logos/rimax-logo-v2.png"
-                            alt="RiMax Technologies"
-                            width={90}
-                            height={32}
+                            src="/logos/rimax-logo.svg"
+                            alt="RiMax"
+                            width={110}
+                            height={44}
+                            unoptimized
                             priority
-                            className="h-auto w-[70px] sm:w-[80px] lg:w-[90px]"
+                            className="logo-for-light h-9 w-auto lg:h-11"
+                        />
+                        <Image
+                            src="/logos/rimax-logo-dark.svg"
+                            alt="RiMax"
+                            width={110}
+                            height={44}
+                            unoptimized
+                            priority
+                            className="logo-for-dark h-9 w-auto lg:h-11"
                         />
                     </Link>
 
@@ -62,26 +74,30 @@ export default function Navbar() {
 
                     </nav>
 
-                    {/* Desktop CTA */}
+                    {/* Right side: light/dark button + CTA (desktop) or menu button (mobile) */}
 
-                    <Link
-                        href="/#contact"
-                        className="hidden whitespace-nowrap rounded-xl bg-blue-700 px-6 py-3 font-semibold text-white transition hover:bg-blue-800 lg:block"
-                    >
-                        Get Free Consultation
-                    </Link>
+                    <div className="flex items-center gap-2 lg:gap-4">
 
-                    {/* Mobile Menu Button */}
+                        <ThemeToggle />
 
-                    <button
-                        type="button"
-                        aria-label={isOpen ? "Close Menu" : "Open Menu"}
-                        aria-expanded={isOpen}
-                        onClick={() => setIsOpen(!isOpen)}
-                        className="mr-1 rounded-lg p-2 text-gray-700 lg:hidden"
-                    >
-                        {isOpen ? <X size={30} /> : <Menu size={30} />}
-                    </button>
+                        <Link
+                            href="/#contact"
+                            className="hidden whitespace-nowrap rounded-xl bg-blue-700 px-6 py-3 font-semibold text-white transition hover:bg-blue-800 lg:block"
+                        >
+                            Get Free Consultation
+                        </Link>
+
+                        <button
+                            type="button"
+                            aria-label={isOpen ? "Close Menu" : "Open Menu"}
+                            aria-expanded={isOpen}
+                            onClick={() => setIsOpen(!isOpen)}
+                            className="mr-1 rounded-lg p-2 text-gray-700 lg:hidden"
+                        >
+                            {isOpen ? <X size={30} /> : <Menu size={30} />}
+                        </button>
+
+                    </div>
 
                 </div>
 
@@ -96,7 +112,7 @@ export default function Navbar() {
                         onClick={closeMenu}
                     />
 
-                    <div className="fixed left-0 right-0 top-14 z-50 border-t bg-white shadow-xl lg:hidden">
+                    <div className="fixed left-0 right-0 top-14 z-50 border-t border-gray-200 bg-white shadow-xl lg:hidden">
 
                         <div className="flex max-h-[calc(100vh-3.5rem)] flex-col overflow-y-auto p-5">
 

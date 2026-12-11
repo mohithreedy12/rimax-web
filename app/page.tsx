@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Hero from "@/components/home/Hero";
 import About from "@/components/home/About";
 import Services from "@/components/home/Services";
+import Tools from "@/components/home/Tools";
 // import Industries from "@/components/home/Industries";
 import WhyRiMax from "@/components/home/WhyRiMax";
 import HowWeWork from "@/components/home/HowWeWork";
@@ -29,6 +30,9 @@ export default function Home() {
 
             {/* Services */}
             <Services />
+
+            {/* Tools we work in */}
+            <Tools />
 
             {/* Industries - Temporarily Hidden */}
             {/* <Industries /> */}
