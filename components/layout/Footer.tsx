@@ -78,11 +78,11 @@ export default function Footer() {
 
             {/* MAIN FOOTER */}
 
-            <div className="mx-auto grid max-w-7xl gap-12 px-6 py-16 md:grid-cols-2 lg:grid-cols-4">
+            <div className="mx-auto grid max-w-7xl gap-10 px-6 py-10 md:grid-cols-2 lg:grid-cols-12 lg:gap-8">
 
                 {/* COMPANY */}
 
-                <div className="lg:col-span-2">
+                <div className="md:col-span-2 lg:col-span-4">
 
                     <Link href="/" onClick={() => scrollTopIfSamePage("/")} className="inline-block" aria-label="RiMax home">
 
@@ -92,20 +92,20 @@ export default function Footer() {
                             width={141}
                             height={56}
                             unoptimized
-                            className="mb-5 h-11 w-auto"
+                            className="mb-4 h-10 w-auto"
                         />
 
                     </Link>
 
                     {/* One short line - the full story is on the About page */}
-                    <p className="mb-8 max-w-sm text-sm leading-7 text-gray-400">
+                    <p className="mb-5 max-w-sm text-sm leading-6 text-gray-400">
                         Customer support, operations and marketing teams
                         for growing businesses.
                     </p>
 
                     {/* CONTACT DETAILS */}
 
-                    <div className="space-y-4">
+                    <div className="space-y-2.5">
 
                         <div className="flex items-center gap-3">
 
@@ -142,13 +142,13 @@ export default function Footer() {
 
                 {/* QUICK LINKS */}
 
-                <div>
+                <div className="lg:col-span-3">
 
-                    <h3 className="mb-6 text-lg font-bold">
+                    <h3 className="mb-4 text-base font-bold">
                         Quick Links
                     </h3>
 
-                    <ul className="space-y-4">
+                    <ul className="grid grid-flow-col grid-cols-2 grid-rows-3 gap-x-6 gap-y-2.5">
 
                         {quickLinks.map((link) => (
                             <li key={link.label}>
@@ -177,13 +177,13 @@ export default function Footer() {
 
                 {/* SERVICES */}
 
-                <div>
+                <div className="lg:col-span-5">
 
-                    <h3 className="mb-6 text-lg font-bold">
+                    <h3 className="mb-4 text-base font-bold">
                         Our Services
                     </h3>
 
-                    <ul className="space-y-4">
+                    <ul className="grid grid-flow-col grid-cols-2 grid-rows-3 gap-x-6 gap-y-2.5">
 
                         {services.map((service) => (
                             <li key={service.label}>
@@ -221,7 +221,7 @@ export default function Footer() {
 
                 {/*
                 <div>
-                    <h3 className="mb-6 text-lg font-bold">
+                    <h3 className="mb-4 text-base font-bold">
                         Industries
                     </h3>
 
@@ -241,7 +241,7 @@ export default function Footer() {
 
             <div className="border-t border-slate-800">
 
-                <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-6 py-6 text-center md:flex-row md:text-left">
+                <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-6 py-5 text-center md:flex-row md:text-left">
 
                     <div className="flex flex-col items-center gap-2 text-sm text-gray-400 md:flex-row md:gap-4">
 
