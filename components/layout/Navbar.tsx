@@ -45,6 +45,10 @@ export default function Navbar() {
        Scroll smoothly back to the top instead. */
     const handleNavClick = (href: string) => {
         closeMenu();
+        /* close the Services dropdown after a click (it stays open while a link has focus) */
+        if (document.activeElement instanceof HTMLElement) {
+            document.activeElement.blur();
+        }
         if (pathname === href) {
             window.scrollTo({ top: 0, behavior: "smooth" });
         }
@@ -135,15 +139,6 @@ export default function Navbar() {
                                                             </Link>
                                                         </li>
                                                     ))}
-                                                    <li className="mt-1 border-t border-gray-100 pt-1">
-                                                        <Link
-                                                            href="/services"
-                                                            onClick={() => handleNavClick("/services")}
-                                                            className="block rounded-xl px-4 py-2.5 text-[15px] font-semibold text-blue-700 transition hover:bg-blue-50"
-                                                        >
-                                                            All services →
-                                                        </Link>
-                                                    </li>
                                                 </ul>
                                             </div>
                                         </div>
