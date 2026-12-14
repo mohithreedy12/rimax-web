@@ -18,6 +18,11 @@ const nextConfig: NextConfig = {
                         key: "Permissions-Policy",
                         value: "camera=(), microphone=(), geolocation=()",
                     },
+                    // Browsers always use the secure https version of the site
+                    {
+                        key: "Strict-Transport-Security",
+                        value: "max-age=63072000; includeSubDomains",
+                    },
                 ],
             },
         ];

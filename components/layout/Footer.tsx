@@ -239,11 +239,11 @@ export default function Footer() {
 
             </div>
 
-            {/* BOTTOM FOOTER */}
+            {/* BOTTOM FOOTER - extra bottom space on phones so the round "back to top" button doesn't cover the text */}
 
             <div className="border-t border-slate-800">
 
-                <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-6 py-5 text-center md:flex-row md:text-left">
+                <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-6 pt-5 pb-24 text-center md:flex-row md:py-5 md:text-left">
 
                     <div className="flex flex-col items-center gap-2 text-sm text-gray-400 md:flex-row md:gap-4">
 

@@ -98,7 +98,10 @@ const values = [
    ABOUT COMPONENT
 ================================== */
 
-export default function About() {
+/* asPage: true on the About page, where this heading is the page's main heading (h1) */
+export default function About({ asPage = false }: { asPage?: boolean }) {
+    const Heading = asPage ? "h1" : "h2";
+
     return (
         <section
             id="about"
@@ -116,12 +119,12 @@ export default function About() {
                         About RiMax Technologies
                     </p>
 
-                    <h2 className="mb-5 text-4xl font-extrabold tracking-tight text-gray-900 sm:text-5xl">
+                    <Heading className="mb-5 text-4xl font-extrabold tracking-tight text-gray-900 sm:text-5xl">
                         Get to Know{" "}
                         <span className="text-blue-700">
                             RiMax
                         </span>
-                    </h2>
+                    </Heading>
 
                     <p className="text-lg leading-8 text-gray-600">
                         Helping businesses reach their maximum potential

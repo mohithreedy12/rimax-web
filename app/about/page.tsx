@@ -21,7 +21,7 @@ export default function AboutPage() {
     return (
         <div className="min-h-screen">
             {/* Our story */}
-            <About />
+            <About asPage />
 
             {/* Why businesses choose RiMax */}
             <WhyRiMax />

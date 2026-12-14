@@ -308,7 +308,9 @@ const initialForm: FormData = {
    COMPONENT
 ================================================== */
 
-export default function ContactCTA() {
+/* asPage: true on the Contact page, where this heading is the page's main heading (h1) */
+export default function ContactCTA({ asPage = false }: { asPage?: boolean }) {
+    const Heading = asPage ? "h1" : "h2";
     const [formData, setFormData] = useState<FormData>(initialForm);
     const [errors, setErrors] = useState<Errors>({});
     const [loading, setLoading] = useState(false);
@@ -551,9 +553,9 @@ export default function ContactCTA() {
               Contact RiMax
             </span>
 
-                        <h2 className="mt-5 text-3xl font-extrabold text-gray-900 sm:text-4xl lg:text-5xl">
+                        <Heading className="mt-5 text-3xl font-extrabold text-gray-900 sm:text-4xl lg:text-5xl">
                             Let's Discuss Your Business Needs
-                        </h2>
+                        </Heading>
 
                         <p className="mx-auto mt-5 max-w-2xl text-lg leading-8 text-gray-600">
                             Share your requirements with us and explore

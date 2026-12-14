@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     },
 
     description:
-        "RiMax Technologies helps businesses grow through professional live chat support, email support, customer support, business operations support, social media management, and digital marketing support.",
+        "Outsourced customer support, live chat, email, business operations, social media and digital marketing teams for growing businesses, from RiMax.",
 
     keywords: [
         "RiMax Technologies",

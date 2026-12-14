@@ -17,7 +17,7 @@ export const metadata: Metadata = pageMetadata({
 export default function ContactPage() {
     return (
         <div className="min-h-screen">
-            <ContactCTA />
+            <ContactCTA asPage />
         </div>
     );
 }

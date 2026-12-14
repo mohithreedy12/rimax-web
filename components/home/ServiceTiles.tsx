@@ -1,0 +1,174 @@
+import Link from "next/link";
+import type { CSSProperties, ReactNode } from "react";
+import type { LucideIcon } from "lucide-react";
+import {
+    ArrowRight,
+    Briefcase,
+    Headphones,
+    Mail,
+    Megaphone,
+    MessageSquare,
+    Share2,
+} from "lucide-react";
+
+/* ==================================
+   SERVICE TILES (dark, rounded, swoosh hover)
+   Replaces the white service cards.
+   Customer Support is the big tile (main service);
+   Digital Marketing is the wide bar at the bottom.
+================================== */
+
+type Tile = {
+    title: string;
+    text: string;
+    href: string;
+    icon: LucideIcon;
+    size: "wide" | "normal" | "full";
+};
+
+const tiles: Tile[] = [
+    {
+        title: "Customer Support",
+        text: "Order updates, returns, refunds and product questions handled across every channel you use, in your brand's voice.",
+        href: "/services/customer-support",
+        icon: Headphones,
+        size: "wide",
+    },
+    {
+        title: "Live Chat Support",
+        text: "Fast, friendly replies for website visitors while they're still ready to buy.",
+        href: "/services/live-chat-support",
+        icon: MessageSquare,
+        size: "normal",
+    },
+    {
+        title: "Email Support",
+        text: "Every customer email answered, followed up and closed.",
+        href: "/services/email-support",
+        icon: Mail,
+        size: "normal",
+    },
+    {
+        title: "Business Operations",
+        text: "Order processing, data entry, listings and daily admin.",
+        href: "/services/business-operations",
+        icon: Briefcase,
+        size: "normal",
+    },
+    {
+        title: "Social Media Management",
+        text: "Content calendars, posting and community replies.",
+        href: "/services/social-media-management",
+        icon: Share2,
+        size: "normal",
+    },
+    {
+        title: "Digital Marketing",
+        text: "Campaign setup, email marketing and reporting support that helps your business grow.",
+        href: "/services/digital-marketing",
+        icon: Megaphone,
+        size: "full",
+    },
+];
+
+/* The faint logo-style curve in the corner of each tile */
+const swooshStyle: CSSProperties = {
+    border: "2px solid transparent",
+    background:
+        "linear-gradient(#0000,#0000) padding-box, linear-gradient(135deg,#f9731600,#f97316 45%,#38bdf8) border-box",
+    WebkitMask: "linear-gradient(#000 0 0) padding-box exclude, linear-gradient(#000 0 0)",
+    mask: "linear-gradient(#000 0 0) padding-box exclude, linear-gradient(#000 0 0)",
+};
+
+type ServiceTilesProps = {
+    /* true on the Services page: the heading becomes the page's main heading (h1) */
+    asPage?: boolean;
+    eyebrow?: string;
+    title?: ReactNode;
+    intro?: string;
+};
+
+export default function ServiceTiles({
+                                         asPage = false,
+                                         eyebrow = "Our services",
+                                         title = (
+                                             <>
+                                                 Six ways we take work{" "}
+                                                 <span className="bg-gradient-to-r from-orange-500 to-sky-400 bg-clip-text text-transparent">
+                off your plate
+            </span>
+                                             </>
+                                         ),
+                                         intro = "Pick one service or combine several. Your RiMax team works in your tools, on your hours.",
+                                     }: ServiceTilesProps) {
+    const Heading = asPage ? "h1" : "h2";
+
+    return (
+        <section id="services" className="scroll-mt-24 bg-[#070d1a] px-6 py-20 text-white sm:py-24">
+            <div className="mx-auto max-w-7xl">
+
+                <div className="mb-12 flex flex-wrap items-end justify-between gap-6">
+                    <div>
+                        <p className="mb-4 text-sm font-bold uppercase tracking-[4px] text-orange-400">
+                            {eyebrow}
+                        </p>
+                        <Heading className="max-w-2xl text-3xl font-extrabold leading-tight tracking-tight sm:text-5xl">
+                            {title}
+                        </Heading>
+                    </div>
+                    <p className="max-w-sm text-lg leading-7 text-slate-400">
+                        {intro}
+                    </p>
+                </div>
+
+                <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+                    {tiles.map((tile) => {
+                        const Icon = tile.icon;
+                        const full = tile.size === "full";
+                        return (
+                            <Link
+                                key={tile.href}
+                                href={tile.href}
+                                className={`group relative flex overflow-hidden rounded-[28px] border border-slate-800 bg-gradient-to-br from-[#111b31] to-[#0c1426] p-7 transition duration-300 hover:-translate-y-2 hover:border-orange-500/60 hover:shadow-[0_24px_60px_-20px_rgba(56,189,248,0.35)] ${
+                                    tile.size === "wide" ? "md:col-span-2" : ""
+                                } ${
+                                    full
+                                        ? "flex-col gap-0 md:col-span-2 lg:col-span-3 lg:flex-row lg:items-center lg:gap-8"
+                                        : "min-h-[260px] flex-col"
+                                }`}
+                            >
+                                {/* corner swoosh */}
+                                <span
+                                    aria-hidden="true"
+                                    style={swooshStyle}
+                                    className="pointer-events-none absolute -bottom-16 -right-14 h-64 w-64 rounded-full opacity-20 transition duration-500 group-hover:rotate-[-25deg] group-hover:scale-110 group-hover:opacity-90"
+                                />
+
+                                {/* icon */}
+                                <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-[#16223d] text-sky-400 transition duration-300 group-hover:-rotate-6 group-hover:bg-orange-500 group-hover:text-white">
+                                    <Icon size={26} aria-hidden="true" />
+                                </span>
+
+                                <div className={full ? "mt-6 lg:mt-0" : "mt-auto pt-7"}>
+                                    <h3 className="mb-2 text-2xl font-bold">{tile.title}</h3>
+                                    <p className="max-w-xl leading-7 text-slate-400">{tile.text}</p>
+                                </div>
+
+                                {/* arrow button */}
+                                <span
+                                    aria-hidden="true"
+                                    className={`flex h-11 w-11 items-center justify-center rounded-full border border-slate-700 text-slate-300 transition duration-300 group-hover:border-white group-hover:bg-white group-hover:text-slate-900 ${
+                                        full ? "absolute right-6 top-6 lg:static lg:ml-auto" : "absolute right-6 top-6"
+                                    }`}
+                                >
+                                    <ArrowRight size={18} className="transition duration-300 group-hover:-rotate-45" />
+                                </span>
+                            </Link>
+                        );
+                    })}
+                </div>
+
+            </div>
+        </section>
+    );
+}

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 import Hero from "@/components/home/Hero";
-import Services from "@/components/home/Services";
+import ServiceTiles from "@/components/home/ServiceTiles";
 import HowWeStart from "@/components/home/HowWeStart";
 // import Industries from "@/components/home/Industries";
 import ContactCTA from "@/components/home/ContactCTA";
@@ -31,8 +31,8 @@ export default function Home() {
             {/* Hero */}
             <Hero />
 
-            {/* Services */}
-            <Services />
+            {/* Services - dark tiles */}
+            <ServiceTiles />
 
             {/* How we start - 3 simple steps */}
             <HowWeStart />

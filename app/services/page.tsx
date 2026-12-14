@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-import Services from "@/components/home/Services";
+import ServiceTiles from "@/components/home/ServiceTiles";
 import Tools from "@/components/home/Tools";
 import CtaBand from "@/components/common/CtaBand";
 import { pageMetadata } from "@/lib/seo";
@@ -21,8 +21,20 @@ export const metadata: Metadata = pageMetadata({
 export default function ServicesPage() {
     return (
         <div className="min-h-screen">
-            {/* All 6 services */}
-            <Services />
+            {/* All 6 services - own heading (h1), different from the home page */}
+            <ServiceTiles
+                asPage
+                eyebrow="Services"
+                title={
+                    <>
+                        Outsourced support,{" "}
+                        <span className="bg-gradient-to-r from-orange-500 to-sky-400 bg-clip-text text-transparent">
+                            built around your business
+                        </span>
+                    </>
+                }
+                intro="Choose one service or combine several. Click any service to see exactly what's included."
+            />
 
             {/* Tools we work in */}
             <Tools />
