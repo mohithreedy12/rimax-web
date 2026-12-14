@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import About from "@/components/home/About";
 import WhyRiMax from "@/components/home/WhyRiMax";
 import HowWeWork from "@/components/home/HowWeWork";
+import AboutFaq from "@/components/home/AboutFaq";
 import CtaBand from "@/components/common/CtaBand";
 import { pageMetadata } from "@/lib/seo";
 
@@ -28,6 +29,9 @@ export default function AboutPage() {
 
             {/* How we work, step by step */}
             <HowWeWork />
+
+            {/* Common questions */}
+            <AboutFaq />
 
             {/* Send visitors to the contact page */}
             <CtaBand />
