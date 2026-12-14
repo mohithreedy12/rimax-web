@@ -28,39 +28,39 @@ import {
 const services = [
     {
         icon: CalendarDays,
-        title: "Content Planning",
+        title: "Monthly Content Calendar",
         description:
-            "Plan social media content around your products, promotions, and brand communication goals.",
+            "A month of posts planned around your products, launches, offers and key dates, ready for your approval.",
     },
     {
         icon: PenTool,
-        title: "Captions & Copywriting",
+        title: "Captions That Sound Like You",
         description:
-            "Prepare engaging captions, post descriptions, and promotional messages aligned with your brand voice.",
+            "Short, clear captions and hashtags written in your brand's voice, not generic filler.",
     },
     {
         icon: Image,
-        title: "Social Media Creatives",
+        title: "On-Brand Graphics",
         description:
-            "Create graphics and visual content using your brand assets, approved materials, and design guidelines.",
+            "Post and story designs made from your logo, colours, product photos and approved assets.",
     },
     {
         icon: Send,
-        title: "Post Scheduling",
+        title: "Scheduling & Posting",
         description:
-            "Organise and schedule approved content across your selected social media platforms.",
+            "Approved posts scheduled at the right times, so your pages never go quiet.",
     },
     {
         icon: MessageCircle,
-        title: "Audience Engagement",
+        title: "Comments & DMs",
         description:
-            "Assist with comments, messages, and routine community interactions using approved response guidelines.",
+            "Everyday comments and messages answered, with complaints and sales leads passed to you.",
     },
     {
         icon: BarChart3,
-        title: "Performance Reporting",
+        title: "Monthly Report",
         description:
-            "Prepare reports covering content activity, engagement trends, and available platform insights.",
+            "What was posted, what people engaged with most, and ideas for next month.",
     },
 ];
 
@@ -69,10 +69,10 @@ const services = [
 ================================== */
 
 const audiences = [
-    "D2C brands building a consistent social media presence",
-    "E-commerce businesses promoting products and offers",
-    "Startups needing organised social media content",
-    "Growing businesses with limited in-house marketing resources",
+    "Your last post was weeks ago and you keep meaning to fix it",
+    "You have good products but no time to plan content",
+    "Comments and DMs go unanswered for days",
+    "Every post looks different and the brand feels inconsistent",
 ];
 
 /* ==================================
@@ -82,27 +82,27 @@ const audiences = [
 const process = [
     {
         number: "01",
-        title: "Discover",
+        title: "Get to Know Your Brand",
         description:
-            "We understand your brand, target audience, platforms, and content goals.",
+            "Your products, customers, style, platforms and what you want social media to do.",
     },
     {
         number: "02",
-        title: "Plan",
+        title: "Plan the Month",
         description:
-            "We prepare a content calendar, creative ideas, and posting schedule for approval.",
+            "A content calendar with post ideas, captions and designs, sent for your approval.",
     },
     {
         number: "03",
-        title: "Publish",
+        title: "Post & Reply",
         description:
-            "We create and schedule approved posts and handle agreed community activities.",
+            "Approved posts go live on schedule, and we keep up with comments and messages.",
     },
     {
         number: "04",
-        title: "Review",
+        title: "Learn & Adjust",
         description:
-            "We share performance updates and refine future content based on available insights.",
+            "A short monthly report and a better plan for next month based on what worked.",
     },
 ];
 
@@ -111,10 +111,10 @@ const process = [
 ================================== */
 
 const requirements = [
-    "Brand logo, colours, guidelines, and product information",
-    "Approved access to relevant social media accounts",
-    "Images, videos, offers, and promotional details",
-    "A contact person for content reviews and approvals",
+    "Your logo, brand colours and any style guide",
+    "Product photos, videos, offers and upcoming launches",
+    "Access to your social media accounts (added as a team member, no password sharing needed where the platform allows it)",
+    "One contact person to approve content",
 ];
 
 /* ==================================
@@ -123,33 +123,33 @@ const requirements = [
 
 const packages = [
     {
-        title: "Basic Management",
-        subtitle: "For businesses starting their social presence",
+        title: "Starter",
+        subtitle: "One platform, a steady posting rhythm",
         icon: Clock3,
         features: [
-            "Limited monthly content planning",
-            "Post creation and scheduling",
-            "Basic activity updates",
+            "Monthly content calendar",
+            "Posts designed, written and scheduled",
+            "Short monthly summary",
         ],
     },
     {
-        title: "Ongoing Management",
-        subtitle: "For brands needing regular content",
+        title: "Growth",
+        subtitle: "Regular content across your main platforms",
         icon: Users,
         features: [
-            "Recurring content calendars",
-            "Post creation and publishing",
-            "Community engagement and reporting",
+            "Content for multiple platforms",
+            "Comments and DMs answered",
+            "Monthly report with ideas",
         ],
     },
     {
-        title: "Custom Management",
-        subtitle: "For specific platform and campaign needs",
+        title: "Campaign & Custom",
+        subtitle: "Launches, sales and special campaigns",
         icon: CalendarDays,
         features: [
-            "Flexible platform coverage",
-            "Custom content and posting schedules",
-            "Campaign coordination and reporting",
+            "Extra posts for launches and offers",
+            "Custom platforms and schedules",
+            "Works alongside your ad campaigns",
         ],
     },
 ];
@@ -160,34 +160,34 @@ const packages = [
 
 const faqs = [
     {
-        question: "Which social media platforms can RiMax manage?",
+        question: "Which platforms do you manage?",
         answer:
-            "We can discuss managing platforms such as Instagram, Facebook, LinkedIn, and other relevant channels depending on your business requirements and available account access.",
+            "Instagram, Facebook and LinkedIn are the most common. Tell us where your customers are and we'll agree the right platforms.",
     },
     {
-        question: "Will RiMax create social media posts?",
+        question: "Do you create the posts?",
         answer:
-            "Yes. We can prepare captions, graphics, and promotional content using your brand information, approved assets, and communication guidelines.",
+            "Yes. We plan, write and design posts using your brand assets and product photos. If you have your own photos or videos, we use those too.",
     },
     {
-        question: "Do I need to approve content before publishing?",
+        question: "Do I approve posts before they go live?",
         answer:
-            "We can establish an approval process during onboarding so your designated team reviews content before it is scheduled or published.",
+            "Yes. You see the content calendar first, and nothing is published until you approve it.",
     },
     {
-        question: "Can RiMax respond to comments and messages?",
+        question: "Can you reply to comments and DMs?",
         answer:
-            "Yes. Routine audience interactions can be included in the agreed scope. Sensitive complaints or questions requiring business decisions are escalated.",
+            "Yes. We handle everyday comments and messages, and pass complaints, sales leads or sensitive questions to you.",
     },
     {
-        question: "Will you guarantee followers or engagement growth?",
+        question: "Can you guarantee followers or sales?",
         answer:
-            "No specific follower or engagement results are guaranteed. We focus on consistent content management, audience communication, and reviewing available performance data.",
+            "No one can honestly promise that. What we do promise is consistent, on-brand content and quick replies, and we show you what's working each month.",
     },
     {
-        question: "Can I start with one social media platform?",
+        question: "Can I start with one platform?",
         answer:
-            "Yes. We can discuss managing one platform initially and expanding the arrangement as your requirements change.",
+            "Yes. You can start with one platform and add more once the routine is working.",
     },
 ];
 
@@ -243,21 +243,21 @@ export default function SocialMediaManagementPage() {
 
                     <div>
                         <p className="mb-4 text-sm font-bold uppercase tracking-[3px] text-cyan-700">
-                            RiMax Digital Presence Solutions
+                            Social Media Management
                         </p>
 
                         <h1 className="text-4xl font-extrabold leading-tight text-gray-900 sm:text-5xl lg:text-6xl">
-                            Build a Stronger
+                            Social media that
                             <span className="block text-cyan-700">
-                                Social Media Presence
+                                never goes quiet
                             </span>
                         </h1>
 
                         <p className="mt-6 max-w-xl text-lg leading-8 text-gray-600">
-                            Keep your brand active and consistent
-                            with organised content planning,
-                            creative social media posts,
-                            scheduled publishing, and audience engagement.
+                            We plan, design and post your content every month,
+                            and keep up with comments and messages, so your
+                            brand stays active and consistent while you run the
+                            business.
                         </p>
 
                         <div className="mt-8 flex flex-wrap gap-4">
@@ -274,7 +274,7 @@ export default function SocialMediaManagementPage() {
                                 href="#social-services"
                                 className="inline-flex items-center gap-2 rounded-xl border border-gray-300 bg-white px-7 py-4 font-semibold text-gray-800 transition hover:border-cyan-400"
                             >
-                                Explore Our Services
+                                See What&apos;s Included
                                 <ArrowRight size={18} />
                             </a>
 
@@ -287,7 +287,7 @@ export default function SocialMediaManagementPage() {
                                     size={18}
                                     className="text-cyan-700"
                                 />
-                                Content Planning
+                                You approve every post
                             </span>
 
                             <span className="flex items-center gap-2">
@@ -295,7 +295,7 @@ export default function SocialMediaManagementPage() {
                                     size={18}
                                     className="text-cyan-700"
                                 />
-                                Consistent Posting
+                                Posts on a steady schedule
                             </span>
 
                             <span className="flex items-center gap-2">
@@ -303,7 +303,7 @@ export default function SocialMediaManagementPage() {
                                     size={18}
                                     className="text-cyan-700"
                                 />
-                                Audience Engagement
+                                Comments &amp; DMs answered
                             </span>
 
                         </div>
@@ -324,11 +324,11 @@ export default function SocialMediaManagementPage() {
 
                             <div>
                                 <h2 className="text-xl font-bold text-gray-900">
-                                    Social Media Planner
+                                    This week&apos;s plan
                                 </h2>
 
                                 <p className="text-sm text-gray-500">
-                                    Example content workflow
+                                    Example: skincare brand
                                 </p>
                             </div>
 
@@ -345,11 +345,11 @@ export default function SocialMediaManagementPage() {
 
                                 <div>
                                     <h3 className="font-semibold text-gray-900">
-                                        Content Calendar
+                                        Monday: New product launch
                                     </h3>
 
                                     <p className="mt-1 text-sm leading-6 text-gray-600">
-                                        Plan upcoming posts, promotions, and content themes.
+                                        Carousel post and story, caption approved.
                                     </p>
                                 </div>
 
@@ -364,11 +364,11 @@ export default function SocialMediaManagementPage() {
 
                                 <div>
                                     <h3 className="font-semibold text-gray-900">
-                                        Creative Preparation
+                                        Wednesday: Customer tip
                                     </h3>
 
                                     <p className="mt-1 text-sm leading-6 text-gray-600">
-                                        Prepare captions, visuals, and posts for review.
+                                        &quot;How to use it&quot; reel, scheduled for 6 PM.
                                     </p>
                                 </div>
 
@@ -383,11 +383,11 @@ export default function SocialMediaManagementPage() {
 
                                 <div>
                                     <h3 className="font-semibold text-gray-900">
-                                        Schedule & Publish
+                                        Friday: Weekend offer
                                     </h3>
 
                                     <p className="mt-1 text-sm leading-6 text-gray-600">
-                                        Publish approved content and monitor engagement.
+                                        Offer post plus replies to every comment.
                                     </p>
                                 </div>
 
@@ -397,7 +397,7 @@ export default function SocialMediaManagementPage() {
 
                         <div className="mt-5 flex items-center gap-2 text-sm font-medium text-cyan-700">
                             <ShieldCheck size={18} />
-                            Brand-aligned content management
+                            Planned a month ahead, approved by you
                         </div>
 
                     </div>
@@ -418,8 +418,8 @@ export default function SocialMediaManagementPage() {
 
                     <SectionHeading
                         label="What's Included"
-                        title="What Our Social Media Service Covers"
-                        description="Practical social media management tailored to your brand and communication goals."
+                        title="Everything your social pages need"
+                        description="From the monthly plan to the last reply, handled by one team."
                     />
 
                     <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -476,7 +476,7 @@ export default function SocialMediaManagementPage() {
                             />
 
                             <h2 className="text-2xl font-bold text-gray-900">
-                                Who Needs Social Media Management?
+                                Sound familiar?
                             </h2>
                         </div>
 
@@ -514,7 +514,7 @@ export default function SocialMediaManagementPage() {
                             />
 
                             <h2 className="text-2xl font-bold text-gray-900">
-                                What We Need From You
+                                What we&apos;ll need from you
                             </h2>
                         </div>
 
@@ -553,8 +553,8 @@ export default function SocialMediaManagementPage() {
                 <div className="mx-auto max-w-7xl px-6">
 
                     <SectionHeading
-                        label="Our Process"
-                        title="How RiMax Manages Your Social Media"
+                        label="How It Works"
+                        title="One month, planned and posted"
                     />
 
                     <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
@@ -594,9 +594,9 @@ export default function SocialMediaManagementPage() {
                 <div className="mx-auto max-w-7xl px-6">
 
                     <SectionHeading
-                        label="Flexible Engagement"
-                        title="Social Media Management Options"
-                        description="Choose an arrangement based on your platforms, content requirements, and posting frequency."
+                        label="Plans"
+                        title="Choose your plan"
+                        description="Start with one platform and grow from there."
                     />
 
                     <div className="grid gap-5 md:grid-cols-3">
@@ -663,8 +663,8 @@ export default function SocialMediaManagementPage() {
                     </div>
 
                     <p className="mt-5 text-center text-sm text-gray-500">
-                        Platform coverage, content volume, pricing, and
-                        responsibilities are confirmed during consultation.
+                        Platforms, number of posts and pricing are agreed during
+                        your free consultation.
                     </p>
 
                 </div>
@@ -680,7 +680,7 @@ export default function SocialMediaManagementPage() {
 
                     <SectionHeading
                         label="Common Questions"
-                        title="Social Media Management FAQs"
+                        title="Social media questions, answered"
                     />
 
                     <div className="grid items-start gap-4 md:grid-cols-2">
@@ -723,13 +723,12 @@ export default function SocialMediaManagementPage() {
                 <div className="mx-auto max-w-4xl px-6 text-center">
 
                     <h2 className="text-3xl font-extrabold sm:text-4xl">
-                        Ready to Strengthen Your Social Media Presence?
+                        Keep your brand active, without the daily effort
                     </h2>
 
                     <p className="mx-auto mt-4 max-w-2xl leading-8 text-cyan-50">
-                        Tell us about your brand, platforms, and content
-                        goals. We'll discuss a social media management
-                        arrangement that fits your business.
+                        Tell us your platforms and how often you&apos;d like to
+                        post. We&apos;ll suggest a plan in a free consultation.
                     </p>
 
                     <Link

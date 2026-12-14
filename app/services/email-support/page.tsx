@@ -29,39 +29,39 @@ import {
 const services = [
     {
         icon: Inbox,
-        title: "Inbox Management",
+        title: "Inbox Under Control",
         description:
-            "Organise incoming emails, categorise requests, and prioritise important customer enquiries.",
+            "Every email sorted, labelled and prioritised, so urgent ones are never buried.",
     },
     {
         icon: MessageSquare,
-        title: "Customer Enquiries",
+        title: "Product Questions",
         description:
-            "Respond to product questions, service enquiries, and general customer requests.",
+            "Clear, friendly answers about your products, sizes, stock and services.",
     },
     {
         icon: ShoppingCart,
-        title: "Order & Refund Support",
+        title: "Orders, Returns & Refunds",
         description:
-            "Assist with order updates, delivery questions, returns, and refund requests.",
+            "Delivery updates, address changes, returns and refunds, handled by your policy.",
     },
     {
         icon: ClipboardList,
-        title: "Ticket Management",
+        title: "Ticket Tracking",
         description:
-            "Track customer issues, maintain records, and escalate unresolved requests.",
+            "Open requests tracked until they're closed, with anything tricky passed to your team.",
     },
     {
         icon: Send,
-        title: "Follow-Up Emails",
+        title: "Follow-Ups",
         description:
-            "Send approved follow-ups and keep customers informed about pending requests.",
+            "Customers kept updated on pending requests, so they don't have to email twice.",
     },
     {
         icon: BarChart3,
-        title: "Email Reporting",
+        title: "Inbox Reports",
         description:
-            "Share agreed reports on email volumes, pending requests, and recurring issues.",
+            "Regular summaries of email volume, open requests and the questions that keep coming back.",
     },
 ];
 
@@ -70,10 +70,10 @@ const services = [
 ================================== */
 
 const audiences = [
-    "E-commerce stores managing orders and returns",
-    "D2C brands handling product enquiries",
-    "Growing businesses with increasing email volumes",
-    "Service providers managing customer requests",
+    "Your inbox fills up faster than your team can clear it",
+    "Customers email twice because the first reply took too long",
+    "Order, return and refund emails eat up your day",
+    "You want every reply to sound like your brand",
 ];
 
 /* ==================================
@@ -83,27 +83,27 @@ const audiences = [
 const process = [
     {
         number: "01",
-        title: "Understand",
+        title: "Learn",
         description:
-            "We review your email volume, customer needs, policies, and preferred support hours.",
+            "Your products, policies, email volume and the hours you need covered.",
     },
     {
         number: "02",
-        title: "Set Up",
+        title: "Prepare",
         description:
-            "We configure agreed workflows, email templates, access, and escalation procedures.",
+            "Reply templates, tone of voice and escalation rules, all approved by you.",
     },
     {
         number: "03",
         title: "Manage",
         description:
-            "Our team handles customer emails according to your approved guidelines.",
+            "We work through your inbox every day, inside your email or helpdesk.",
     },
     {
         number: "04",
         title: "Improve",
         description:
-            "We review pending requests, share updates, and refine communication processes.",
+            "We share what customers ask most and keep your templates up to date.",
     },
 ];
 
@@ -112,10 +112,10 @@ const process = [
 ================================== */
 
 const requirements = [
-    "Access to your email inbox or helpdesk platform",
-    "Product details, policies, and customer FAQs",
-    "Approved email templates and brand guidelines",
-    "Escalation contacts and response expectations",
+    "Access to your inbox or helpdesk (Gmail, Outlook, Zendesk, Freshdesk and similar)",
+    "Product details, policies and your most common questions",
+    "Any reply templates or brand guidelines you already have",
+    "One contact person for approvals and escalations",
 ];
 
 /* ==================================
@@ -124,33 +124,33 @@ const requirements = [
 
 const packages = [
     {
-        title: "Part-Time Support",
-        subtitle: "For smaller email volumes",
+        title: "Part-Time",
+        subtitle: "Set hours each day, for smaller inboxes",
         icon: Clock3,
         features: [
-            "Scheduled inbox monitoring",
-            "Customer email responses",
-            "Basic follow-up management",
+            "Inbox checked during agreed hours",
+            "Customer replies and follow-ups",
+            "Escalations to your team",
         ],
     },
     {
-        title: "Dedicated Email Support",
-        subtitle: "For regular customer enquiries",
+        title: "Full Business Day",
+        subtitle: "For a steady flow of customer emails",
         icon: Users,
         features: [
-            "Assigned email support resources",
-            "Organised ticket handling",
-            "Regular reporting and coordination",
+            "Team assigned to your brand",
+            "Tracked tickets from open to closed",
+            "Regular updates and reporting",
         ],
     },
     {
-        title: "Custom Coverage",
-        subtitle: "For specific business requirements",
+        title: "Extended & 24/7",
+        subtitle: "For high volume or many time zones",
         icon: CalendarDays,
         features: [
-            "Flexible staffing arrangements",
-            "Extended or 24/7 coverage options",
-            "Custom workflows and escalation rules",
+            "Evenings, weekends or 24/7",
+            "Team size matched to email volume",
+            "Custom escalation rules",
         ],
     },
 ];
@@ -161,34 +161,34 @@ const packages = [
 
 const faqs = [
     {
-        question: "Can RiMax manage our existing email inbox?",
+        question: "Can you work in our existing inbox?",
         answer:
-            "Yes. We can work with your existing email or helpdesk platform, subject to the required access and system capabilities.",
+            "Yes. We work in your current email or helpdesk, so your customers see replies from your usual address.",
     },
     {
         question: "Can you handle order and refund emails?",
         answer:
-            "Yes. We can assist with order updates, returns, and refund enquiries according to your approved business policies.",
+            "Yes. We handle delivery, returns and refunds exactly as your policy says, and pass exceptions to your team.",
     },
     {
-        question: "Can you provide 24/7 email support?",
+        question: "Can you cover emails 24/7?",
         answer:
-            "Yes. Extended or 24/7 coverage can be arranged based on your requirements, onboarding timeline, and agreed staffing plan.",
+            "Yes. Our office is open Monday to Friday, 7 AM to 5 PM (EST), and email cover can run evenings, weekends or 24/7, depending on your volume.",
     },
     {
-        question: "How do you maintain our brand voice?",
+        question: "How do you keep our brand voice?",
         answer:
-            "We follow your approved email templates, communication guidelines, product information, and escalation procedures.",
+            "We use your templates and tone guide, or build them with you, and you approve them before we start.",
     },
     {
-        question: "What happens to complicated customer requests?",
+        question: "What happens with complicated emails?",
         answer:
-            "Requests outside the agreed support scope are documented and escalated to your designated contact or responsible team.",
+            "Anything outside the agreed rules goes to your contact person with full notes, so nothing gets lost.",
     },
     {
-        question: "Can we start with a smaller package?",
+        question: "Can we start small?",
         answer:
-            "Yes. We can discuss limited-hours support initially and adjust the arrangement as your email volume grows.",
+            "Yes. You can start with part-time cover and add hours as your email volume grows.",
     },
 ];
 
@@ -247,22 +247,21 @@ export default function EmailSupportPage() {
                     <div>
 
                         <p className="mb-4 text-sm font-bold uppercase tracking-[3px] text-emerald-700">
-                            RiMax Customer Experience Solutions
+                            Email Support
                         </p>
 
                         <h1 className="text-4xl font-extrabold leading-tight text-gray-900 sm:text-5xl lg:text-6xl">
-                            Professional
+                            An inbox that&apos;s
                             <span className="block text-emerald-700">
-                                Email Support
+                                always under control
                             </span>
-                            for Your Business
                         </h1>
 
                         <p className="mt-6 max-w-xl text-lg leading-8 text-gray-600">
-                            Keep customer communication organised
-                            with professional email management,
-                            timely responses, structured ticket handling,
-                            and reliable follow-ups.
+                            We sort, answer and follow up on your customer
+                            emails every day, from order questions to refunds,
+                            so nothing sits unanswered and every reply sounds
+                            like you.
                         </p>
 
                         <div className="mt-8 flex flex-wrap gap-4">
@@ -279,7 +278,7 @@ export default function EmailSupportPage() {
                                 href="#email-services"
                                 className="rounded-xl border border-gray-300 bg-white px-7 py-4 font-semibold text-gray-800 transition hover:border-emerald-500"
                             >
-                                Explore Email Support
+                                See What&apos;s Included
                             </a>
 
                         </div>
@@ -288,17 +287,17 @@ export default function EmailSupportPage() {
 
                             <span className="flex items-center gap-2">
                                 <CheckCircle2 size={18} className="text-emerald-700" />
-                                Organised Inbox
+                                Nothing left unanswered
                             </span>
 
                             <span className="flex items-center gap-2">
                                 <CheckCircle2 size={18} className="text-emerald-700" />
-                                Professional Replies
+                                Replies in your brand&apos;s voice
                             </span>
 
                             <span className="flex items-center gap-2">
                                 <CheckCircle2 size={18} className="text-emerald-700" />
-                                Flexible Coverage
+                                Up to 24/7 coverage
                             </span>
 
                         </div>
@@ -354,10 +353,10 @@ export default function EmailSupportPage() {
                                 </p>
 
                                 <p className="mt-3 text-sm leading-7 text-gray-700">
-                                    Hello! Thank you for contacting us.
-                                    Please share your order number so
-                                    we can review the available shipping
-                                    information and assist you further.
+                                    Hi Sarah, thanks for your message! Your
+                                    order #12345 left our warehouse
+                                    yesterday and should reach you on
+                                    Thursday. Here&apos;s your tracking link.
                                 </p>
 
                             </div>
@@ -366,7 +365,7 @@ export default function EmailSupportPage() {
 
                         <div className="mt-5 flex items-center gap-2 text-sm font-medium text-emerald-700">
                             <ShieldCheck size={18} />
-                            Brand-aligned customer communication
+                            Answered in one reply, in your brand&apos;s voice
                         </div>
 
                     </div>
@@ -388,8 +387,8 @@ export default function EmailSupportPage() {
 
                     <SectionHeading
                         label="What's Included"
-                        title="What Our Email Support Covers"
-                        description="Practical email management solutions tailored to your customer communication needs."
+                        title="What we handle in your inbox"
+                        description="The emails that take up your day, answered the way you would."
                     />
 
                     <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -444,7 +443,7 @@ export default function EmailSupportPage() {
                             <Users size={26} className="text-emerald-700" />
 
                             <h2 className="text-2xl font-bold text-gray-900">
-                                Who Needs Email Support?
+                                Sound familiar?
                             </h2>
 
                         </div>
@@ -479,7 +478,7 @@ export default function EmailSupportPage() {
                             <FileText size={26} className="text-emerald-700" />
 
                             <h2 className="text-2xl font-bold text-gray-900">
-                                What We Need From You
+                                What we&apos;ll need from you
                             </h2>
 
                         </div>
@@ -518,8 +517,8 @@ export default function EmailSupportPage() {
                 <div className="mx-auto max-w-7xl px-6">
 
                     <SectionHeading
-                        label="Our Process"
-                        title="How RiMax Manages Your Emails"
+                        label="How We Set It Up"
+                        title="From first call to a clear inbox"
                     />
 
                     <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
@@ -560,9 +559,9 @@ export default function EmailSupportPage() {
                 <div className="mx-auto max-w-7xl px-6">
 
                     <SectionHeading
-                        label="Flexible Support"
-                        title="Email Support Engagement Models"
-                        description="Choose an arrangement based on your email volume, support schedule, and business needs."
+                        label="Coverage Options"
+                        title="Choose your coverage"
+                        description="Pick what fits today, and change it as you grow."
                     />
 
                     <div className="grid gap-5 md:grid-cols-3">
@@ -628,8 +627,8 @@ export default function EmailSupportPage() {
                     </div>
 
                     <p className="mt-5 text-center text-sm text-gray-500">
-                        Coverage, staffing, pricing, and responsibilities
-                        are confirmed during consultation.
+                        Hours, team size and pricing are agreed during your
+                        free consultation.
                     </p>
 
                 </div>
@@ -646,7 +645,7 @@ export default function EmailSupportPage() {
 
                     <SectionHeading
                         label="Common Questions"
-                        title="Email Support FAQs"
+                        title="Email support questions, answered"
                     />
 
                     <div className="grid items-start gap-4 md:grid-cols-2">
@@ -690,14 +689,13 @@ export default function EmailSupportPage() {
                 <div className="mx-auto max-w-4xl px-6 text-center">
 
                     <h2 className="text-3xl font-extrabold sm:text-4xl">
-                        Ready to Simplify Your Email Support?
+                        Get your inbox back
                     </h2>
 
                     <p className="mx-auto mt-4 max-w-2xl leading-8 text-emerald-50">
-                        Let RiMax help manage customer emails,
-                        organise requests, and maintain professional
-                        communication while you focus on growing
-                        your business.
+                        Tell us roughly how many emails you get and the hours
+                        you need covered. We&apos;ll suggest the right setup in a
+                        free consultation.
                     </p>
 
                     <Link

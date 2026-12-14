@@ -35,39 +35,39 @@ import {
 const inclusions = [
     {
         icon: MessageSquare,
-        title: "Customer Enquiries",
+        title: "Product Questions",
         description:
-            "Respond to customer questions about products, services, pricing, availability, and general business information.",
+            "Sizes, stock, prices and \"which one is right for me?\", answered from your own product information.",
     },
     {
         icon: ShoppingCart,
-        title: "Order Assistance",
+        title: "Order Status",
         description:
-            "Help customers with order status, shipping updates, delivery enquiries, and return or refund procedures.",
+            "\"Where's my order?\", delivery dates, address changes and tracking links.",
     },
     {
         icon: Headphones,
-        title: "Issue Resolution",
+        title: "Returns & Refunds",
         description:
-            "Handle common customer concerns using your approved guidelines and escalate complex issues to the appropriate team.",
+            "We explain your policy and start returns or refunds exactly the way you've set out.",
     },
     {
         icon: Users,
-        title: "Pre-Sales Assistance",
+        title: "Pre-Sales Help",
         description:
-            "Guide potential customers through product information, purchasing questions, and relevant service options.",
+            "Help undecided visitors choose and check out, instead of leaving your site.",
     },
     {
         icon: ClipboardList,
-        title: "Conversation Management",
+        title: "Smart Escalations",
         description:
-            "Organise customer conversations, maintain relevant records, and document issues requiring follow-up.",
+            "Anything outside the agreed rules goes to your team with full notes, so customers never repeat themselves.",
     },
     {
         icon: BarChart3,
-        title: "Support Reporting",
+        title: "Chat Reports",
         description:
-            "Provide agreed reporting on chat volumes, common enquiries, response performance, and recurring customer issues.",
+            "Regular summaries of chat volume, top questions and recurring problems, so you can fix the cause.",
     },
 ];
 
@@ -80,25 +80,25 @@ const audiences = [
         icon: ShoppingCart,
         title: "E-commerce Stores",
         description:
-            "Online stores handling product questions, order updates, shipping enquiries, and returns.",
+            "Lots of \"where's my order?\" and product questions every day.",
     },
     {
         icon: Layers,
         title: "D2C Brands",
         description:
-            "Direct-to-consumer brands looking to build stronger relationships with their customers.",
+            "You want every chat to sound like your brand, not a call centre.",
     },
     {
         icon: MessageSquare,
         title: "Growing Businesses",
         description:
-            "Businesses receiving increasing customer enquiries that need a structured support process.",
+            "Chats are piling up and nobody on your team really owns them.",
     },
     {
         icon: Globe2Icon,
-        title: "Online Service Providers",
+        title: "Service Businesses",
         description:
-            "Service-based businesses that need assistance answering website visitor and customer questions.",
+            "Visitors ask questions on your website before they book or buy.",
     },
 ];
 
@@ -110,30 +110,30 @@ const process = [
     {
         number: "01",
         icon: ClipboardList,
-        title: "Understand Your Business",
+        title: "Learn Your Business",
         description:
-            "We discuss your products, customers, common enquiries, support requirements, and preferred coverage hours.",
+            "Your products, policies, most common questions and the hours you need covered.",
     },
     {
         number: "02",
         icon: Settings,
-        title: "Set Up Workflows",
+        title: "Build Your Playbook",
         description:
-            "We establish response guidelines, escalation procedures, chat platform access, and communication processes.",
+            "Saved replies, tone of voice and escalation rules, all approved by you.",
     },
     {
         number: "03",
         icon: PlayCircle,
-        title: "Begin Chat Support",
+        title: "Go Live",
         description:
-            "Our assigned team starts handling customer conversations according to the agreed scope and schedule.",
+            "We start answering chats in the chat tool you already use.",
     },
     {
         number: "04",
         icon: BarChart3,
-        title: "Monitor & Improve",
+        title: "Review & Improve",
         description:
-            "We review service activity, share agreed updates, and refine workflows based on customer needs and feedback.",
+            "We share what customers ask most and keep the answers up to date.",
     },
 ];
 
@@ -144,27 +144,27 @@ const process = [
 const requirements = [
     {
         icon: BookOpen,
-        title: "Product & Service Information",
+        title: "Product & Policy Info",
         description:
-            "Product details, pricing information, policies, and answers to frequently asked customer questions.",
+            "Product details, prices, shipping, returns and your most common questions.",
     },
     {
         icon: KeyRound,
-        title: "Chat Platform Access",
+        title: "Access to Your Chat Tool",
         description:
-            "Appropriate access to your website chat platform or customer support software.",
+            "A login for your website chat or helpdesk, such as Tidio, Intercom, Gorgias or Zendesk.",
     },
     {
         icon: FileText,
-        title: "Support Guidelines",
+        title: "Your Rules",
         description:
-            "Approved response instructions, refund policies, escalation contacts, and communication preferences.",
+            "How you like to reply, what we can decide ourselves, and who handles exceptions.",
     },
     {
         icon: Users,
-        title: "Point of Contact",
+        title: "One Contact Person",
         description:
-            "A designated person from your business to coordinate onboarding, approvals, and escalations.",
+            "Someone on your side for questions, approvals and escalations.",
     },
 ];
 
@@ -175,37 +175,37 @@ const requirements = [
 const packages = [
     {
         icon: Clock3,
-        title: "Part-Time Support",
-        subtitle: "For businesses with moderate chat volumes",
+        title: "Part-Time",
+        subtitle: "Set hours each day, for steady chat volume",
         features: [
-            "Scheduled support hours",
-            "Customer enquiry handling",
-            "Basic conversation reporting",
-            "Agreed escalation procedures",
+            "Chats covered during agreed hours",
+            "Product questions and order help",
+            "Escalations to your team",
+            "Regular chat summary",
         ],
         highlighted: false,
     },
     {
         icon: UserRound,
-        title: "Dedicated Support",
-        subtitle: "For businesses needing consistent assistance",
+        title: "Full Business Day",
+        subtitle: "Consistent cover across your working day",
         features: [
-            "Assigned support resources",
-            "Agreed daily coverage",
-            "Brand-specific response guidelines",
-            "Regular communication and reporting",
+            "Team assigned to your brand",
+            "Full business-day coverage",
+            "Replies in your brand's tone",
+            "Regular updates and reporting",
         ],
         highlighted: true,
     },
     {
         icon: CalendarDays,
-        title: "Custom Coverage",
-        subtitle: "For businesses with specific operational needs",
+        title: "Extended & 24/7",
+        subtitle: "For high volume or customers in many time zones",
         features: [
-            "Flexible staffing arrangements",
-            "Extended or 24/7 coverage options",
-            "Custom workflows and escalation rules",
-            "Support scaled to expected chat demand",
+            "Evenings, weekends or 24/7",
+            "Team size matched to chat volume",
+            "Custom escalation rules",
+            "Extra cover for sales and busy seasons",
         ],
         highlighted: false,
     },
@@ -217,34 +217,34 @@ const packages = [
 
 const faqs = [
     {
-        question: "What types of customer enquiries can RiMax handle?",
+        question: "What kind of chats can you handle?",
         answer:
-            "We can assist with product questions, order updates, delivery enquiries, returns, refunds, general customer assistance, and pre-sales questions. The exact responsibilities are agreed upon during onboarding.",
+            "Product questions, order status, delivery, returns, refunds and pre-sales help. We agree the exact list with you before we start.",
     },
     {
-        question: "Can RiMax provide 24/7 live chat support?",
+        question: "Can you cover chats 24/7?",
         answer:
-            "Yes. We can discuss arranging 24/7 coverage based on your business requirements, expected chat volume, onboarding timeline, and agreed staffing arrangements.",
+            "Yes. Our office is open Monday to Friday, 7 AM to 5 PM (EST), and live chat cover can run evenings, weekends or 24/7, depending on your volume.",
     },
     {
-        question: "Do I need to change my existing live chat platform?",
+        question: "Do I need to change my chat tool?",
         answer:
-            "Not necessarily. We can discuss working with your existing chat platform, subject to its capabilities and the access required for our team.",
+            "No. We work in the tool you already use, as long as it lets you add team members.",
     },
     {
-        question: "How will your team learn about my business?",
+        question: "How will your team learn my business?",
         answer:
-            "We begin with an onboarding process covering your products, services, customer policies, frequently asked questions, brand communication guidelines, and escalation procedures.",
+            "We go through your products, policies and common questions, then build saved replies and rules that you approve before we go live.",
     },
     {
-        question: "How are complicated customer issues handled?",
+        question: "What happens with difficult chats?",
         answer:
-            "We follow your approved escalation procedures. Issues outside the agreed support scope are documented and referred to your designated internal contact or responsible team.",
+            "We follow your escalation rules. Anything we can't resolve goes to your team with full notes, so the customer doesn't have to repeat themselves.",
     },
     {
-        question: "Can I start with a small support package?",
+        question: "Can I start small?",
         answer:
-            "Yes. We can discuss part-time or limited-hours support initially and review opportunities to expand coverage as your customer enquiry volume grows.",
+            "Yes. You can start with part-time cover and add hours as your chat volume grows.",
     },
 ];
 
@@ -303,23 +303,21 @@ export default function LiveChatSupportPage() {
                     <div>
 
                         <p className="mb-5 text-sm font-bold uppercase tracking-[3px] text-blue-700">
-                            RiMax Customer Experience Solutions
+                            Live Chat Support
                         </p>
 
                         <h1 className="text-4xl font-extrabold leading-tight tracking-tight text-gray-900 sm:text-5xl lg:text-6xl">
-                            Professional
+                            Live chat that answers buyers
                             <span className="block text-blue-700">
-                                Live Chat Support
+                                while they&apos;re still on your site
                             </span>
-                            for Your Business
                         </h1>
 
                         <p className="mt-6 max-w-xl text-lg leading-8 text-gray-600">
-                            Give your customers a reliable way to connect
-                            with your business. RiMax helps manage live chat
-                            conversations, answer enquiries, assist with
-                            orders, and escalate issues through structured,
-                            brand-aligned support.
+                            Our trained team replies to your website and store
+                            chats in your brand&apos;s voice: product questions,
+                            order status, returns and pre-sales help, with
+                            anything tricky passed to you.
                         </p>
 
                         <div className="mt-8 flex flex-wrap gap-4">
@@ -336,7 +334,7 @@ export default function LiveChatSupportPage() {
                                 href="#service-includes"
                                 className="inline-flex items-center gap-2 rounded-xl border border-gray-300 bg-white px-7 py-4 font-semibold text-gray-800 transition hover:border-blue-500 hover:text-blue-700"
                             >
-                                Explore Live Chat Support
+                                See What&apos;s Included
                                 <ArrowRight size={18} />
                             </a>
 
@@ -346,17 +344,17 @@ export default function LiveChatSupportPage() {
 
                             <span className="flex items-center gap-2">
                                 <CheckCircle2 size={18} className="text-blue-700" />
-                                Flexible Coverage
+                                Up to 24/7 coverage
                             </span>
 
                             <span className="flex items-center gap-2">
                                 <CheckCircle2 size={18} className="text-blue-700" />
-                                Brand-Aligned Responses
+                                Replies in your brand&apos;s voice
                             </span>
 
                             <span className="flex items-center gap-2">
                                 <CheckCircle2 size={18} className="text-blue-700" />
-                                Structured Escalations
+                                Works in your chat tool
                             </span>
 
                         </div>
@@ -419,9 +417,9 @@ export default function LiveChatSupportPage() {
                                 <div className="flex justify-start">
 
                                     <div className="max-w-[85%] rounded-2xl rounded-tl-sm bg-gray-100 px-5 py-4 text-sm leading-6 text-gray-800">
-                                        Thank you! I'll check the
-                                        order information and guide
-                                        you through the next steps.
+                                        Thanks! Order #12345 shipped
+                                        yesterday and should arrive on
+                                        Thursday. Here&apos;s your tracking link.
                                     </div>
 
                                 </div>
@@ -433,7 +431,7 @@ export default function LiveChatSupportPage() {
                                 <ShieldCheck size={21} className="text-blue-700" />
 
                                 <p className="text-sm font-medium text-gray-700">
-                                    Professional, brand-aligned customer conversations
+                                    Answered in one conversation, no waiting for email
                                 </p>
 
                             </div>
@@ -459,8 +457,8 @@ export default function LiveChatSupportPage() {
 
                     <SectionHeading
                         label="What's Included"
-                        title="What Our Live Chat Support Covers"
-                        description="Practical customer-facing assistance tailored to your business processes and support guidelines."
+                        title="What we handle in your chats"
+                        description="The questions that fill your chat window every day, answered the way you would."
                     />
 
                     <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
@@ -507,9 +505,9 @@ export default function LiveChatSupportPage() {
                 <div className="mx-auto max-w-7xl px-6">
 
                     <SectionHeading
-                        label="Who We Help"
-                        title="Who Needs Live Chat Support?"
-                        description="Designed for businesses that want to make customer communication more organised and accessible."
+                        label="Who It's For"
+                        title="Is live chat support right for you?"
+                        description="It usually is if any of these sound familiar."
                     />
 
                     <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
@@ -556,9 +554,9 @@ export default function LiveChatSupportPage() {
                 <div className="mx-auto max-w-7xl px-6">
 
                     <SectionHeading
-                        label="Our Delivery Process"
-                        title="How RiMax Delivers Live Chat Support"
-                        description="A structured onboarding and delivery approach designed around your business requirements."
+                        label="How We Set It Up"
+                        title="From first call to answering chats"
+                        description="What happens after you contact us."
                     />
 
                     <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-4">
@@ -614,8 +612,8 @@ export default function LiveChatSupportPage() {
 
                     <SectionHeading
                         label="Getting Started"
-                        title="What We Need From Your Business"
-                        description="A few essential details help us prepare your support workflows and represent your brand accurately."
+                        title="What we'll need from you"
+                        description="A short list. Most businesses already have most of it."
                     />
 
                     <div className="grid gap-5 md:grid-cols-2">
@@ -656,9 +654,8 @@ export default function LiveChatSupportPage() {
                     <div className="mt-7 rounded-2xl border border-blue-100 bg-blue-50 p-5">
 
                         <p className="text-sm leading-7 text-blue-900">
-                            <strong>Note:</strong> Required access and onboarding
-                            information depend on your existing systems,
-                            support scope, and agreed responsibilities.
+                            <strong>Note:</strong> The exact list depends on your
+                            tools and the work you hand over.
                         </p>
 
                     </div>
@@ -676,9 +673,9 @@ export default function LiveChatSupportPage() {
                 <div className="mx-auto max-w-7xl px-6">
 
                     <SectionHeading
-                        label="Flexible Engagement"
-                        title="Choose the Right Support Arrangement"
-                        description="We discuss staffing, coverage, and responsibilities based on your customer demand and business goals."
+                        label="Coverage Options"
+                        title="Choose your coverage"
+                        description="Pick what fits today, and change it as you grow."
                     />
 
                     <div className="grid gap-6 lg:grid-cols-3">
@@ -749,8 +746,8 @@ export default function LiveChatSupportPage() {
                     </div>
 
                     <p className="mt-6 text-center text-sm leading-6 text-gray-500">
-                        Coverage schedules, staffing, pricing, and service
-                        responsibilities are confirmed during consultation.
+                        Hours, team size and pricing are agreed during your
+                        free consultation.
                     </p>
 
                 </div>
@@ -767,8 +764,7 @@ export default function LiveChatSupportPage() {
 
                     <SectionHeading
                         label="Common Questions"
-                        title="Live Chat Support FAQs"
-                        description="Answers to common questions about our live chat services and onboarding process."
+                        title="Live chat questions, answered"
                     />
 
                     <div className="grid items-start gap-4 md:grid-cols-2">
@@ -830,13 +826,13 @@ export default function LiveChatSupportPage() {
                     </p>
 
                     <h2 className="text-3xl font-extrabold leading-tight sm:text-4xl">
-                        Ready to Improve Your Customer Conversations?
+                        Stop losing sales to unanswered chats
                     </h2>
 
                     <p className="mx-auto mt-5 max-w-2xl text-lg leading-8 text-blue-100">
-                        Tell us about your business, expected chat volume,
-                        and support requirements. We'll discuss a suitable
-                        live chat support arrangement for your team.
+                        Tell us your chat volume and the hours you need
+                        covered. We&apos;ll suggest the right setup in a free
+                        consultation.
                     </p>
 
                     <Link

@@ -26,39 +26,39 @@ import {
 const services = [
     {
         icon: MessageCircle,
-        title: "Customer Enquiries",
+        title: "Every Customer Question",
         description:
-            "Assist customers with product information, service questions, and general support requests.",
+            "Product, sizing, stock and service questions answered clearly and quickly.",
     },
     {
         icon: ShoppingCart,
-        title: "Order Assistance",
+        title: "Orders, Returns & Refunds",
         description:
-            "Help customers with order status, delivery updates, returns, and refund enquiries.",
+            "Delivery updates, missing parcels, returns and refunds, handled by your policy.",
     },
     {
         icon: Headphones,
-        title: "Complaint Handling",
+        title: "Complaints, Handled Calmly",
         description:
-            "Address customer concerns professionally and escalate issues requiring further attention.",
+            "Unhappy customers listened to and helped, with real problems passed to your team.",
     },
     {
         icon: ClipboardList,
-        title: "Ticket Management",
+        title: "Tickets Tracked to the End",
         description:
-            "Organise support requests, track pending issues, and maintain customer interaction records.",
+            "Every request logged and followed until it's closed, so nothing slips through.",
     },
     {
         icon: RefreshCcw,
-        title: "Customer Follow-Ups",
+        title: "Proactive Follow-Ups",
         description:
-            "Follow up on unresolved requests and communicate updates based on agreed procedures.",
+            "Customers updated before they have to ask, \"where's my refund?\"",
     },
     {
         icon: Users,
-        title: "Multichannel Coordination",
+        title: "One Team, Every Channel",
         description:
-            "Coordinate customer requests across agreed communication channels and support systems.",
+            "Email, live chat, WhatsApp, social messages and marketplace inboxes, covered by one team.",
     },
 ];
 
@@ -67,10 +67,10 @@ const services = [
 ================================== */
 
 const audiences = [
-    "E-commerce businesses managing orders and customer enquiries",
-    "D2C brands building structured customer service operations",
-    "Growing companies receiving increasing support requests",
-    "Product-based businesses managing returns and complaints",
+    "Customer messages arrive on five channels and nobody sees them all",
+    "Returns and complaints take more time than selling",
+    "You're answering customers late at night or at weekends",
+    "Replies are slow and reviews are starting to show it",
 ];
 
 /* ==================================
@@ -80,27 +80,27 @@ const audiences = [
 const process = [
     {
         number: "01",
-        title: "Understand",
+        title: "Learn",
         description:
-            "We review your business, customer support requirements, and existing processes.",
+            "Your products, policies, channels and the hours you need covered.",
     },
     {
         number: "02",
         title: "Prepare",
         description:
-            "We establish communication guidelines, support workflows, and escalation procedures.",
+            "Reply templates, complaint rules and escalation contacts, approved by you.",
     },
     {
         number: "03",
         title: "Support",
         description:
-            "Our assigned resources handle customer requests through agreed channels and schedules.",
+            "We answer your customers on every agreed channel, inside your own tools.",
     },
     {
         number: "04",
         title: "Review",
         description:
-            "We share agreed updates, review recurring issues, and refine support processes.",
+            "We flag recurring problems, like a product that keeps getting returned, so you can fix the cause.",
     },
 ];
 
@@ -109,10 +109,10 @@ const process = [
 ================================== */
 
 const requirements = [
-    "Product details, service information, and company policies",
-    "Access to agreed customer support platforms",
-    "Approved response guidelines and escalation procedures",
-    "A designated contact for approvals and complex issues",
+    "Product details, policies and your most common questions",
+    "Access to the channels we'll cover, such as your helpdesk, inbox, chat or WhatsApp Business",
+    "Your rules for complaints, refunds and exceptions",
+    "One contact person for approvals and escalations",
 ];
 
 /* ==================================
@@ -121,33 +121,33 @@ const requirements = [
 
 const packages = [
     {
-        title: "Part-Time Support",
-        subtitle: "For businesses with moderate support needs",
+        title: "Part-Time",
+        subtitle: "Set hours each day, for steady volume",
         icon: Clock3,
         features: [
-            "Scheduled customer assistance",
-            "General enquiry handling",
-            "Basic support coordination",
+            "Customers answered during agreed hours",
+            "Orders, returns and questions",
+            "Escalations to your team",
         ],
     },
     {
-        title: "Dedicated Support",
-        subtitle: "For businesses needing consistent assistance",
+        title: "Full Business Day",
+        subtitle: "For a steady flow of customers on several channels",
         icon: Users,
         features: [
-            "Assigned support resources",
-            "Customer issue and ticket management",
-            "Regular communication and reporting",
+            "Team assigned to your brand",
+            "All agreed channels covered",
+            "Regular updates and reporting",
         ],
     },
     {
-        title: "Custom Coverage",
-        subtitle: "For growing or complex support requirements",
+        title: "Extended & 24/7",
+        subtitle: "For high volume or customers in many time zones",
         icon: CalendarDays,
         features: [
-            "Flexible staffing arrangements",
-            "Extended or 24/7 coverage options",
-            "Custom support workflows",
+            "Evenings, weekends or 24/7",
+            "Team size matched to your volume",
+            "Extra cover for sales and busy seasons",
         ],
     },
 ];
@@ -158,34 +158,34 @@ const packages = [
 
 const faqs = [
     {
-        question: "What customer support activities can RiMax handle?",
+        question: "Which channels can you cover?",
         answer:
-            "We can assist with general enquiries, product questions, order updates, returns, complaints, ticket management, and customer follow-ups based on the agreed service scope.",
+            "Email, live chat, WhatsApp Business, social media messages and marketplace inboxes such as Amazon or eBay. We agree the exact channels with you.",
     },
     {
-        question: "Can RiMax support customers across multiple channels?",
+        question: "How is this different from Live Chat or Email Support?",
         answer:
-            "Yes. We can discuss coordinating support across email, live chat, and other agreed communication channels, depending on your systems and operational requirements.",
+            "Those cover one channel each. Customer Support brings all your channels under one team, so every customer gets the same answer wherever they write.",
     },
     {
-        question: "Can you provide 24/7 customer support?",
+        question: "Can you support customers 24/7?",
         answer:
-            "Extended or 24/7 coverage can be arranged depending on expected support volume, staffing requirements, onboarding timelines, and the agreed service arrangement.",
+            "Yes. Our office is open Monday to Friday, 7 AM to 5 PM (EST), and customer support can run evenings, weekends or 24/7, depending on your volume.",
     },
     {
-        question: "How are complicated customer complaints handled?",
+        question: "How do you handle angry customers?",
         answer:
-            "Our team follows your approved complaint-handling procedures. Issues requiring management decisions, exceptions, or specialised assistance are escalated to your designated contact.",
+            "Calmly, using your complaint rules. Anything that needs a manager's decision goes to your contact person with full notes.",
     },
     {
-        question: "Will your team follow our brand guidelines?",
+        question: "Will replies sound like our brand?",
         answer:
-            "Yes. During onboarding, we review your communication standards, approved responses, business policies, and customer service procedures.",
+            "Yes. We use your tone guide and templates, or build them with you, and you approve them before we start.",
     },
     {
-        question: "Can we increase support as our business grows?",
+        question: "Can we add more cover as we grow?",
         answer:
-            "Yes. We can review support requirements and discuss adjusting staffing, working hours, and service responsibilities as your business needs change.",
+            "Yes. Start with what you need now and add hours, channels or team members as your business grows.",
     },
 ];
 
@@ -241,22 +241,21 @@ export default function CustomerSupportPage() {
 
                     <div>
                         <p className="mb-4 text-sm font-bold uppercase tracking-[3px] text-orange-700">
-                            RiMax Customer Experience Solutions
+                            Customer Support
                         </p>
 
                         <h1 className="text-4xl font-extrabold leading-tight text-gray-900 sm:text-5xl lg:text-6xl">
-                            Professional
+                            Every customer answered,
                             <span className="block text-orange-700">
-                                Customer Support
+                                on every channel
                             </span>
-                            for Your Business
                         </h1>
 
                         <p className="mt-6 max-w-xl text-lg leading-8 text-gray-600">
-                            Build stronger customer relationships with
-                            organised support, professional communication,
-                            complaint handling, and reliable assistance
-                            throughout the customer journey.
+                            One RiMax team looks after your customers across
+                            email, chat, WhatsApp and social messages: orders,
+                            returns, complaints and questions, all answered the
+                            way you would.
                         </p>
 
                         <div className="mt-8 flex flex-wrap gap-4">
@@ -273,7 +272,7 @@ export default function CustomerSupportPage() {
                                 href="#customer-services"
                                 className="inline-flex items-center gap-2 rounded-xl border border-gray-300 bg-white px-7 py-4 font-semibold text-gray-800 transition hover:border-orange-400"
                             >
-                                Explore Customer Support
+                                See What&apos;s Included
                                 <ArrowRight size={18} />
                             </a>
 
@@ -283,17 +282,17 @@ export default function CustomerSupportPage() {
 
                             <span className="flex items-center gap-2">
                                 <CheckCircle2 size={18} className="text-orange-600" />
-                                Flexible Coverage
+                                All channels, one team
                             </span>
 
                             <span className="flex items-center gap-2">
                                 <CheckCircle2 size={18} className="text-orange-600" />
-                                Structured Workflows
+                                Up to 24/7 coverage
                             </span>
 
                             <span className="flex items-center gap-2">
                                 <CheckCircle2 size={18} className="text-orange-600" />
-                                Brand-Aligned Support
+                                Replies in your brand&apos;s voice
                             </span>
 
                         </div>
@@ -311,11 +310,11 @@ export default function CustomerSupportPage() {
 
                             <div>
                                 <h2 className="text-xl font-bold text-gray-900">
-                                    Customer Care Overview
+                                    How a request is handled
                                 </h2>
 
                                 <p className="text-sm text-gray-500">
-                                    Example support workflow
+                                    Example: a late delivery
                                 </p>
                             </div>
 
@@ -331,11 +330,11 @@ export default function CustomerSupportPage() {
 
                                 <div>
                                     <h3 className="font-semibold text-gray-900">
-                                        Customer Request
+                                        1. Customer writes in
                                     </h3>
 
                                     <p className="mt-1 text-sm leading-6 text-gray-600">
-                                        Receive and understand the customer's enquiry.
+                                        &quot;My order hasn&apos;t arrived and it&apos;s been a week.&quot;
                                     </p>
                                 </div>
                             </div>
@@ -348,11 +347,11 @@ export default function CustomerSupportPage() {
 
                                 <div>
                                     <h3 className="font-semibold text-gray-900">
-                                        Review & Assist
+                                        2. We check and act
                                     </h3>
 
                                     <p className="mt-1 text-sm leading-6 text-gray-600">
-                                        Check available information and follow approved procedures.
+                                        Tracking checked, courier contacted, customer updated the same day.
                                     </p>
                                 </div>
                             </div>
@@ -365,11 +364,11 @@ export default function CustomerSupportPage() {
 
                                 <div>
                                     <h3 className="font-semibold text-gray-900">
-                                        Resolve or Escalate
+                                        3. Resolved or escalated
                                     </h3>
 
                                     <p className="mt-1 text-sm leading-6 text-gray-600">
-                                        Provide the next steps or refer the issue to the responsible team.
+                                        Parcel found, or a replacement offered under your policy.
                                     </p>
                                 </div>
                             </div>
@@ -378,7 +377,7 @@ export default function CustomerSupportPage() {
 
                         <div className="mt-5 flex items-center gap-2 text-sm font-medium text-orange-700">
                             <ShieldCheck size={18} />
-                            Clear, professional customer communication
+                            One owner from first message to resolution
                         </div>
 
                     </div>
@@ -399,8 +398,8 @@ export default function CustomerSupportPage() {
 
                     <SectionHeading
                         label="What's Included"
-                        title="What Our Customer Support Covers"
-                        description="Practical assistance designed around your customers, products, and business processes."
+                        title="Everything your customers need, handled"
+                        description="From the first question to the last follow-up, on whichever channel they use."
                     />
 
                     <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -451,7 +450,7 @@ export default function CustomerSupportPage() {
                             <Users size={26} className="text-orange-700" />
 
                             <h2 className="text-2xl font-bold text-gray-900">
-                                Who Needs Customer Support?
+                                Sound familiar?
                             </h2>
                         </div>
 
@@ -483,7 +482,7 @@ export default function CustomerSupportPage() {
                             <FileText size={26} className="text-orange-700" />
 
                             <h2 className="text-2xl font-bold text-gray-900">
-                                What We Need From You
+                                What we&apos;ll need from you
                             </h2>
                         </div>
 
@@ -519,8 +518,8 @@ export default function CustomerSupportPage() {
                 <div className="mx-auto max-w-7xl px-6">
 
                     <SectionHeading
-                        label="Our Process"
-                        title="How RiMax Delivers Customer Support"
+                        label="How We Set It Up"
+                        title="From first call to happy customers"
                     />
 
                     <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
@@ -560,9 +559,9 @@ export default function CustomerSupportPage() {
                 <div className="mx-auto max-w-7xl px-6">
 
                     <SectionHeading
-                        label="Flexible Support"
-                        title="Customer Support Engagement Models"
-                        description="Support arrangements designed around your operational needs."
+                        label="Coverage Options"
+                        title="Choose your coverage"
+                        description="Pick what fits today, and change it as you grow."
                     />
 
                     <div className="grid gap-5 md:grid-cols-3">
@@ -626,8 +625,8 @@ export default function CustomerSupportPage() {
                     </div>
 
                     <p className="mt-5 text-center text-sm text-gray-500">
-                        Coverage, staffing, pricing, and responsibilities
-                        are confirmed during consultation.
+                        Hours, channels, team size and pricing are agreed during
+                        your free consultation.
                     </p>
 
                 </div>
@@ -643,7 +642,7 @@ export default function CustomerSupportPage() {
 
                     <SectionHeading
                         label="Common Questions"
-                        title="Customer Support FAQs"
+                        title="Customer support questions, answered"
                     />
 
                     <div className="grid items-start gap-4 md:grid-cols-2">
@@ -686,14 +685,13 @@ export default function CustomerSupportPage() {
                 <div className="mx-auto max-w-4xl px-6 text-center">
 
                     <h2 className="text-3xl font-extrabold sm:text-4xl">
-                        Ready to Improve Your Customer Support?
+                        Give every customer a fast, friendly answer
                     </h2>
 
                     <p className="mx-auto mt-4 max-w-2xl leading-8 text-orange-50">
-                        Tell us about your customers, support volume,
-                        and operational requirements. We'll discuss
-                        a suitable customer support arrangement
-                        for your business.
+                        Tell us which channels your customers use and the
+                        hours you need covered. We&apos;ll suggest the right setup
+                        in a free consultation.
                     </p>
 
                     <Link

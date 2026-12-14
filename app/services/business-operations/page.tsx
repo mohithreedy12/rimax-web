@@ -28,39 +28,39 @@ import {
 const services = [
     {
         icon: Package,
-        title: "Order Coordination",
+        title: "Order Processing",
         description:
-            "Track order information, coordinate updates, and assist with routine order-related processes.",
+            "New orders checked, entered and passed to fulfilment, with problem orders flagged early.",
     },
     {
         icon: ClipboardList,
-        title: "Administrative Assistance",
+        title: "Product Listings",
         description:
-            "Support data entry, document organisation, scheduling, and everyday administrative tasks.",
-    },
-    {
-        icon: Workflow,
-        title: "Workflow Management",
-        description:
-            "Organise recurring tasks, track progress, and coordinate activities across agreed workflows.",
+            "New products uploaded, prices and stock updated, and descriptions kept accurate across your store.",
     },
     {
         icon: FileSpreadsheet,
-        title: "Data & Record Management",
+        title: "Data Entry & Records",
         description:
-            "Maintain spreadsheets, update business records, and organise operational information.",
+            "Spreadsheets, customer records and order data kept clean and up to date.",
+    },
+    {
+        icon: Workflow,
+        title: "Supplier & Courier Follow-Ups",
+        description:
+            "Chasing suppliers, couriers and partners for updates, so you don't have to.",
     },
     {
         icon: CalendarCheck,
-        title: "Task Follow-Ups",
+        title: "Daily Admin",
         description:
-            "Monitor pending tasks, follow up with responsible teams, and share relevant updates.",
+            "Inbox sorting, scheduling, document filing and the small tasks that pile up every day.",
     },
     {
         icon: BarChart3,
-        title: "Operational Reporting",
+        title: "Simple Reports",
         description:
-            "Prepare agreed activity summaries, task reports, and operational status updates.",
+            "Daily or weekly summaries of orders, stock and open tasks, in the format you prefer.",
     },
 ];
 
@@ -69,10 +69,10 @@ const services = [
 ================================== */
 
 const audiences = [
-    "E-commerce businesses managing orders and daily operations",
-    "D2C brands coordinating fulfilment and administrative tasks",
-    "Growing businesses needing organised back-office support",
-    "Small teams looking to reduce repetitive operational work",
+    "You spend evenings entering orders and updating spreadsheets",
+    "New products wait days before they're listed",
+    "Chasing suppliers and couriers eats into your week",
+    "Small tasks pile up because nobody owns them",
 ];
 
 /* ==================================
@@ -82,27 +82,27 @@ const audiences = [
 const process = [
     {
         number: "01",
-        title: "Understand",
+        title: "List the Work",
         description:
-            "We review your daily operations, recurring tasks, and support priorities.",
+            "We go through the tasks you do every day and pick the ones to hand over.",
     },
     {
         number: "02",
-        title: "Organise",
+        title: "Write It Down",
         description:
-            "We define responsibilities, workflows, access requirements, and reporting methods.",
+            "Step-by-step checklists for each task, approved by you, so it's done the same way every time.",
     },
     {
         number: "03",
-        title: "Execute",
+        title: "Take It Over",
         description:
-            "Our assigned resources handle agreed operational tasks and coordinate updates.",
+            "Our team does the work daily, inside your tools, and flags anything unusual.",
     },
     {
         number: "04",
-        title: "Review",
+        title: "Report & Refine",
         description:
-            "We share progress reports, review pending activities, and refine workflows.",
+            "You get regular updates, and we look for faster ways to do the same work.",
     },
 ];
 
@@ -111,10 +111,10 @@ const process = [
 ================================== */
 
 const requirements = [
-    "Clear task descriptions and operational guidelines",
-    "Appropriate access to required business tools",
-    "Existing workflows, templates, and reference documents",
-    "A designated contact for approvals and coordination",
+    "A list or quick walkthrough of the tasks you want to hand over",
+    "Access to the tools involved, such as your store admin, spreadsheets or order system",
+    "Any templates, price lists or documents we'll work from",
+    "One contact person for approvals and questions",
 ];
 
 /* ==================================
@@ -123,33 +123,33 @@ const requirements = [
 
 const packages = [
     {
-        title: "Part-Time Assistance",
-        subtitle: "For occasional operational tasks",
+        title: "Part-Time",
+        subtitle: "A few hours a day for routine tasks",
         icon: Clock3,
         features: [
-            "Scheduled administrative support",
-            "Routine task coordination",
-            "Basic activity updates",
+            "Agreed daily task list",
+            "Order and data updates",
+            "End-of-day summary",
         ],
     },
     {
-        title: "Dedicated Operations Support",
-        subtitle: "For consistent daily assistance",
+        title: "Full Business Day",
+        subtitle: "For a steady daily workload",
         icon: Users,
         features: [
-            "Assigned operational resources",
-            "Recurring workflow management",
-            "Regular reporting and coordination",
+            "Team assigned to your business",
+            "Orders, listings and admin covered",
+            "Regular updates and reporting",
         ],
     },
     {
-        title: "Custom Operations Support",
-        subtitle: "For changing business requirements",
+        title: "Flexible & Seasonal",
+        subtitle: "For changing or busy periods",
         icon: CalendarDays,
         features: [
-            "Flexible staffing arrangements",
-            "Customised task responsibilities",
-            "Scalable operational coverage",
+            "Extra hands for sales and launches",
+            "Team size matched to workload",
+            "Extended hours when you need them",
         ],
     },
 ];
@@ -160,34 +160,34 @@ const packages = [
 
 const faqs = [
     {
-        question: "What business operations can RiMax manage?",
+        question: "What kind of tasks can you take over?",
         answer:
-            "We can assist with order coordination, administrative tasks, data entry, record management, workflow tracking, follow-ups, and operational reporting based on the agreed service scope.",
+            "Order processing, product listings, data entry, supplier and courier follow-ups, daily admin and simple reporting. We agree the exact task list with you.",
     },
     {
-        question: "Can RiMax work with our existing business tools?",
+        question: "Can you work in our existing tools?",
         answer:
-            "Yes. We can discuss using your existing spreadsheets, task management platforms, order management systems, and other tools, subject to access and system compatibility.",
+            "Yes. We work in your store admin, spreadsheets, order system and task tools, so nothing changes on your side.",
     },
     {
         question: "Do you support e-commerce operations?",
         answer:
-            "Yes. Our proposed support arrangements can include order tracking, fulfilment coordination, record updates, and routine administrative activities for e-commerce businesses.",
+            "Yes. Orders, listings, stock updates and fulfilment follow-ups for stores like Shopify, WooCommerce, Amazon and eBay are a core part of this service.",
     },
     {
-        question: "How will tasks be assigned and monitored?",
+        question: "How do we keep track of the work?",
         answer:
-            "We establish agreed task lists, priorities, communication channels, and reporting procedures during onboarding.",
+            "Each task has an agreed checklist, and you get regular updates showing what's done and what needs your attention.",
     },
     {
-        question: "Will RiMax make business decisions on our behalf?",
+        question: "Will you make decisions for us?",
         answer:
-            "We handle agreed operational activities according to your instructions. Decisions requiring management approval, financial authorisation, or policy exceptions remain with your designated team.",
+            "No. We follow your instructions. Anything that needs approval, like refunds above a limit, payments or policy exceptions, comes back to you.",
     },
     {
-        question: "Can we start with part-time support?",
+        question: "Can we start part-time?",
         answer:
-            "Yes. We can discuss a part-time arrangement initially and review additional support requirements as your operations grow.",
+            "Yes. You can start with a few hours a day and add more as your operations grow.",
     },
 ];
 
@@ -243,21 +243,21 @@ export default function BusinessOperationsPage() {
 
                     <div>
                         <p className="mb-4 text-sm font-bold uppercase tracking-[3px] text-purple-700">
-                            RiMax Business Operations Solutions
+                            Business Operations
                         </p>
 
                         <h1 className="text-4xl font-extrabold leading-tight text-gray-900 sm:text-5xl lg:text-6xl">
-                            Simplify Your
+                            Hand over the busywork,
                             <span className="block text-purple-700">
-                                Business Operations
+                                keep the business
                             </span>
                         </h1>
 
                         <p className="mt-6 max-w-xl text-lg leading-8 text-gray-600">
-                            Keep daily operations organised with
-                            practical administrative assistance,
-                            order coordination, workflow management,
-                            and reliable back-office support.
+                            Orders, product listings, data entry and supplier
+                            follow-ups, handled every day by a RiMax team, so
+                            your time goes into growing the business, not
+                            running the back office.
                         </p>
 
                         <div className="mt-8 flex flex-wrap gap-4">
@@ -274,7 +274,7 @@ export default function BusinessOperationsPage() {
                                 href="#operations-services"
                                 className="inline-flex items-center gap-2 rounded-xl border border-gray-300 bg-white px-7 py-4 font-semibold text-gray-800 transition hover:border-purple-400"
                             >
-                                Explore Our Services
+                                See What&apos;s Included
                                 <ArrowRight size={18} />
                             </a>
 
@@ -287,7 +287,7 @@ export default function BusinessOperationsPage() {
                                     size={18}
                                     className="text-purple-700"
                                 />
-                                Flexible Support
+                                Done daily, by checklist
                             </span>
 
                             <span className="flex items-center gap-2">
@@ -295,7 +295,7 @@ export default function BusinessOperationsPage() {
                                     size={18}
                                     className="text-purple-700"
                                 />
-                                Organised Workflows
+                                Works in your tools
                             </span>
 
                             <span className="flex items-center gap-2">
@@ -303,7 +303,7 @@ export default function BusinessOperationsPage() {
                                     size={18}
                                     className="text-purple-700"
                                 />
-                                Task Coordination
+                                Start part-time
                             </span>
 
                         </div>
@@ -324,11 +324,11 @@ export default function BusinessOperationsPage() {
 
                             <div>
                                 <h2 className="text-xl font-bold text-gray-900">
-                                    Operations Overview
+                                    A typical morning
                                 </h2>
 
                                 <p className="text-sm text-gray-500">
-                                    Example task workflow
+                                    Example: online store back office
                                 </p>
                             </div>
 
@@ -345,11 +345,11 @@ export default function BusinessOperationsPage() {
 
                                 <div>
                                     <h3 className="font-semibold text-gray-900">
-                                        Task Received
+                                        42 new orders
                                     </h3>
 
                                     <p className="mt-1 text-sm leading-6 text-gray-600">
-                                        Review task details, priority, and required information.
+                                        Checked, entered and sent to fulfilment. 2 address problems flagged.
                                     </p>
                                 </div>
 
@@ -364,11 +364,11 @@ export default function BusinessOperationsPage() {
 
                                 <div>
                                     <h3 className="font-semibold text-gray-900">
-                                        Work in Progress
+                                        15 products updated
                                     </h3>
 
                                     <p className="mt-1 text-sm leading-6 text-gray-600">
-                                        Follow approved steps and coordinate with relevant teams.
+                                        New stock listed, prices changed and sold-out items hidden.
                                     </p>
                                 </div>
 
@@ -383,11 +383,11 @@ export default function BusinessOperationsPage() {
 
                                 <div>
                                     <h3 className="font-semibold text-gray-900">
-                                        Update & Report
+                                        Summary sent
                                     </h3>
 
                                     <p className="mt-1 text-sm leading-6 text-gray-600">
-                                        Record progress, flag blockers, and share task updates.
+                                        What&apos;s done, what&apos;s waiting, and what needs your OK.
                                     </p>
                                 </div>
 
@@ -397,7 +397,7 @@ export default function BusinessOperationsPage() {
 
                         <div className="mt-5 flex items-center gap-2 text-sm font-medium text-purple-700">
                             <ShieldCheck size={18} />
-                            Structured, process-driven operations
+                            Your back office, done before lunch
                         </div>
 
                     </div>
@@ -418,8 +418,8 @@ export default function BusinessOperationsPage() {
 
                     <SectionHeading
                         label="What's Included"
-                        title="What Our Operations Support Covers"
-                        description="Practical back-office assistance tailored to your daily business requirements."
+                        title="The work we take off your desk"
+                        description="The repeat tasks that keep your business running, done every day."
                     />
 
                     <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -476,7 +476,7 @@ export default function BusinessOperationsPage() {
                             />
 
                             <h2 className="text-2xl font-bold text-gray-900">
-                                Who Needs Operations Support?
+                                Sound familiar?
                             </h2>
                         </div>
 
@@ -514,7 +514,7 @@ export default function BusinessOperationsPage() {
                             />
 
                             <h2 className="text-2xl font-bold text-gray-900">
-                                What We Need From You
+                                What we&apos;ll need from you
                             </h2>
                         </div>
 
@@ -553,8 +553,8 @@ export default function BusinessOperationsPage() {
                 <div className="mx-auto max-w-7xl px-6">
 
                     <SectionHeading
-                        label="Our Process"
-                        title="How RiMax Supports Your Operations"
+                        label="How We Set It Up"
+                        title="From your to-do list to ours"
                     />
 
                     <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
@@ -594,9 +594,9 @@ export default function BusinessOperationsPage() {
                 <div className="mx-auto max-w-7xl px-6">
 
                     <SectionHeading
-                        label="Flexible Engagement"
-                        title="Business Operations Support Options"
-                        description="Choose an arrangement based on your workload, priorities, and operational requirements."
+                        label="Support Options"
+                        title="Choose how much help you need"
+                        description="Pick what fits today, and change it as you grow."
                     />
 
                     <div className="grid gap-5 md:grid-cols-3">
@@ -663,8 +663,8 @@ export default function BusinessOperationsPage() {
                     </div>
 
                     <p className="mt-5 text-center text-sm text-gray-500">
-                        Staffing, schedules, pricing, and responsibilities
-                        are confirmed during consultation.
+                        Hours, team size and pricing are agreed during your
+                        free consultation.
                     </p>
 
                 </div>
@@ -680,7 +680,7 @@ export default function BusinessOperationsPage() {
 
                     <SectionHeading
                         label="Common Questions"
-                        title="Business Operations FAQs"
+                        title="Business operations questions, answered"
                     />
 
                     <div className="grid items-start gap-4 md:grid-cols-2">
@@ -723,13 +723,12 @@ export default function BusinessOperationsPage() {
                 <div className="mx-auto max-w-4xl px-6 text-center">
 
                     <h2 className="text-3xl font-extrabold sm:text-4xl">
-                        Ready to Simplify Your Daily Operations?
+                        Get your evenings back
                     </h2>
 
                     <p className="mx-auto mt-4 max-w-2xl leading-8 text-purple-100">
-                        Tell us about your operational tasks, workload,
-                        and support requirements. We'll discuss a
-                        suitable business operations support arrangement.
+                        Tell us which tasks take up your day. We&apos;ll suggest
+                        what to hand over, and how, in a free consultation.
                     </p>
 
                     <Link

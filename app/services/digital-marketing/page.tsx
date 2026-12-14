@@ -28,39 +28,39 @@ import {
 const services = [
     {
         icon: Megaphone,
-        title: "Campaign Coordination",
+        title: "Campaign Planning",
         description:
-            "Assist with planning, organising, and coordinating digital marketing campaigns across agreed channels.",
-    },
-    {
-        icon: PenTool,
-        title: "Marketing Content",
-        description:
-            "Prepare promotional copy, campaign messages, product descriptions, and marketing materials.",
+            "Launches, sales and seasonal offers planned step by step, with dates, channels and who does what.",
     },
     {
         icon: Image,
-        title: "Advertising Creatives",
+        title: "Ad Creatives",
         description:
-            "Create promotional graphics, banners, and ad creatives using your brand assets and guidelines.",
+            "Ad images, banners and short video edits in the right sizes for each platform, made from your brand assets.",
     },
     {
         icon: Target,
-        title: "Advertising Support",
+        title: "Ad Setup & Monitoring",
         description:
-            "Assist with ad preparation, campaign setup, and monitoring based on approved budgets and instructions.",
+            "Campaigns set up on platforms like Meta and Google Ads within your approved budget, and checked daily.",
     },
     {
         icon: Send,
-        title: "Promotional Activities",
+        title: "Email Campaigns",
         description:
-            "Coordinate approved offers, product launches, and promotional communications.",
+            "Newsletters, offers and product launch emails written, designed and scheduled in your email tool.",
+    },
+    {
+        icon: PenTool,
+        title: "Marketing Copy",
+        description:
+            "Product descriptions, ad text, landing page copy and offer messages that sound like your brand.",
     },
     {
         icon: BarChart3,
-        title: "Marketing Reporting",
+        title: "Clear Reporting",
         description:
-            "Prepare reports covering campaign activity, available performance metrics, and marketing updates.",
+            "What ran, what it cost and what it brought in, in plain language, with ideas for next time.",
     },
 ];
 
@@ -69,10 +69,10 @@ const services = [
 ================================== */
 
 const audiences = [
-    "E-commerce businesses promoting products and offers",
-    "D2C brands planning digital marketing campaigns",
-    "Startups needing marketing execution assistance",
-    "Growing businesses with limited in-house marketing resources",
+    "You have a launch or sale coming up and no one to run it",
+    "Your ads are set up but nobody checks them regularly",
+    "Your email list exists, but you rarely send anything",
+    "You need marketing help but can't hire a full in-house team",
 ];
 
 /* ==================================
@@ -82,27 +82,27 @@ const audiences = [
 const process = [
     {
         number: "01",
-        title: "Discover",
+        title: "Goals & Budget",
         description:
-            "We understand your business goals, audience, marketing channels, and campaign requirements.",
+            "What you want to achieve, who you're selling to, and the budget you're comfortable with.",
     },
     {
         number: "02",
-        title: "Plan",
+        title: "Campaign Plan",
         description:
-            "We prepare campaign tasks, content requirements, timelines, and approval workflows.",
+            "Channels, dates, creatives and messages, sent to you for approval before anything runs.",
     },
     {
         number: "03",
-        title: "Execute",
+        title: "Launch",
         description:
-            "We create approved marketing materials and coordinate agreed campaign activities.",
+            "Ads, emails and posts go live, and we watch the first results closely.",
     },
     {
         number: "04",
-        title: "Review",
+        title: "Report & Improve",
         description:
-            "We share campaign updates, review available metrics, and discuss improvements.",
+            "A plain-language report on results, and changes to do better next time.",
     },
 ];
 
@@ -111,10 +111,10 @@ const process = [
 ================================== */
 
 const requirements = [
-    "Brand guidelines, product details, and marketing objectives",
-    "Approved access to relevant marketing platforms",
-    "Campaign budgets, offers, and promotional information",
-    "A designated contact for creative and campaign approvals",
+    "Your goals, products and any upcoming offers or launches",
+    "Brand assets: logo, colours, product photos and videos",
+    "Access to your ad accounts and email tool (we never pay from our own accounts)",
+    "Your ad budget, and one contact person for approvals",
 ];
 
 /* ==================================
@@ -123,33 +123,33 @@ const requirements = [
 
 const packages = [
     {
-        title: "Campaign-Based Support",
-        subtitle: "For individual promotions or launches",
+        title: "Single Campaign",
+        subtitle: "For one launch, sale or seasonal push",
         icon: Clock3,
         features: [
-            "Specific campaign assistance",
-            "Promotional content preparation",
-            "Campaign activity updates",
+            "Campaign plan and creatives",
+            "Ads and emails set up and launched",
+            "Results report at the end",
         ],
     },
     {
-        title: "Ongoing Marketing Support",
-        subtitle: "For regular marketing activities",
+        title: "Monthly Marketing",
+        subtitle: "For brands that market every month",
         icon: Users,
         features: [
-            "Recurring campaign coordination",
-            "Marketing creatives and content",
-            "Regular activity reporting",
+            "Ongoing ads and email campaigns",
+            "Fresh creatives each month",
+            "Monthly report and plan",
         ],
     },
     {
-        title: "Custom Marketing Support",
-        subtitle: "For specific business requirements",
+        title: "Custom Support",
+        subtitle: "Work alongside your own team or agency",
         icon: CalendarDays,
         features: [
-            "Flexible campaign arrangements",
-            "Custom marketing responsibilities",
-            "Multi-channel coordination",
+            "Creatives or copy only",
+            "Extra hands for busy seasons",
+            "Tasks agreed around your team",
         ],
     },
 ];
@@ -160,34 +160,34 @@ const packages = [
 
 const faqs = [
     {
-        question: "What digital marketing activities can RiMax support?",
+        question: "What marketing work can you take on?",
         answer:
-            "We can assist with campaign coordination, marketing content, promotional creatives, advertising preparation, product promotions, and reporting based on the agreed scope.",
+            "Campaign planning, ad creatives, ad setup and monitoring, email campaigns, marketing copy and reporting. We agree the exact scope with you.",
     },
     {
-        question: "Can RiMax help with paid advertising?",
+        question: "Do you run paid ads?",
         answer:
-            "Yes. We can discuss supporting campaign preparation, creative development, setup, and monitoring on agreed advertising platforms. Advertising budgets and approvals remain under your control.",
+            "Yes. We set up and monitor ads on platforms like Meta and Google Ads, inside your own ad accounts. Budgets and approvals stay with you.",
     },
     {
-        question: "Do you create advertising graphics and promotional content?",
+        question: "Is the ad budget included in your fee?",
         answer:
-            "Yes. We can prepare banners, promotional graphics, captions, and marketing copy using your brand assets and approved guidelines.",
+            "No. Your ad spend is paid directly to the platform from your account and is separate from our fee, unless we agree otherwise.",
     },
     {
-        question: "Will RiMax guarantee leads or sales?",
+        question: "Can you guarantee sales or leads?",
         answer:
-            "No specific leads, sales, or advertising results are guaranteed. Campaign performance depends on factors such as audience, budget, market conditions, and the marketing strategy.",
+            "No one can honestly promise that. Results depend on your product, offer, budget and market. We promise careful setup, close monitoring and clear reporting.",
     },
     {
-        question: "Do we need to provide an advertising budget?",
+        question: "Do you create the ad designs?",
         answer:
-            "For paid campaigns, your business determines and approves the advertising budget. Media spending is separate from RiMax service fees unless otherwise agreed.",
+            "Yes. Banners, ad images and short video edits made from your brand assets and product photos.",
     },
     {
-        question: "Can we hire RiMax for a single marketing campaign?",
+        question: "Can we hire you for just one campaign?",
         answer:
-            "Yes. We can discuss campaign-based support for product launches, seasonal promotions, or individual marketing projects.",
+            "Yes. A product launch, a seasonal sale or a single email campaign is a good way to start working together.",
     },
 ];
 
@@ -243,21 +243,21 @@ export default function DigitalMarketingPage() {
 
                     <div>
                         <p className="mb-4 text-sm font-bold uppercase tracking-[3px] text-pink-700">
-                            RiMax Digital Marketing Solutions
+                            Digital Marketing
                         </p>
 
                         <h1 className="text-4xl font-extrabold leading-tight text-gray-900 sm:text-5xl lg:text-6xl">
-                            Grow Your Brand With
+                            Campaigns that go out
                             <span className="block text-pink-700">
-                                Digital Marketing Support
+                                on time, every time
                             </span>
                         </h1>
 
                         <p className="mt-6 max-w-xl text-lg leading-8 text-gray-600">
-                            Support your marketing goals with
-                            organised campaign coordination,
-                            promotional content, advertising creatives,
-                            and practical digital marketing assistance.
+                            Ad creatives, ad setup, email campaigns and launch
+                            plans, handled by a RiMax team within your budget
+                            and with your approval, so good ideas actually go
+                            live.
                         </p>
 
                         <div className="mt-8 flex flex-wrap gap-4">
@@ -274,7 +274,7 @@ export default function DigitalMarketingPage() {
                                 href="#marketing-services"
                                 className="inline-flex items-center gap-2 rounded-xl border border-gray-300 bg-white px-7 py-4 font-semibold text-gray-800 transition hover:border-pink-400"
                             >
-                                Explore Our Services
+                                See What&apos;s Included
                                 <ArrowRight size={18} />
                             </a>
 
@@ -287,7 +287,7 @@ export default function DigitalMarketingPage() {
                                     size={18}
                                     className="text-pink-700"
                                 />
-                                Campaign Support
+                                Your budget, your approval
                             </span>
 
                             <span className="flex items-center gap-2">
@@ -295,7 +295,7 @@ export default function DigitalMarketingPage() {
                                     size={18}
                                     className="text-pink-700"
                                 />
-                                Creative Content
+                                Ads, emails &amp; creatives
                             </span>
 
                             <span className="flex items-center gap-2">
@@ -303,7 +303,7 @@ export default function DigitalMarketingPage() {
                                     size={18}
                                     className="text-pink-700"
                                 />
-                                Flexible Engagement
+                                One campaign or monthly
                             </span>
 
                         </div>
@@ -324,11 +324,11 @@ export default function DigitalMarketingPage() {
 
                             <div>
                                 <h2 className="text-xl font-bold text-gray-900">
-                                    Marketing Campaign Planner
+                                    Launch week plan
                                 </h2>
 
                                 <p className="text-sm text-gray-500">
-                                    Example campaign workflow
+                                    Example: new product launch
                                 </p>
                             </div>
 
@@ -345,11 +345,11 @@ export default function DigitalMarketingPage() {
 
                                 <div>
                                     <h3 className="font-semibold text-gray-900">
-                                        Campaign Objectives
+                                        Plan approved
                                     </h3>
 
                                     <p className="mt-1 text-sm leading-6 text-gray-600">
-                                        Define the campaign goal, audience, and approved budget.
+                                        Goal, audience, dates and budget agreed with you.
                                     </p>
                                 </div>
 
@@ -364,11 +364,11 @@ export default function DigitalMarketingPage() {
 
                                 <div>
                                     <h3 className="font-semibold text-gray-900">
-                                        Creative Preparation
+                                        Creatives ready
                                     </h3>
 
                                     <p className="mt-1 text-sm leading-6 text-gray-600">
-                                        Prepare promotional content, graphics, and campaign materials.
+                                        3 ad designs, 1 launch email and offer copy.
                                     </p>
                                 </div>
 
@@ -383,11 +383,11 @@ export default function DigitalMarketingPage() {
 
                                 <div>
                                     <h3 className="font-semibold text-gray-900">
-                                        Campaign Monitoring
+                                        Live and monitored
                                     </h3>
 
                                     <p className="mt-1 text-sm leading-6 text-gray-600">
-                                        Review available performance data and share updates.
+                                        Ads checked daily, report sent after launch.
                                     </p>
                                 </div>
 
@@ -397,7 +397,7 @@ export default function DigitalMarketingPage() {
 
                         <div className="mt-5 flex items-center gap-2 text-sm font-medium text-pink-700">
                             <ShieldCheck size={18} />
-                            Brand-aligned marketing coordination
+                            Nothing runs without your approval
                         </div>
 
                     </div>
@@ -418,8 +418,8 @@ export default function DigitalMarketingPage() {
 
                     <SectionHeading
                         label="What's Included"
-                        title="What Our Digital Marketing Support Covers"
-                        description="Practical marketing assistance tailored to your campaigns and business goals."
+                        title="The marketing work that gets done"
+                        description="From the first idea to the final report, handled by one team."
                     />
 
                     <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -476,7 +476,7 @@ export default function DigitalMarketingPage() {
                             />
 
                             <h2 className="text-2xl font-bold text-gray-900">
-                                Who Needs Digital Marketing Support?
+                                Sound familiar?
                             </h2>
                         </div>
 
@@ -514,7 +514,7 @@ export default function DigitalMarketingPage() {
                             />
 
                             <h2 className="text-2xl font-bold text-gray-900">
-                                What We Need From You
+                                What we&apos;ll need from you
                             </h2>
                         </div>
 
@@ -553,8 +553,8 @@ export default function DigitalMarketingPage() {
                 <div className="mx-auto max-w-7xl px-6">
 
                     <SectionHeading
-                        label="Our Process"
-                        title="How RiMax Supports Your Marketing"
+                        label="How It Works"
+                        title="From idea to live campaign"
                     />
 
                     <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
@@ -594,9 +594,9 @@ export default function DigitalMarketingPage() {
                 <div className="mx-auto max-w-7xl px-6">
 
                     <SectionHeading
-                        label="Flexible Engagement"
-                        title="Digital Marketing Support Options"
-                        description="Choose an arrangement based on your campaigns, marketing workload, and business requirements."
+                        label="Options"
+                        title="One campaign or every month"
+                        description="Start with a single campaign and grow from there."
                     />
 
                     <div className="grid gap-5 md:grid-cols-3">
@@ -663,8 +663,9 @@ export default function DigitalMarketingPage() {
                     </div>
 
                     <p className="mt-5 text-center text-sm text-gray-500">
-                        Campaign scope, pricing, advertising budgets,
-                        and responsibilities are confirmed during consultation.
+                        Scope and pricing are agreed during your free
+                        consultation. Ad spend is always separate and paid from
+                        your own accounts.
                     </p>
 
                 </div>
@@ -680,7 +681,7 @@ export default function DigitalMarketingPage() {
 
                     <SectionHeading
                         label="Common Questions"
-                        title="Digital Marketing Support FAQs"
+                        title="Digital marketing questions, answered"
                     />
 
                     <div className="grid items-start gap-4 md:grid-cols-2">
@@ -723,13 +724,12 @@ export default function DigitalMarketingPage() {
                 <div className="mx-auto max-w-4xl px-6 text-center">
 
                     <h2 className="text-3xl font-extrabold sm:text-4xl">
-                        Ready to Support Your Next Marketing Campaign?
+                        Have a launch or sale coming up?
                     </h2>
 
                     <p className="mx-auto mt-4 max-w-2xl leading-8 text-pink-50">
-                        Tell us about your business, marketing goals,
-                        and campaign requirements. We'll discuss
-                        a suitable digital marketing support arrangement.
+                        Tell us what you&apos;re planning and your budget. We&apos;ll
+                        suggest how to run it in a free consultation.
                     </p>
 
                     <Link
