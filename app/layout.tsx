@@ -5,6 +5,7 @@ import "./globals.css";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import ScrollToTop from "@/components/common/ScrollToTop";
+import FixedWatermark from "@/components/common/FixedWatermark";
 import { Analytics } from "@vercel/analytics/next";
 
 const geistSans = Geist({
@@ -131,6 +132,9 @@ export default function RootLayout({
             type="application/ld+json"
             dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
         />
+
+        {/* Big faint RiMax logo that stays still while the page scrolls */}
+        <FixedWatermark />
 
         <Navbar />
 
