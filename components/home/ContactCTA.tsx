@@ -14,6 +14,7 @@ import {
     Headphones,
     CheckCircle2,
 } from "lucide-react";
+import BrandWatermark from "@/components/common/BrandWatermark";
 
 /* ==================================================
    SERVICES
@@ -541,9 +542,16 @@ export default function ContactCTA({ asPage = false }: { asPage?: boolean }) {
 
             <section
                 id="contact"
-                className="scroll-mt-20 bg-[#f8fafc] px-6 py-16 sm:py-20"
+                className="relative scroll-mt-20 overflow-hidden bg-[#f8fafc] px-6 py-16 sm:py-20"
             >
-                <div className="mx-auto max-w-7xl">
+                {/* Big faint RiMax logo behind the top (Contact page only) */}
+                {asPage && (
+                    <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 h-[700px]">
+                        <BrandWatermark />
+                    </div>
+                )}
+
+                <div className="relative z-10 mx-auto max-w-7xl">
 
                     {/* HEADER */}
 

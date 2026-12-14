@@ -4,6 +4,7 @@ import {
     HeartHandshake,
     TrendingUp,
 } from "lucide-react";
+import BrandWatermark from "@/components/common/BrandWatermark";
 
 /* ==================================
    COMPANY VALUES
@@ -47,9 +48,16 @@ export default function About({ asPage = false }: { asPage?: boolean }) {
     return (
         <section
             id="about"
-            className="scroll-mt-24 overflow-hidden bg-gray-50 py-16 sm:py-20"
+            className="relative scroll-mt-24 overflow-hidden bg-gray-50 py-16 sm:py-20"
         >
-            <div className="mx-auto max-w-7xl px-6">
+            {/* Big faint RiMax logo behind the top of the page */}
+            {asPage && (
+                <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 h-[700px]">
+                    <BrandWatermark />
+                </div>
+            )}
+
+            <div className="relative z-10 mx-auto max-w-7xl px-6">
 
                 {/* ==================================
                     SECTION INTRODUCTION

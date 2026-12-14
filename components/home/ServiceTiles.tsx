@@ -10,9 +10,11 @@ import {
     MessageSquare,
     Share2,
 } from "lucide-react";
+import BrandWatermark from "@/components/common/BrandWatermark";
 
 /* ==================================
-   SERVICE TILES (dark, rounded, swoosh hover)
+   SERVICE TILES (rounded, swoosh hover)
+   Light tiles in light mode, dark tiles in dark mode.
    Replaces the white service cards.
    Customer Support is the big tile (main service);
    Digital Marketing is the wide bar at the bottom.
@@ -104,19 +106,26 @@ export default function ServiceTiles({
     const Heading = asPage ? "h1" : "h2";
 
     return (
-        <section id="services" className="scroll-mt-24 bg-[#070d1a] px-6 py-20 text-white sm:py-24">
-            <div className="mx-auto max-w-7xl">
+        <section id="services" className="relative scroll-mt-24 overflow-hidden bg-gray-50 px-6 py-20 sm:py-24">
+            {/* Big faint RiMax logo (Services page only) */}
+            {asPage && (
+                <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 h-[700px]">
+                    <BrandWatermark />
+                </div>
+            )}
+
+            <div className="relative z-10 mx-auto max-w-7xl">
 
                 <div className="mb-12 flex flex-wrap items-end justify-between gap-6">
                     <div>
-                        <p className="mb-4 text-sm font-bold uppercase tracking-[4px] text-orange-400">
+                        <p className="mb-4 text-sm font-bold uppercase tracking-[4px] text-orange-600">
                             {eyebrow}
                         </p>
-                        <Heading className="max-w-2xl text-3xl font-extrabold leading-tight tracking-tight sm:text-5xl">
+                        <Heading className="max-w-2xl text-3xl font-extrabold leading-tight tracking-tight text-gray-900 sm:text-5xl">
                             {title}
                         </Heading>
                     </div>
-                    <p className="max-w-sm text-lg leading-7 text-slate-400">
+                    <p className="max-w-sm text-lg leading-7 text-gray-600">
                         {intro}
                     </p>
                 </div>
@@ -129,7 +138,7 @@ export default function ServiceTiles({
                             <Link
                                 key={tile.href}
                                 href={tile.href}
-                                className={`group relative flex overflow-hidden rounded-[28px] border border-slate-800 bg-gradient-to-br from-[#111b31] to-[#0c1426] p-7 transition duration-300 hover:-translate-y-2 hover:border-orange-500/60 hover:shadow-[0_24px_60px_-20px_rgba(56,189,248,0.35)] ${
+                                className={`group relative flex overflow-hidden rounded-[28px] border border-gray-200 bg-white p-7 shadow-sm transition duration-300 hover:-translate-y-2 hover:border-orange-400 hover:shadow-[0_24px_60px_-20px_rgba(56,189,248,0.35)] ${
                                     tile.size === "wide" ? "md:col-span-2" : ""
                                 } ${
                                     full
@@ -145,19 +154,19 @@ export default function ServiceTiles({
                                 />
 
                                 {/* icon */}
-                                <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-[#16223d] text-sky-400 transition duration-300 group-hover:-rotate-6 group-hover:bg-orange-500 group-hover:text-white">
+                                <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-blue-50 text-blue-700 transition duration-300 group-hover:-rotate-6 group-hover:bg-orange-500 group-hover:text-white">
                                     <Icon size={26} aria-hidden="true" />
                                 </span>
 
                                 <div className={full ? "mt-6 lg:mt-0" : "mt-auto pt-7"}>
-                                    <h3 className="mb-2 text-2xl font-bold">{tile.title}</h3>
-                                    <p className="max-w-xl leading-7 text-slate-400">{tile.text}</p>
+                                    <h3 className="mb-2 text-2xl font-bold text-gray-900">{tile.title}</h3>
+                                    <p className="max-w-xl leading-7 text-gray-600">{tile.text}</p>
                                 </div>
 
                                 {/* arrow button */}
                                 <span
                                     aria-hidden="true"
-                                    className={`flex h-11 w-11 items-center justify-center rounded-full border border-slate-700 text-slate-300 transition duration-300 group-hover:border-white group-hover:bg-white group-hover:text-slate-900 ${
+                                    className={`flex h-11 w-11 items-center justify-center rounded-full border border-gray-300 text-gray-500 transition duration-300 group-hover:border-blue-700 group-hover:bg-blue-700 group-hover:text-white ${
                                         full ? "absolute right-6 top-6 lg:static lg:ml-auto" : "absolute right-6 top-6"
                                     }`}
                                 >

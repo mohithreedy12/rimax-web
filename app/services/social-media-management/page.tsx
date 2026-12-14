@@ -20,6 +20,7 @@ import {
     ShieldCheck,
     Send,
 } from "lucide-react";
+import BrandWatermark from "@/components/common/BrandWatermark";
 
 /* ==================================
    WHAT THE SERVICE INCLUDES
@@ -235,9 +236,13 @@ export default function SocialMediaManagementPage() {
                 HERO
             ================================== */}
 
-            <section className="bg-gradient-to-br from-cyan-50 via-sky-50 to-white">
+            <section className="relative overflow-hidden bg-gradient-to-br from-cyan-50 via-sky-50 to-white">
 
-                <div className="mx-auto grid max-w-7xl items-center gap-10 px-6 py-14 lg:grid-cols-2 lg:py-20">
+                {/* Big faint RiMax logo behind the hero */}
+                <BrandWatermark />
+
+
+                <div className="relative z-10 mx-auto grid max-w-7xl items-center gap-10 px-6 py-14 lg:grid-cols-2 lg:py-20">
 
                     {/* LEFT */}
 

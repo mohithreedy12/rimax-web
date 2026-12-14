@@ -1,5 +1,6 @@
 import { CheckCircle2 } from "lucide-react";
 import HeroChatCard from "./HeroChatCard";
+import BrandWatermark from "@/components/common/BrandWatermark";
 
 /* Short, honest facts shown under the buttons */
 const quickFacts = [
@@ -24,20 +25,8 @@ export default function Hero() {
                 <div className="absolute bottom-0 left-1/2 h-[400px] w-[400px] -translate-x-1/2 rounded-full bg-cyan-100 opacity-40 blur-3xl"></div>
             </div>
 
-            {/* Big, very faint RiMax logo in the background.
-                Navy version in light mode, white version in dark mode. */}
-            <img
-                src="/logos/rimax-icon.svg"
-                alt=""
-                aria-hidden="true"
-                className="logo-for-light pointer-events-none absolute left-1/2 top-1/2 w-[700px] max-w-none -translate-x-1/2 -translate-y-1/2 select-none opacity-[0.08] sm:w-[900px] lg:w-[1100px]"
-            />
-            <img
-                src="/logos/rimax-icon-dark.svg"
-                alt=""
-                aria-hidden="true"
-                className="logo-for-dark pointer-events-none absolute left-1/2 top-1/2 w-[700px] max-w-none -translate-x-1/2 -translate-y-1/2 select-none opacity-[0.06] sm:w-[900px] lg:w-[1100px]"
-            />
+            {/* Big, very faint RiMax logo in the background */}
+            <BrandWatermark />
 
             <div className="relative z-10 mx-auto flex min-h-[75vh] max-w-7xl flex-col items-center justify-between gap-12 px-6 py-16 lg:flex-row">
                 {/* Left Side */}

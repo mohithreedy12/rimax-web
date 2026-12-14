@@ -27,6 +27,7 @@ import {
     Layers,
     ArrowRight,
 } from "lucide-react";
+import BrandWatermark from "@/components/common/BrandWatermark";
 
 /* ==================================
    WHAT THE SERVICE INCLUDES
@@ -294,9 +295,13 @@ export default function LiveChatSupportPage() {
 
             <section className="relative overflow-hidden bg-gradient-to-br from-slate-50 via-blue-50 to-white">
 
+                {/* Big faint RiMax logo behind the hero */}
+                <BrandWatermark />
+
+
                 <div className="pointer-events-none absolute -right-32 -top-32 h-96 w-96 rounded-full bg-blue-200/40 blur-3xl" />
 
-                <div className="relative mx-auto grid max-w-7xl items-center gap-12 px-6 py-16 lg:grid-cols-2 lg:py-20">
+                <div className="relative z-10 mx-auto grid max-w-7xl items-center gap-12 px-6 py-16 lg:grid-cols-2 lg:py-20">
 
                     {/* LEFT */}
 
