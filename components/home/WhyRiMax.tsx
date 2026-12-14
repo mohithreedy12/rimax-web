@@ -1,6 +1,5 @@
 import {
     Coins,
-    CalendarDays,
     MessagesSquare,
     SlidersHorizontal,
     TrendingUp,
@@ -17,33 +16,27 @@ import {
 const features = [
     {
         icon: Coins,
-        title: "Cost-Effective Business Support",
+        title: "Lower cost than hiring in-house",
         description:
-            "Access practical business support solutions designed to help manage operational costs without compromising service quality.",
-    },
-    {
-        icon: CalendarDays,
-        title: "Flexible Engagement Models",
-        description:
-            "Choose support arrangements that align with your business requirements, workload, and growth plans.",
-    },
-    {
-        icon: MessagesSquare,
-        title: "Dedicated Communication",
-        description:
-            "Stay connected through clear communication channels, regular updates, and coordinated workflows.",
-    },
-    {
-        icon: SlidersHorizontal,
-        title: "Customised Service Solutions",
-        description:
-            "Receive support tailored to your business processes, customer needs, and operational priorities.",
+            "A trained team for your business, without recruiting, office space or payroll costs.",
     },
     {
         icon: TrendingUp,
-        title: "Scalable Business Operations",
+        title: "Start small, grow when ready",
         description:
-            "Adapt your support arrangements as your business requirements and customer demand evolve.",
+            "Begin with one service, then add more people or services as your volume grows.",
+    },
+    {
+        icon: SlidersHorizontal,
+        title: "Done your way",
+        description:
+            "We follow your processes, templates and tone of voice, not a generic script.",
+    },
+    {
+        icon: MessagesSquare,
+        title: "Regular updates",
+        description:
+            "You always know what's been done and what's next, so you never have to chase us.",
     },
 ];
 
@@ -54,25 +47,25 @@ const features = [
 const solutions = [
     {
         icon: Headphones,
-        title: "Customer Experience",
+        title: "Your customers",
         description:
-            "Live chat, email handling, and customer assistance.",
+            "Chats, emails, orders, returns and questions.",
         background: "bg-blue-50",
         iconColor: "text-blue-700",
     },
     {
         icon: BriefcaseBusiness,
-        title: "Business Operations",
+        title: "Your back office",
         description:
-            "Order coordination, administrative tasks, and workflow support.",
+            "Order processing, listings, data entry and admin.",
         background: "bg-orange-50",
         iconColor: "text-orange-600",
     },
     {
         icon: Megaphone,
-        title: "Digital Marketing",
+        title: "Your brand",
         description:
-            "Social media management, content creation, and promotional support.",
+            "Social media posts, replies and marketing support.",
         background: "bg-purple-50",
         iconColor: "text-purple-700",
     },
@@ -97,20 +90,20 @@ export default function WhyRiMax() {
                 <div className="mx-auto mb-12 max-w-5xl text-center lg:mb-14">
 
                     <p className="mb-4 text-sm font-bold uppercase tracking-[3px] text-blue-700 sm:text-base">
-                        WHY CHOOSE RIMAX
+                        Why RiMax
                     </p>
 
                     <h2 className="mb-5 text-3xl font-extrabold leading-tight tracking-tight text-slate-950 sm:text-4xl lg:text-[46px]">
-                        Why Growing Businesses Choose{" "}
+                        What working with{" "}
                         <span className="text-blue-700">
                             RiMax
-                        </span>
+                        </span>{" "}
+                        looks like
                     </h2>
 
                     <p className="mx-auto max-w-3xl text-base leading-7 text-slate-600 sm:text-lg">
-                        Flexible business support solutions designed to
-                        simplify operations, strengthen customer experiences,
-                        and help your business grow.
+                        The practical difference you&apos;ll notice in the
+                        first few weeks.
                     </p>
 
                 </div>
@@ -246,17 +239,16 @@ export default function WhyRiMax() {
                             </div>
 
                             <h3 className="mb-4 max-w-lg text-3xl font-extrabold leading-tight tracking-tight text-slate-950 sm:text-4xl">
-                                One Partner. Multiple
+                                One team instead of
                                 <br className="hidden sm:block" />
-                                {" "}Business Solutions.
+                                {" "}three providers.
                             </h3>
 
                             <p className="mb-6 max-w-xl text-base leading-7 text-slate-600">
-                                From managing customer interactions to
-                                supporting daily operations and digital
-                                marketing, RiMax brings essential business
-                                services together so you can focus on
-                                growing your brand.
+                                Most growing brands juggle a support agency, a
+                                freelancer for admin and someone else for social
+                                media. With RiMax, one team covers all three, so
+                                nothing falls between the cracks.
                             </p>
 
                         </div>
@@ -354,7 +346,7 @@ export default function WhyRiMax() {
                                 </div>
 
                                 <h4 className="text-base font-bold text-blue-700">
-                                    24/7 Support Readiness
+                                    Up to 24/7 support
                                 </h4>
 
                             </div>
@@ -366,8 +358,9 @@ export default function WhyRiMax() {
                             {/* DESCRIPTION */}
 
                             <p className="text-sm leading-6 text-slate-600">
-                                Scalable team support to meet your
-                                business needs, including 24/7 coverage.
+                                Our office is open Mon–Fri, 7 AM–5 PM (EST).
+                                Support for your customers can run up to 24/7,
+                                depending on what you need.
                             </p>
 
                         </div>

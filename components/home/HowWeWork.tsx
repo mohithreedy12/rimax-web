@@ -1,41 +1,47 @@
 import {
-    Search,
-    Users,
-    Headphones,
+    PhoneCall,
+    ClipboardList,
+    GraduationCap,
     Rocket,
     TrendingUp,
 } from "lucide-react";
 
+/* ==================================
+   FROM FIRST CALL TO GO-LIVE (About page)
+   The detailed version. The home page shows a
+   short 3-step summary ("Getting started is simple").
+================================== */
+
 const steps = [
     {
-        icon: Search,
-        title: "Free Consultation",
+        icon: PhoneCall,
+        title: "Discovery call",
         description:
-            "We understand your business goals, support needs, and customer expectations.",
+            "We learn your products, tools, workload and what \"good\" looks like for you.",
     },
     {
-        icon: Users,
-        title: "Team Setup",
+        icon: ClipboardList,
+        title: "Clear plan",
         description:
-            "We build a dedicated support team trained specifically for your business.",
+            "You get a plan in writing: which tasks we take on, team size and working hours.",
     },
     {
-        icon: Headphones,
-        title: "Operations Launch",
+        icon: GraduationCap,
+        title: "Training & setup",
         description:
-            "Our agents begin handling live chat, email, and customer support operations.",
+            "Your team learns your products, policies and tone, and gets access to your tools.",
     },
     {
         icon: Rocket,
-        title: "Scale Faster",
+        title: "Go live",
         description:
-            "Expand your support team quickly as your business grows.",
+            "We start handling the work, checked closely during the first weeks.",
     },
     {
         icon: TrendingUp,
-        title: "Continuous Improvement",
+        title: "Review & grow",
         description:
-            "We monitor performance and continuously optimize quality and customer satisfaction.",
+            "Regular check-ins to review quality, fix gaps and add more as you grow.",
     },
 ];
 
@@ -47,43 +53,46 @@ export default function HowWeWork() {
         >
             <div className="mx-auto max-w-7xl px-6">
 
-                <div className="mb-20 text-center">
+                <div className="mb-16 text-center">
                     <p className="mb-3 font-semibold uppercase tracking-[0.25em] text-blue-700">
                         Our Process
                     </p>
 
-                    <h2 className="mb-6 text-5xl font-bold text-gray-900">
-                        How We Work
+                    <h2 className="mb-6 text-4xl font-bold text-gray-900 sm:text-5xl">
+                        From first call to go-live
                     </h2>
 
                     <p className="mx-auto max-w-3xl text-xl leading-8 text-gray-600">
-                        A simple and transparent process that helps businesses
-                        onboard quickly and deliver outstanding customer experiences.
+                        No long onboarding projects. Here&apos;s exactly what
+                        happens after you contact us.
                     </p>
                 </div>
 
-                <div className="grid gap-8 md:grid-cols-5">
+                <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-5">
 
                     {steps.map((step, index) => {
                         const Icon = step.icon;
 
                         return (
                             <div
-                                key={index}
-                                className="rounded-3xl border border-gray-200 bg-white p-8 shadow-sm transition-all duration-300 hover:-translate-y-2 hover:shadow-xl"
+                                key={step.title}
+                                className="rounded-3xl border border-gray-200 bg-white p-7 shadow-sm transition-all duration-300 hover:-translate-y-2 hover:shadow-xl"
                             >
-                                <div className="mb-6 flex h-16 w-16 items-center justify-center rounded-2xl bg-blue-100">
-                                    <Icon
-                                        size={32}
-                                        className="text-blue-700"
-                                    />
+                                <div className="mb-6 flex items-center justify-between">
+                                    <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-blue-100">
+                                        <Icon
+                                            size={28}
+                                            className="text-blue-700"
+                                            aria-hidden="true"
+                                        />
+                                    </div>
+
+                                    <span className="text-3xl font-extrabold text-blue-100">
+                                        {String(index + 1).padStart(2, "0")}
+                                    </span>
                                 </div>
 
-                                <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-full bg-blue-700 font-bold text-white">
-                                    {index + 1}
-                                </div>
-
-                                <h3 className="mb-4 text-2xl font-bold">
+                                <h3 className="mb-3 text-xl font-bold text-gray-900">
                                     {step.title}
                                 </h3>
 

@@ -6,7 +6,7 @@ const quickFacts = [
     "Free consultation",
     "Team size based on your needs",
     "Works inside your tools",
-    "Mon–Fri, 7 AM–5 PM (EST)",
+    "Support up to 24/7",
 ];
 
 export default function Hero() {

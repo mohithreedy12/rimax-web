@@ -1090,7 +1090,7 @@ export default function ContactCTA({ asPage = false }: { asPage?: boolean }) {
 
                                     <div>
                                         <h4 className="font-bold text-gray-900">
-                                            Business Hours
+                                            Office Hours
                                         </h4>
 
                                         <p className="mt-1 text-gray-700">
@@ -1098,7 +1098,7 @@ export default function ContactCTA({ asPage = false }: { asPage?: boolean }) {
                                         </p>
 
                                         <p className="mt-1 text-sm text-gray-500">
-                                            Flexible support schedules available
+                                            Client support available up to 24/7
                                         </p>
                                     </div>
 

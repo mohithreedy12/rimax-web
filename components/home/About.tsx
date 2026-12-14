@@ -12,54 +12,34 @@ import {
 
 const faqs = [
     {
-        question: "How did RiMax Technologies start?",
+        question: "Which businesses do you work with?",
         answer:
-            "RiMax started after seeing how many growing brands struggled to manage customer support, daily operations, and marketing at the same time. We set out to be a reliable partner that takes on these responsibilities, so businesses can focus on growth.",
+            "Mainly D2C brands, e-commerce stores and product-based businesses. If your business has customers to answer, orders to manage or social channels to run, we can usually help.",
     },
     {
-        question: "Why was RiMax established?",
+        question: "Where is your team, and what hours do you work?",
         answer:
-            "RiMax was established to help existing D2C brands, e-commerce businesses, and other growing companies reach their maximum potential. We understand that managing customer support, daily operations, and marketing can take valuable time away from business growth. Our goal is to take these responsibilities off our clients’ shoulders so they can focus on building and scaling their businesses.",
+            "Our team is based in Hyderabad, India. Our office is open Monday to Friday, 7 AM to 5 PM (EST) for enquiries, and support for your customers can run longer, up to 24/7, depending on what your business needs.",
     },
     {
-        question: "What does RiMax believe in?",
+        question: "How big will my team be?",
         answer:
-            "We believe every business deserves the opportunity to grow without being held back by operational challenges. We value reliability, transparency, customer satisfaction, continuous improvement, and long-term partnerships. Our success is measured by the growth and success of the businesses we support.",
+            "It depends on your volume and the work you hand over. Many clients start small and add people as their business grows; we agree the right size with you before we begin.",
     },
     {
-        question: "How does RiMax manage client operations?",
+        question: "Do I need to buy new software?",
         answer:
-            "We work as an extension of our clients’ teams. After understanding each business’s requirements, workflows, and goals, we develop a structured approach to managing customer support and other agreed operational responsibilities. We focus on clear communication, consistent service delivery, and regular performance monitoring.",
+            "No. We work inside the tools you already use, such as your helpdesk, store admin, inbox and social media accounts, so nothing changes for your customers.",
     },
     {
-        question: "Where is the RiMax team based?",
+        question: "How do we get started?",
         answer:
-            "RiMax Technologies operates remotely from its own dedicated setup in India. Our remote delivery model allows us to support businesses efficiently while maintaining structured workflows, communication, and service quality.",
+            "Send us a message through the contact form. We'll set up a free consultation, agree a clear plan, train your team on your business and then go live. The steps are shown above.",
     },
     {
-        question: "Which businesses does RiMax work with?",
+        question: "Can you handle support and marketing together?",
         answer:
-            "We primarily focus on D2C brands, e-commerce businesses, and product-based companies. We also work with other businesses looking to improve their customer experience, streamline operations, and strengthen their digital presence.",
-    },
-    {
-        question: "What services does RiMax offer?",
-        answer:
-            "RiMax provides customer support and business operations services, along with digital marketing solutions. Our services include customer query management, order-related support, social media management, content creation, brand promotions, advertising creatives, and digital marketing support.",
-    },
-    {
-        question: "Can RiMax handle both customer support and marketing?",
-        answer:
-            "Yes. We aim to provide businesses with a reliable partner for both customer experience and marketing support. This helps businesses reduce the burden of managing multiple service providers while keeping their operations and brand communication more coordinated.",
-    },
-    {
-        question: "How does RiMax get started with a new client?",
-        answer:
-            "We begin by understanding your business, customer base, operational challenges, and growth objectives. Based on your requirements, we discuss the right services, define responsibilities, establish workflows, and create a plan to begin working together.",
-    },
-    {
-        question: "Why should a business choose RiMax?",
-        answer:
-            "RiMax focuses on understanding your business rather than offering one-size-fits-all solutions. We aim to become a dependable extension of your team, helping you manage essential operations, improve customer experiences, and create more room for business growth.",
+            "Yes. One RiMax team can look after your customers, your daily operations and your social channels, so you don't have to manage three different providers.",
     },
 ];
 
@@ -70,27 +50,27 @@ const faqs = [
 const values = [
     {
         icon: Handshake,
-        title: "Reliability",
+        title: "We do what we say",
         description:
-            "Dependable operational support built around your business needs.",
+            "Agreed tasks done on time, every day, with no chasing.",
     },
     {
         icon: HeartHandshake,
-        title: "Transparency",
+        title: "You always know what's happening",
         description:
-            "Clear communication and long-term relationships based on trust.",
+            "Regular updates on the work, never silence.",
     },
     {
         icon: CheckCircle2,
-        title: "Customer Satisfaction",
+        title: "Your customers come first",
         description:
-            "A commitment to delivering better customer experiences.",
+            "We reply the way you would, in your brand's voice.",
     },
     {
         icon: TrendingUp,
-        title: "Continuous Improvement",
+        title: "Better every month",
         description:
-            "Improving workflows and service delivery as your business grows.",
+            "We keep finding simpler, faster ways to do the work as you grow.",
     },
 ];
 
@@ -116,20 +96,21 @@ export default function About({ asPage = false }: { asPage?: boolean }) {
                 <div className="mx-auto mb-14 max-w-3xl text-center">
 
                     <p className="mb-4 text-sm font-bold uppercase tracking-[4px] text-blue-700">
-                        About RiMax Technologies
+                        About RiMax
                     </p>
 
                     <Heading className="mb-5 text-4xl font-extrabold tracking-tight text-gray-900 sm:text-5xl">
-                        Get to Know{" "}
+                        Built for brands that grow{" "}
                         <span className="text-blue-700">
-                            RiMax
+                            faster than their inbox
                         </span>
                     </Heading>
 
                     <p className="text-lg leading-8 text-gray-600">
-                        Helping businesses reach their maximum potential
-                        through reliable operational support, exceptional
-                        customer experiences, and effective digital solutions.
+                        RiMax is a Hyderabad-based team that runs customer
+                        support, daily operations and marketing tasks for D2C
+                        and e-commerce brands, inside your tools and in your
+                        brand&apos;s voice.
                     </p>
 
                 </div>
@@ -149,30 +130,23 @@ export default function About({ asPage = false }: { asPage?: boolean }) {
                         </p>
 
                         <h3 className="mb-6 text-3xl font-bold leading-tight text-gray-900 sm:text-4xl">
-                            Your Growth Is at the Heart of{" "}
+                            Why we started{" "}
                             <span className="text-blue-700">
-                                What We Do.
+                                RiMax
                             </span>
                         </h3>
 
                         <p className="mb-4 leading-8 text-gray-600">
-                            RiMax Technologies was founded with a shared
-                            vision of helping businesses grow through reliable
-                            operational support and effective digital solutions.
-                        </p>
-
-                        <p className="mb-4 leading-8 text-gray-600">
-                            We established RiMax to help D2C brands,
-                            e-commerce businesses, and growing companies
-                            reach their maximum potential.
+                            Growing online brands all hit the same wall: orders
+                            go up, and so do the emails, chats, returns and
+                            listings. Founders end up answering tickets at
+                            midnight instead of growing the business.
                         </p>
 
                         <p className="leading-8 text-gray-600">
-                            By supporting customer service, daily operations,
-                            and digital marketing, we aim to take essential
-                            responsibilities off our clients&apos; shoulders
-                            so they can focus on building and scaling
-                            their businesses.
+                            We started RiMax to take that work on: a trained
+                            team that learns how your business works and
+                            handles it the way you would.
                         </p>
 
                     </div>
@@ -279,9 +253,9 @@ export default function About({ asPage = false }: { asPage?: boolean }) {
                         </p>
 
                         <h3 className="text-3xl font-bold text-gray-900 sm:text-4xl">
-                            Our Mission &{" "}
+                            How we{" "}
                             <span className="text-blue-700">
-                                Values
+                                work with you
                             </span>
                         </h3>
 
@@ -296,12 +270,9 @@ export default function About({ asPage = false }: { asPage?: boolean }) {
                         </h4>
 
                         <p className="max-w-4xl text-lg leading-8 text-blue-50">
-                            To help growing businesses focus on expansion
-                            by providing reliable customer support,
-                            structured business operations, and
-                            effective digital marketing solutions.
-                            We aim to build lasting partnerships
-                            that support sustainable business growth.
+                            Give every growing brand the back office of a
+                            much bigger company, without the cost or the
+                            hiring.
                         </p>
 
                     </div>
@@ -370,8 +341,7 @@ export default function About({ asPage = false }: { asPage?: boolean }) {
                         </h3>
 
                         <p className="mt-3 text-sm text-gray-600">
-                            Everything you need to know about
-                            RiMax Technologies and how we work.
+                            Quick answers to what clients ask us most.
                         </p>
 
                     </div>
