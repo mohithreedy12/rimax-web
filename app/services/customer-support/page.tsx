@@ -262,7 +262,7 @@ export default function CustomerSupportPage() {
                         <div className="mt-8 flex flex-wrap gap-4">
 
                             <Link
-                                href="/#contact"
+                                href="/contact"
                                 className="inline-flex items-center gap-2 rounded-xl bg-orange-600 px-7 py-4 font-semibold text-white shadow-lg transition hover:bg-orange-700"
                             >
                                 Get Free Consultation
@@ -613,7 +613,7 @@ export default function CustomerSupportPage() {
                                     </div>
 
                                     <Link
-                                        href="/#contact"
+                                        href="/contact"
                                         className="mt-7 rounded-xl bg-orange-600 px-5 py-3 text-center font-semibold text-white transition hover:bg-orange-700"
                                     >
                                         Discuss This Option
@@ -697,7 +697,7 @@ export default function CustomerSupportPage() {
                     </p>
 
                     <Link
-                        href="/#contact"
+                        href="/contact"
                         className="mt-7 inline-flex items-center gap-2 rounded-xl bg-white px-8 py-4 font-bold text-orange-700 shadow-lg transition hover:-translate-y-1"
                     >
                         Get Free Consultation

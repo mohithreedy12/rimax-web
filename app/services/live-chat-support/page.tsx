@@ -325,7 +325,7 @@ export default function LiveChatSupportPage() {
                         <div className="mt-8 flex flex-wrap gap-4">
 
                             <Link
-                                href="/#contact"
+                                href="/contact"
                                 className="inline-flex items-center gap-2 rounded-xl bg-blue-700 px-7 py-4 font-semibold text-white shadow-lg transition hover:-translate-y-1 hover:bg-blue-800"
                             >
                                 Get Free Consultation
@@ -730,7 +730,7 @@ export default function LiveChatSupportPage() {
                                     </ul>
 
                                     <Link
-                                        href="/#contact"
+                                        href="/contact"
                                         className={`inline-flex items-center justify-center gap-2 rounded-xl px-5 py-3 font-semibold transition ${
                                             item.highlighted
                                                 ? "bg-blue-700 text-white hover:bg-blue-800"
@@ -840,7 +840,7 @@ export default function LiveChatSupportPage() {
                     </p>
 
                     <Link
-                        href="/#contact"
+                        href="/contact"
                         className="mt-8 inline-flex items-center gap-3 rounded-xl bg-white px-8 py-4 font-bold text-blue-700 shadow-lg transition hover:-translate-y-1 hover:shadow-xl"
                     >
                         Get Free Consultation

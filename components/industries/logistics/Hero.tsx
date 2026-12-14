@@ -41,7 +41,7 @@ export default function Hero() {
                     <div className="mt-10 flex flex-col gap-5 sm:flex-row">
 
                         <Link
-                            href="/#contact"
+                            href="/contact"
                             className="inline-flex items-center justify-center rounded-xl bg-white px-8 py-4 text-lg font-semibold text-emerald-700 transition hover:scale-105"
                         >
                             Get Free Consultation

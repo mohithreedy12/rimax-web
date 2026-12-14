@@ -52,7 +52,7 @@ export default function NotFound() {
                     </Link>
 
                     <Link
-                        href="/#contact"
+                        href="/contact"
                         className="inline-flex items-center gap-2 rounded-xl border border-gray-300 bg-white px-7 py-4 font-semibold text-gray-800 transition hover:border-blue-500 hover:text-blue-700"
                     >
                         <Mail size={19} />

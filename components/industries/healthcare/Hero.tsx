@@ -102,7 +102,7 @@ export default function Hero() {
                     <div className="flex flex-wrap gap-4">
 
                         <Link
-                            href="/#contact"
+                            href="/contact"
                             className="rounded-xl bg-blue-600 px-7 py-4 font-semibold text-white transition hover:bg-blue-700"
                         >
                             Get Free Consultation

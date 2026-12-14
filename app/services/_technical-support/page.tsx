@@ -120,7 +120,7 @@ export default function TechnicalSupportPage() {
                             <div className="mt-10 flex flex-wrap gap-5">
 
                                 <Link
-                                    href="/#contact"
+                                    href="/contact"
                                     className="rounded-xl bg-gradient-to-r from-indigo-600 to-purple-600 px-8 py-4 font-semibold text-white shadow-xl transition hover:-translate-y-1 hover:shadow-2xl"
                                 >
                                     Get Free Consultation
@@ -454,7 +454,7 @@ export default function TechnicalSupportPage() {
                     </p>
 
                     <Link
-                        href="/#contact"
+                        href="/contact"
                         className="mt-12 inline-flex items-center gap-3 rounded-2xl bg-white px-10 py-5 text-lg font-bold text-indigo-700 shadow-xl transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl"
                     >
 

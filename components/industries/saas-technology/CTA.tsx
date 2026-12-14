@@ -26,7 +26,7 @@ export default function CTA() {
                 <div className="mt-12 flex flex-col items-center justify-center gap-5 sm:flex-row">
 
                     <Link
-                        href="/#contact"
+                        href="/contact"
                         className="inline-flex items-center rounded-xl bg-white px-8 py-4 text-lg font-semibold text-violet-700 transition hover:scale-105"
                     >
                         Get Free Consultation

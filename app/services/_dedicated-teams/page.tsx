@@ -117,7 +117,7 @@ export default function DedicatedTeamsPage() {
                             <div className="mt-10 flex flex-wrap gap-5">
 
                                 <Link
-                                    href="/#contact"
+                                    href="/contact"
                                     className="rounded-xl bg-gradient-to-r from-cyan-600 to-sky-600 px-8 py-4 font-semibold text-white shadow-xl transition hover:-translate-y-1 hover:shadow-2xl"
                                 >
                                     Get Free Consultation
@@ -452,7 +452,7 @@ export default function DedicatedTeamsPage() {
                     </p>
 
                     <Link
-                        href="/#contact"
+                        href="/contact"
                         className="mt-12 inline-flex items-center gap-3 rounded-2xl bg-white px-10 py-5 text-lg font-bold text-cyan-700 shadow-xl transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl"
                     >
 

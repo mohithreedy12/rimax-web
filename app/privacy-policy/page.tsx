@@ -175,7 +175,7 @@ export default function PrivacyPolicyPage() {
                         </a>{" "}
                         or{" "}
                         <Link
-                            href="/#contact"
+                            href="/contact"
                             className="font-semibold text-blue-700 hover:underline"
                         >
                             use our contact form

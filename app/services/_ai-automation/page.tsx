@@ -116,7 +116,7 @@ export default function AIAutomationPage() {
                             <div className="mt-10 flex flex-wrap gap-5">
 
                                 <Link
-                                    href="/#contact"
+                                    href="/contact"
                                     className="rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 px-8 py-4 font-semibold text-white shadow-xl transition hover:-translate-y-1 hover:shadow-2xl"
                                 >
                                     Get Free Consultation
@@ -449,7 +449,7 @@ export default function AIAutomationPage() {
                     </p>
 
                     <Link
-                        href="/#contact"
+                        href="/contact"
                         className="mt-12 inline-flex items-center gap-3 rounded-2xl bg-gradient-to-r from-cyan-500 to-blue-600 px-10 py-5 text-lg font-bold text-white shadow-xl transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl"
                     >
 
