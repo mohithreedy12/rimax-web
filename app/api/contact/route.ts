@@ -1,5 +1,73 @@
+import { createHmac, randomUUID } from "node:crypto";
 import { NextResponse } from "next/server";
 import { Resend } from "resend";
+
+/* ==================================================
+   SEND THE ENQUIRY TO THE ERP (as a BDA lead)
+   Server-to-server only. The request is SIGNED with
+   LEADS_INTAKE_SECRET (same value in the ERP project),
+   so nobody else can push fake leads into the ERP.
+   Env vars (this project):
+     ERP_LEADS_URL       = https://<erp address>/api/leads/intake
+     LEADS_INTAKE_SECRET = long random text (32+ characters)
+   If they are missing, the email still goes out as before.
+================================================== */
+
+type LeadPayload = {
+    intakeId: string;
+    name: string;
+    company: string;
+    email: string;
+    phone: string;
+    country: string;
+    service: string;
+    otherService: string;
+    message: string;
+};
+
+const sendToErp = async (lead: LeadPayload): Promise<boolean> => {
+    const url = process.env.ERP_LEADS_URL ?? "";
+    const secret = process.env.LEADS_INTAKE_SECRET ?? "";
+
+    if (!url.startsWith("https://") && !url.startsWith("http://localhost")) {
+        console.warn("ERP_LEADS_URL is missing - lead not sent to ERP");
+        return false;
+    }
+    if (secret.length < 32) {
+        console.warn("LEADS_INTAKE_SECRET is missing or too short - lead not sent to ERP");
+        return false;
+    }
+
+    const body = JSON.stringify(lead);
+    const timestamp = String(Date.now());
+    const signature = createHmac("sha256", secret)
+        .update(`${timestamp}.${body}`)
+        .digest("hex");
+
+    try {
+        const response = await fetch(url, {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json",
+                "x-rimax-timestamp": timestamp,
+                "x-rimax-signature": signature,
+            },
+            body,
+            cache: "no-store",
+            redirect: "error",
+            signal: AbortSignal.timeout(8000),
+        });
+
+        if (!response.ok) {
+            console.error("ERP lead intake failed with status", response.status);
+            return false;
+        }
+        return true;
+    } catch (error) {
+        console.error("ERP lead intake error:", error);
+        return false;
+    }
+};
 
 /* ==================================================
    LIMITS & ALLOWED VALUES
@@ -198,6 +266,25 @@ export async function POST(request: Request) {
             message: escapeHtml(message.trim()).replace(/\n/g, "<br />"),
         };
 
+        // Random id for this enquiry: the ERP saves it only once, even if sent twice
+        const intakeId = randomUUID();
+
+        // Send to the ERP at the same time as the email (does not slow the visitor down)
+        const erpPromise = sendToErp({
+            intakeId,
+            name: name.trim(),
+            company: company.trim(),
+            email: email.trim(),
+            phone: phone.trim(),
+            country: country.trim(),
+            service,
+            otherService:
+                service === "Other" && typeof otherService === "string"
+                    ? otherService.trim()
+                    : "",
+            message: message.trim(),
+        });
+
         // Send enquiry to RiMax business email
         const { data, error } = await resend.emails.send({
             from: "RiMax Website <notifications@rimaxtech.com>",
@@ -327,8 +414,18 @@ export async function POST(request: Request) {
             `,
         });
 
+        const savedInErp = await erpPromise;
+
         if (error) {
             console.error("Resend error:", error);
+
+            // Email failed but the ERP has the lead: the enquiry is not lost
+            if (savedInErp) {
+                return NextResponse.json({
+                    success: true,
+                    message: "Your enquiry has been submitted successfully.",
+                });
+            }
 
             return NextResponse.json(
                 {
@@ -339,7 +436,7 @@ export async function POST(request: Request) {
             );
         }
 
-        console.log("RiMax enquiry accepted by Resend:", data?.id);
+        console.log("RiMax enquiry accepted by Resend:", data?.id, "| saved in ERP:", savedInErp);
 
         return NextResponse.json({
             success: true,
