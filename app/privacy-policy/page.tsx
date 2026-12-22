@@ -14,14 +14,14 @@ export const metadata = pageMetadata({
    Update LAST_UPDATED whenever you change this page.
 ================================== */
 
-const LAST_UPDATED = "9 December 2026";
+const LAST_UPDATED = "22 December 2026";
 const CONTACT_EMAIL = "contact@rimaxtech.com";
 
 const sections = [
     {
         title: "1. Who we are",
         body: [
-            "RiMax Technologies (\"RiMax\", \"we\", \"us\") provides customer support, business operations and digital marketing services. We are based in Hyderabad, India, and work with businesses in the USA, UK, Netherlands, Australia and the Middle East.",
+            "RiMax Technologies is a brand of RiMax Tech Global Solutions Pvt Ltd, a company registered in India (\"RiMax\", \"we\", \"us\"). We provide customer support, business operations and digital marketing services. We are based in Hyderabad, India, and work with businesses in the USA, UK, Netherlands, Australia and the Middle East.",
             `If you have any questions about this policy or your information, email us at ${CONTACT_EMAIL}.`,
         ],
     },
@@ -175,7 +175,7 @@ export default function PrivacyPolicyPage() {
                         </a>{" "}
                         or{" "}
                         <Link
-                            href="/contact"
+                            href="/#contact"
                             className="font-semibold text-blue-700 hover:underline"
                         >
                             use our contact form

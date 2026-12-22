@@ -88,10 +88,12 @@ export const metadata: Metadata = {
 const organizationJsonLd = {
     "@context": "https://schema.org",
     "@type": "Organization",
-    name: "RiMax",
+    name: "RiMax Technologies",
+    legalName: "RiMax Tech Global Solutions Pvt Ltd",
     url: SITE_URL,
     logo: `${SITE_URL}/logos/rimax-icon-512.png`,
     email: "contact@rimaxtech.com",
+    sameAs: ["https://www.linkedin.com/company/rimax-technologies/"],
     address: {
         "@type": "PostalAddress",
         addressLocality: "Hyderabad",

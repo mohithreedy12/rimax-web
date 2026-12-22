@@ -4,6 +4,7 @@ import About from "@/components/home/About";
 import WhyRiMax from "@/components/home/WhyRiMax";
 import HowWeWork from "@/components/home/HowWeWork";
 import AboutFaq from "@/components/home/AboutFaq";
+import Team from "@/components/home/Team";
 import CtaBand from "@/components/common/CtaBand";
 import { pageMetadata } from "@/lib/seo";
 
@@ -23,6 +24,9 @@ export default function AboutPage() {
         <div className="min-h-screen">
             {/* Our story */}
             <About asPage />
+
+            {/* Our team - right after "What Drives Us" */}
+            <Team />
 
             {/* Why businesses choose RiMax */}
             <WhyRiMax />
