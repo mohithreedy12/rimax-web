@@ -21,6 +21,7 @@ import {
     ShieldCheck,
 } from "lucide-react";
 import BrandWatermark from "@/components/common/BrandWatermark";
+import TrustBand from "@/components/common/TrustBand";
 
 /* ==================================
    WHAT THE SERVICE INCLUDES
@@ -548,6 +549,12 @@ export default function BusinessOperationsPage() {
 
                 </div>
             </section>
+
+            {/* ==================================
+                TRUST & SECURITY
+            ================================== */}
+
+            <TrustBand />
 
             {/* ==================================
                 HOW RIMAX DELIVERS

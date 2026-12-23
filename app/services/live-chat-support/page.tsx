@@ -28,6 +28,7 @@ import {
     ArrowRight,
 } from "lucide-react";
 import BrandWatermark from "@/components/common/BrandWatermark";
+import TrustBand from "@/components/common/TrustBand";
 
 /* ==================================
    WHAT THE SERVICE INCLUDES
@@ -668,6 +669,12 @@ export default function LiveChatSupportPage() {
                 </div>
 
             </section>
+
+            {/* ==================================
+                TRUST & SECURITY
+            ================================== */}
+
+            <TrustBand />
 
             {/* ==================================
                 5. ENGAGEMENT MODELS

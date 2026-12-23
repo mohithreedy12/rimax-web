@@ -278,6 +278,18 @@ export default function Footer() {
                             Privacy Policy
                         </Link>
 
+                        <span className="hidden text-slate-700 md:inline" aria-hidden="true">
+                            |
+                        </span>
+
+                        <Link
+                            href="/trust-and-security"
+                            onClick={() => scrollTopIfSamePage("/trust-and-security")}
+                            className="transition hover:text-white hover:underline"
+                        >
+                            Trust &amp; Security
+                        </Link>
+
                     </div>
 
 

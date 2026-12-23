@@ -22,6 +22,7 @@ import {
     CalendarDays,
 } from "lucide-react";
 import BrandWatermark from "@/components/common/BrandWatermark";
+import TrustBand from "@/components/common/TrustBand";
 
 /* ==================================
    WHAT EMAIL SUPPORT INCLUDES
@@ -512,6 +513,12 @@ export default function EmailSupportPage() {
                 </div>
 
             </section>
+
+            {/* ==================================
+                TRUST & SECURITY
+            ================================== */}
+
+            <TrustBand />
 
             {/* ==================================
                 HOW RIMAX DELIVERS

@@ -19,6 +19,7 @@ import {
     ArrowRight,
 } from "lucide-react";
 import BrandWatermark from "@/components/common/BrandWatermark";
+import TrustBand from "@/components/common/TrustBand";
 
 /* ==================================
    WHAT THE SERVICE INCLUDES
@@ -513,6 +514,12 @@ export default function CustomerSupportPage() {
 
                 </div>
             </section>
+
+            {/* ==================================
+                TRUST & SECURITY
+            ================================== */}
+
+            <TrustBand />
 
             {/* ==================================
                 HOW RIMAX DELIVERS

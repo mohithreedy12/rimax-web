@@ -39,6 +39,9 @@ const team: Member[] = [
     },
 ];
 
+/* Each card sits on layer z-35, above the faint background logo (z-30),
+   so the faces always stay clear. */
+
 /* Staggered heights like a magazine layout (desktop only):
    1st highest, 2nd lowest, 3rd in between */
 const offsets = ["md:mt-0", "md:mt-16", "md:mt-8"];
@@ -59,7 +62,7 @@ export default function Team() {
 
                 <ul className="grid gap-10 sm:grid-cols-2 md:grid-cols-3 md:gap-5">
                     {team.map((member, index) => (
-                        <li key={member.role} className={offsets[index % offsets.length]}>
+                        <li key={member.role} className={`relative z-[35] ${offsets[index % offsets.length]}`}>
                             {/* whole card lifts up when the mouse is over it */}
                             <div className="group transition duration-300 ease-out hover:-translate-y-2">
 
