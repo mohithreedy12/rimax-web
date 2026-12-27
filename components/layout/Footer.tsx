@@ -105,6 +105,11 @@ export default function Footer() {
                         for growing businesses.
                     </p>
 
+                    {/* The RiMax promise - the story behind the name */}
+                    <p className="mb-5 max-w-sm border-l-2 border-[#3b82f6] pl-3 text-sm italic leading-6 text-[#bfdbfe]">
+                        Some names carry a story. Ours carries a promise.
+                    </p>
+
                     {/* CONTACT DETAILS */}
 
                     <div className="space-y-2.5">
@@ -288,6 +293,30 @@ export default function Footer() {
                             className="transition hover:text-white hover:underline"
                         >
                             Trust &amp; Security
+                        </Link>
+
+                        <span className="hidden text-slate-700 md:inline" aria-hidden="true">
+                            |
+                        </span>
+
+                        <Link
+                            href="/terms"
+                            onClick={() => scrollTopIfSamePage("/terms")}
+                            className="transition hover:text-white hover:underline"
+                        >
+                            Terms
+                        </Link>
+
+                        <span className="hidden text-slate-700 md:inline" aria-hidden="true">
+                            |
+                        </span>
+
+                        <Link
+                            href="/cookie-policy"
+                            onClick={() => scrollTopIfSamePage("/cookie-policy")}
+                            className="transition hover:text-white hover:underline"
+                        >
+                            Cookies
                         </Link>
 
                     </div>

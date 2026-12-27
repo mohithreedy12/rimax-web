@@ -1061,9 +1061,6 @@ export default function ContactCTA({ asPage = false }: { asPage?: boolean }) {
                                             Hyderabad, India
                                         </p>
 
-                                        <p className="mt-1 text-sm text-gray-500">
-                                            Remote-first business support
-                                        </p>
                                     </div>
 
                                 </div>

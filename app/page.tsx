@@ -5,6 +5,7 @@ import ServiceTiles from "@/components/home/ServiceTiles";
 import HowWeStart from "@/components/home/HowWeStart";
 // import Industries from "@/components/home/Industries";
 import ContactCTA from "@/components/home/ContactCTA";
+import TrustBand from "@/components/common/TrustBand";
 
 /* ==================================
    HOME PAGE  ->  www.rimaxtech.com
@@ -39,6 +40,9 @@ export default function Home() {
 
             {/* Industries - Temporarily Hidden */}
             {/* <Industries /> */}
+
+            {/* Trust & Security - links to /trust-and-security */}
+            <TrustBand />
 
             {/* Contact form stays here too, so "Get Free Consultation"
                 buttons on the home and service pages still work */}

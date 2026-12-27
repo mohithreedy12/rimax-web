@@ -76,6 +76,10 @@ const sections = [
                 q: "When work ends",
                 a: "When a project ends, or a team member moves off your account, their access is removed the same day.",
             },
+            {
+                q: "AI tools",
+                a: "We only use AI tools on your work if you agree in writing. Even then, a person on our team checks everything before it reaches your customers, and your data is only used in the tools you approve.",
+            },
         ],
     },
     {
@@ -109,6 +113,10 @@ const sections = [
             {
                 q: "Approved devices only",
                 a: "Client work is done only on company or approved laptops, with screen lock and antivirus turned on.",
+            },
+            {
+                q: "If something goes wrong",
+                a: "If we ever find a problem that affects your data, we tell you, help contain it and work with you to fix it, following the steps and timelines agreed in your contract.",
             },
             {
                 q: "Reporting a security concern",

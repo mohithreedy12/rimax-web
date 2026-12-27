@@ -5,6 +5,7 @@ import {
     TrendingUp,
 } from "lucide-react";
 import BrandWatermark from "@/components/common/BrandWatermark";
+import RiMaxPromise from "@/components/home/RiMaxPromise";
 
 /* ==================================
    COMPANY VALUES
@@ -209,6 +210,9 @@ export default function About({ asPage = false }: { asPage?: boolean }) {
                     </figure>
 
                 </div>
+
+                {/* The story behind the RiMax name (About page only) */}
+                {asPage && <RiMaxPromise />}
 
                 {/* ==================================
                     MISSION & VALUES

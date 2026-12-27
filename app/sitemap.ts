@@ -63,5 +63,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
             changeFrequency: "yearly",
             priority: 0.3,
         },
+        {
+            url: `${SITE_URL}/terms`,
+            lastModified,
+            changeFrequency: "yearly",
+            priority: 0.2,
+        },
+        {
+            url: `${SITE_URL}/cookie-policy`,
+            lastModified,
+            changeFrequency: "yearly",
+            priority: 0.2,
+        },
     ];
 }
