@@ -60,7 +60,7 @@ export default function Navbar() {
         <>
             <header className="sticky top-0 z-50 border-b border-gray-100 bg-white">
 
-                <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 lg:h-[76px] lg:px-8">
+                <div className="mx-auto flex h-16 w-full max-w-[1600px] items-center justify-between px-4 lg:h-[76px] lg:px-8 xl:px-12">
 
                     {/* Logo: navy version in light mode, white version in dark mode */}
 
