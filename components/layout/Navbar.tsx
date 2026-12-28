@@ -14,6 +14,7 @@ const menuItems = [
     { label: "Home", href: "/" },
     { label: "About", href: "/about" },
     { label: "Services", href: "/services" },
+    { label: "Careers", href: "/careers" },
 
     // Temporarily hidden until RiMax expands
     // { label: "Industries", href: "/industries" },
