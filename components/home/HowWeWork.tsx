@@ -2,14 +2,17 @@ import {
     PhoneCall,
     ClipboardList,
     GraduationCap,
-    Rocket,
+    FlaskConical,
     TrendingUp,
+    FileChartColumn,
+    CalendarCheck,
+    Siren,
 } from "lucide-react";
 
 /* ==================================
    FROM FIRST CALL TO GO-LIVE (About page)
    The detailed version. The home page shows a
-   short 3-step summary ("Getting started is simple").
+   short 4-step summary ("Getting started is simple").
 ================================== */
 
 const steps = [
@@ -23,7 +26,7 @@ const steps = [
         icon: ClipboardList,
         title: "Clear plan",
         description:
-            "You get a plan in writing: which tasks we take on, team size and working hours.",
+            "You get a plan in writing: which tasks we take on, team size, working hours and the targets we'll be measured against.",
     },
     {
         icon: GraduationCap,
@@ -32,16 +35,35 @@ const steps = [
             "Your team learns your products, policies and tone, and gets access to your tools.",
     },
     {
-        icon: Rocket,
-        title: "Go live",
+        icon: FlaskConical,
+        title: "1-week free trial",
         description:
-            "We start handling the work, checked closely during the first weeks.",
+            "Your team works live on one service for 5 working days, free, so you can see the quality before you decide.",
     },
     {
         icon: TrendingUp,
-        title: "Review & grow",
+        title: "Pilot, then grow",
         description:
-            "Regular check-ins to review quality, fix gaps and add more as you grow.",
+            "A 1-month pilot with weekly reports. Then month-to-month, with no long contract, adding more at your pace.",
+    },
+];
+
+/* How clients stay informed once work starts */
+const updates = [
+    {
+        icon: FileChartColumn,
+        title: "Weekly report",
+        text: "What we handled, what's open and anything you should know.",
+    },
+    {
+        icon: CalendarCheck,
+        title: "Monthly review call",
+        text: "We go through quality and results, and agree what to improve.",
+    },
+    {
+        icon: Siren,
+        title: "Fast help when it matters",
+        text: "Urgent issues: we reply within 1 hour during working hours. Everything else: the same working day.",
     },
 ];
 
@@ -103,6 +125,31 @@ export default function HowWeWork() {
                         );
                     })}
 
+                </div>
+
+                {/* HOW WE KEEP YOU UPDATED */}
+                <div className="mt-12 rounded-3xl border border-gray-200 bg-gray-50 p-7 sm:p-9">
+                    <h3 className="mb-6 text-center text-2xl font-bold text-gray-900">
+                        How we keep you updated
+                    </h3>
+
+                    <div className="grid gap-5 md:grid-cols-3">
+                        {updates.map((item) => {
+                            const Icon = item.icon;
+
+                            return (
+                                <div key={item.title} className="flex items-start gap-4">
+                                    <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-blue-700 text-white">
+                                        <Icon size={21} aria-hidden="true" />
+                                    </span>
+                                    <div>
+                                        <p className="font-bold text-gray-900">{item.title}</p>
+                                        <p className="mt-1 text-sm leading-6 text-gray-600">{item.text}</p>
+                                    </div>
+                                </div>
+                            );
+                        })}
+                    </div>
                 </div>
 
             </div>

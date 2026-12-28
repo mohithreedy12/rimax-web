@@ -677,6 +677,7 @@ export default function BusinessOperationsPage() {
                     <p className="mt-5 text-center text-sm text-gray-500">
                         Hours, team size and pricing are agreed during your
                         free consultation.
+                        After the free trial and pilot, plans are month-to-month: cancel any time with 30 days&apos; notice.
                     </p>
 
                 </div>

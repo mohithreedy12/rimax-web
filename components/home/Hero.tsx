@@ -4,10 +4,11 @@ import BrandWatermark from "@/components/common/BrandWatermark";
 
 /* Short, honest facts shown under the buttons */
 const quickFacts = [
-    "Free consultation",
-    "Team size based on your needs",
+    "1-week free trial",
+    "Month-to-month, no lock-in",
     "Works inside your tools",
     "Support up to 24/7",
+    "English, Hindi & Telugu",
 ];
 
 export default function Hero() {

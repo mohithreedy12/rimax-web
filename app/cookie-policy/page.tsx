@@ -43,13 +43,19 @@ const sections: LegalSection[] = [
         ],
     },
     {
-        title: "5. How to control what's stored",
+        title: "5. Booking a call",
+        body: [
+            "Our \"Book a call\" buttons open a booking page run by Google Calendar. That page is on Google's website and has its own cookies and privacy policy. Our website does not add any cookies when you click the button.",
+        ],
+    },
+    {
+        title: "6. How to control what's stored",
         body: [
             "You can clear cookies and local storage at any time in your browser settings. If you clear your theme choice, the website will simply follow your device's light or dark setting again.",
         ],
     },
     {
-        title: "6. Changes to this policy",
+        title: "7. Changes to this policy",
         body: [
             "If we ever add a tool that uses cookies, we will update this page first. The date at the top of this page shows when it was last changed.",
         ],

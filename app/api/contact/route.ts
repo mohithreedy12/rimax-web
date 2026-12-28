@@ -94,6 +94,17 @@ const ALLOWED_SERVICES = [
     "Other",
 ];
 
+/* "What is this about?" on the form. Older forms may not send it. */
+const ALLOWED_ENQUIRY_TYPES = [
+    "Working with RiMax",
+    "Security or procurement review",
+    "Something else",
+];
+const DEFAULT_ENQUIRY_TYPE = "Working with RiMax";
+
+/* Company is optional on the form, but the ERP needs a value */
+const NO_COMPANY = "Not provided";
+
 const EMAIL_REGEX = /^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$/;
 const PHONE_REGEX = /^[+]?[0-9()\-\s]{7,20}$/;
 
@@ -190,8 +201,9 @@ export async function POST(request: Request) {
         const resend = new Resend(apiKey);
 
         const {
+            enquiryType: rawEnquiryType,
             name,
-            company,
+            company: rawCompany,
             email,
             phone,
             country,
@@ -200,17 +212,26 @@ export async function POST(request: Request) {
             message,
         } = body;
 
+        // Company is optional: treat a missing value as empty
+        const company = typeof rawCompany === "string" ? rawCompany : "";
+
+        // Enquiry type: anything unknown falls back to the default
+        const enquiryType =
+            typeof rawEnquiryType === "string" &&
+            ALLOWED_ENQUIRY_TYPES.includes(rawEnquiryType)
+                ? rawEnquiryType
+                : DEFAULT_ENQUIRY_TYPE;
+
         // Validate required fields
         if (
             typeof name !== "string" ||
-            typeof company !== "string" ||
             typeof email !== "string" ||
             typeof phone !== "string" ||
             typeof country !== "string" ||
             typeof service !== "string" ||
             typeof message !== "string" ||
             name.trim().length < 3 ||
-            company.trim().length < 2 ||
+            (company.trim().length > 0 && company.trim().length < 2) ||
             !EMAIL_REGEX.test(email.trim()) ||
             !PHONE_REGEX.test(phone.trim()) ||
             !country.trim() ||
@@ -252,9 +273,12 @@ export async function POST(request: Request) {
                 .replace(/"/g, "&quot;")
                 .replace(/'/g, "&#39;");
 
+        const companyValue = company.trim() || NO_COMPANY;
+
         const safe = {
+            enquiryType: escapeHtml(enquiryType),
             name: escapeHtml(name.trim()),
-            company: escapeHtml(company.trim()),
+            company: escapeHtml(companyValue),
             email: escapeHtml(email.trim()),
             phone: escapeHtml(phone.trim()),
             country: escapeHtml(country.trim()),
@@ -273,7 +297,7 @@ export async function POST(request: Request) {
         const erpPromise = sendToErp({
             intakeId,
             name: name.trim(),
-            company: company.trim(),
+            company: companyValue,
             email: email.trim(),
             phone: phone.trim(),
             country: country.trim(),
@@ -282,7 +306,10 @@ export async function POST(request: Request) {
                 service === "Other" && typeof otherService === "string"
                     ? otherService.trim()
                     : "",
-            message: message.trim(),
+            message:
+                enquiryType === DEFAULT_ENQUIRY_TYPE
+                    ? message.trim()
+                    : `[${enquiryType}]\n\n${message.trim()}`.slice(0, MAX_LENGTHS.message),
         });
 
         // Send enquiry to RiMax business email
@@ -293,7 +320,10 @@ export async function POST(request: Request) {
 
             replyTo: singleLine(email),
 
-            subject: `New Website Enquiry - ${singleLine(company)}`,
+            subject:
+                enquiryType === DEFAULT_ENQUIRY_TYPE
+                    ? `New Website Enquiry - ${singleLine(companyValue)}`
+                    : `New Website Enquiry (${enquiryType}) - ${singleLine(companyValue)}`,
 
             html: `
                 <div style="font-family:Arial,sans-serif;max-width:650px;margin:auto;color:#1e293b;">
@@ -319,6 +349,15 @@ export async function POST(request: Request) {
                         </p>
 
                         <table style="width:100%;border-collapse:collapse;">
+
+                            <tr>
+                                <td style="padding:12px;border-bottom:1px solid #ddd;">
+                                    <strong>Enquiry Type</strong>
+                                </td>
+                                <td style="padding:12px;border-bottom:1px solid #ddd;">
+                                    ${safe.enquiryType}
+                                </td>
+                            </tr>
 
                             <tr>
                                 <td style="padding:12px;border-bottom:1px solid #ddd;">

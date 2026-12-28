@@ -112,7 +112,15 @@ const sections = [
             },
             {
                 q: "Approved devices only",
-                a: "Client work is done only on company or approved laptops, with screen lock and antivirus turned on.",
+                a: "Client work is done only on company-provided laptops, with screen lock and antivirus turned on.",
+            },
+            {
+                q: "Power and internet backup",
+                a: "Our office has a UPS and a generator, so work keeps going during power cuts, plus a backup internet connection if the main one goes down.",
+            },
+            {
+                q: "Keeping you updated",
+                a: "You get a weekly report and a monthly review call. For urgent issues, we reply within 1 hour during working hours, and within the same working day for everything else.",
             },
             {
                 q: "If something goes wrong",

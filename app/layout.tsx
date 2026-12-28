@@ -104,7 +104,7 @@ const organizationJsonLd = {
         contactType: "sales",
         email: "contact@rimaxtech.com",
         areaServed: ["US", "GB", "NL", "AU", "AE"],
-        availableLanguage: "English",
+        availableLanguage: ["English", "Hindi", "Telugu"],
     },
 };
 

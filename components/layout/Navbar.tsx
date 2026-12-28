@@ -6,6 +6,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { ChevronDown, Menu, X } from "lucide-react";
 import ThemeToggle from "@/components/common/ThemeToggle";
+import { BOOKING_URL } from "@/lib/booking";
 
 /* Each menu item opens its own page.
    "Why RiMax" and "Our Process" now live on the About page. */
@@ -161,6 +162,17 @@ export default function Navbar() {
 
                         <ThemeToggle />
 
+                        {/* Book a call (opens the Google Calendar booking page).
+                            Shown on wide screens only, so the menu doesn't feel crowded */}
+                        <a
+                            href={BOOKING_URL}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="hidden whitespace-nowrap rounded-full border border-blue-700 px-5 py-2.5 text-[15px] font-semibold text-blue-700 transition hover:bg-blue-50 xl:block"
+                        >
+                            Book a call
+                        </a>
+
                         <Link
                             href="/contact"
                             onClick={() => handleNavClick("/contact")}
@@ -239,6 +251,16 @@ export default function Navbar() {
                             >
                                 Talk to us
                             </Link>
+
+                            <a
+                                href={BOOKING_URL}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                onClick={() => setIsOpen(false)}
+                                className="mt-3 rounded-xl border border-blue-700 py-3 text-center font-semibold text-blue-700 transition hover:bg-blue-50"
+                            >
+                                Book a 30-minute call
+                            </a>
 
                         </div>
 

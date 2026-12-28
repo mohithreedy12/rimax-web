@@ -177,6 +177,19 @@ export default function ServiceTiles({
                     })}
                 </div>
 
+                {/* Home page only: point to the full tools list on /services */}
+                {!asPage && (
+                    <div className="mt-10 text-center">
+                        <Link
+                            href="/services#tools"
+                            className="inline-flex items-center gap-2 font-semibold text-blue-700 transition hover:gap-3"
+                        >
+                            See the 40+ tools we work in
+                            <ArrowRight size={18} aria-hidden="true" />
+                        </Link>
+                    </div>
+                )}
+
             </div>
         </section>
     );

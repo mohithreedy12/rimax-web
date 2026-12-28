@@ -11,10 +11,12 @@ import {
     Search,
     ArrowUpRight,
     MessageCircle,
-    Headphones,
-    CheckCircle2,
+    Briefcase,
+    Building2,
+    CalendarDays,
 } from "lucide-react";
 import BrandWatermark from "@/components/common/BrandWatermark";
+import { BOOKING_URL } from "@/lib/booking";
 
 /* ==================================================
    SERVICES
@@ -280,6 +282,7 @@ const matchesCountry = (country: string, rawSearch: string) => {
 ================================================== */
 
 type FormData = {
+    enquiryType: string;
     name: string;
     company: string;
     email: string;
@@ -293,7 +296,15 @@ type FormData = {
 
 type Errors = Partial<Record<keyof FormData, string>>;
 
+/* What the enquiry is about (shown at the top of the form) */
+const enquiryTypes = [
+    "Working with RiMax",
+    "Security or procurement review",
+    "Something else",
+];
+
 const initialForm: FormData = {
+    enquiryType: "Working with RiMax",
     name: "",
     company: "",
     email: "",
@@ -372,7 +383,11 @@ export default function ContactCTA({ asPage = false }: { asPage?: boolean }) {
             newErrors.name = "Please enter your full name.";
         }
 
-        if (formData.company.trim().length < 2) {
+        /* Company is optional, but if it's filled in it must look real */
+        if (
+            formData.company.trim().length > 0 &&
+            formData.company.trim().length < 2
+        ) {
             newErrors.company = "Please enter your company name.";
         }
 
@@ -562,7 +577,7 @@ export default function ContactCTA({ asPage = false }: { asPage?: boolean }) {
             </span>
 
                         <Heading className="mt-5 text-3xl font-extrabold text-gray-900 sm:text-4xl lg:text-5xl">
-                            Let's Discuss Your Business Needs
+                            Let&apos;s Discuss Your Business Needs
                         </Heading>
 
                         <p className="mx-auto mt-5 max-w-2xl text-lg leading-8 text-gray-600">
@@ -588,7 +603,7 @@ export default function ContactCTA({ asPage = false }: { asPage?: boolean }) {
                                 </h3>
 
                                 <p className="mt-2 text-sm leading-6 text-gray-500">
-                                    Fill out the form below and tell us what you're looking for.
+                                    Fill out the form below and tell us what you&apos;re looking for.
                                 </p>
                             </div>
 
@@ -621,6 +636,42 @@ export default function ContactCTA({ asPage = false }: { asPage?: boolean }) {
                                         value={formData.rmx_hp}
                                         onChange={handleChange}
                                     />
+                                </div>
+
+                                {/* ENQUIRY TYPE */}
+
+                                <div>
+                                    <label
+                                        htmlFor="enquiryType"
+                                        className="mb-2 block text-sm font-semibold text-gray-700"
+                                    >
+                                        What is this about?
+                                    </label>
+
+                                    <select
+                                        id="enquiryType"
+                                        name="enquiryType"
+                                        value={formData.enquiryType}
+                                        onChange={handleChange}
+                                        className={inputClass("enquiryType")}
+                                    >
+                                        {enquiryTypes.map((type) => (
+                                            <option key={type} value={type}>
+                                                {type}
+                                            </option>
+                                        ))}
+                                    </select>
+
+                                    <p className="mt-1 text-xs text-gray-500">
+                                        Looking for a job? Email your CV to{" "}
+                                        <a
+                                            href="mailto:hr@rimaxtech.com"
+                                            className="font-medium text-blue-700 hover:underline"
+                                        >
+                                            hr@rimaxtech.com
+                                        </a>
+                                        .
+                                    </p>
                                 </div>
 
                                 {/* NAME + COMPANY */}
@@ -659,7 +710,8 @@ export default function ContactCTA({ asPage = false }: { asPage?: boolean }) {
                                             htmlFor="company"
                                             className="mb-2 block text-sm font-semibold text-gray-700"
                                         >
-                                            Company Name *
+                                            Company Name{" "}
+                                            <span className="font-normal text-gray-500">(optional)</span>
                                         </label>
 
                                         <input
@@ -671,7 +723,8 @@ export default function ContactCTA({ asPage = false }: { asPage?: boolean }) {
                                             value={formData.company}
                                             onChange={handleChange}
                                             className={inputClass("company")}
-                                            {...fieldA11y("company")}
+                                            aria-invalid={Boolean(errors.company)}
+                                            aria-describedby={errors.company ? "company-error" : undefined}
                                         />
 
                                         {errors.company && (
@@ -974,7 +1027,7 @@ export default function ContactCTA({ asPage = false }: { asPage?: boolean }) {
                                 </button>
 
                                 <p className="text-center text-xs leading-5 text-gray-500">
-                                    We'll review your enquiry and get back to you
+                                    We&apos;ll review your enquiry and get back to you
                                     as soon as possible. By submitting this form,
                                     you agree to our{" "}
                                     <a
@@ -984,6 +1037,19 @@ export default function ContactCTA({ asPage = false }: { asPage?: boolean }) {
                                         Privacy Policy
                                     </a>
                                     .
+                                </p>
+
+                                {/* Prefer to talk? */}
+                                <p className="text-center text-sm text-gray-600">
+                                    Prefer to talk?{" "}
+                                    <a
+                                        href={BOOKING_URL}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="font-semibold text-blue-700 underline hover:text-blue-800"
+                                    >
+                                        Book a 30-minute call
+                                    </a>
                                 </p>
 
                             </form>
@@ -1012,7 +1078,7 @@ export default function ContactCTA({ asPage = false }: { asPage?: boolean }) {
                                     <p className="mt-4 leading-7 text-gray-600">
                                         Have a question or a business requirement?
                                         Connect with RiMax Technologies and
-                                        let's explore how we can work together.
+                                        let&apos;s explore how we can work together.
                                     </p>
 
                                 </div>
@@ -1039,6 +1105,33 @@ export default function ContactCTA({ asPage = false }: { asPage?: boolean }) {
 
                                         <p className="mt-1 text-sm text-gray-500">
                                             For business enquiries and consultations
+                                        </p>
+                                    </div>
+
+                                </div>
+
+                                {/* CAREERS */}
+
+                                <div className="mt-4 flex items-start gap-4 rounded-2xl bg-slate-50 p-5">
+
+                                    <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-white text-blue-700 shadow-sm">
+                                        <Briefcase size={23} />
+                                    </div>
+
+                                    <div>
+                                        <h4 className="font-bold text-gray-900">
+                                            Careers
+                                        </h4>
+
+                                        <a
+                                            href="mailto:hr@rimaxtech.com"
+                                            className="mt-1 block break-all text-blue-700 hover:underline"
+                                        >
+                                            hr@rimaxtech.com
+                                        </a>
+
+                                        <p className="mt-1 text-sm text-gray-500">
+                                            Send us your CV
                                         </p>
                                     </div>
 
@@ -1109,6 +1202,30 @@ export default function ContactCTA({ asPage = false }: { asPage?: boolean }) {
 
                                 </div>
 
+                                {/* COMPANY DETAILS (add the CIN here once it arrives) */}
+
+                                <div className="mt-4 flex items-start gap-4 rounded-2xl bg-slate-50 p-5">
+
+                                    <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-white text-blue-700 shadow-sm">
+                                        <Building2 size={23} />
+                                    </div>
+
+                                    <div>
+                                        <h4 className="font-bold text-gray-900">
+                                            Company Details
+                                        </h4>
+
+                                        <p className="mt-1 text-gray-700">
+                                            RiMax Tech Global Solutions Pvt Ltd
+                                        </p>
+
+                                        <p className="mt-1 text-sm text-gray-500">
+                                            Trading as RiMax Technologies · Registered in India
+                                        </p>
+                                    </div>
+
+                                </div>
+
                             </div>
 
                             {/* SECONDARY CTA CARD */}
@@ -1128,36 +1245,50 @@ export default function ContactCTA({ asPage = false }: { asPage?: boolean }) {
                                     </div>
 
                                     <h3 className="text-2xl font-bold">
-                                        Let's Talk About Your Business
+                                        What happens next
                                     </h3>
 
-                                    <p className="mt-4 leading-8 text-blue-100">
-                                        Every business has different support needs.
-                                        Share your requirements and we'll discuss
-                                        an arrangement tailored to your operations.
+                                    <ol className="mt-5 space-y-4">
+                                        {[
+                                            "We read your enquiry and reply by email.",
+                                            "A short call to understand your work, tools and the hours you need covered.",
+                                            "We suggest the right setup and send you a clear proposal. No obligation.",
+                                        ].map((step, index) => (
+                                            <li key={step} className="flex items-start gap-3">
+                                                <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-white/20 text-sm font-bold">
+                                                    {index + 1}
+                                                </span>
+                                                <span className="leading-7 text-blue-100">
+                                                    {step}
+                                                </span>
+                                            </li>
+                                        ))}
+                                    </ol>
+
+                                    <p className="mt-5 text-sm text-blue-100">
+                                        Useful to share: roughly how many messages or tasks
+                                        you handle each month, the tools you use, and your hours.
                                     </p>
 
-                                    <div className="mt-6 flex flex-wrap gap-3">
+                                    <div className="mt-7 flex flex-wrap gap-3">
+                                        <a
+                                            href={BOOKING_URL}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            className="inline-flex items-center gap-2 rounded-xl bg-white px-6 py-3.5 font-bold text-blue-700 transition hover:bg-blue-50"
+                                        >
+                                            <CalendarDays size={19} aria-hidden="true" />
+                                            Book a 30-minute call
+                                        </a>
 
-                    <span className="inline-flex items-center gap-2 rounded-full bg-white/15 px-4 py-2 text-sm">
-                      <CheckCircle2 size={16} />
-                      Flexible Support
-                    </span>
-
-                                        <span className="inline-flex items-center gap-2 rounded-full bg-white/15 px-4 py-2 text-sm">
-                      <CheckCircle2 size={16} />
-                      Custom Solutions
-                    </span>
-
+                                        <a
+                                            href="mailto:contact@rimaxtech.com"
+                                            className="inline-flex items-center gap-2 rounded-xl border border-white/50 px-6 py-3.5 font-bold text-white transition hover:bg-white/10"
+                                        >
+                                            Email Our Team
+                                            <ArrowUpRight size={19} />
+                                        </a>
                                     </div>
-
-                                    <a
-                                        href="mailto:contact@rimaxtech.com"
-                                        className="mt-7 inline-flex items-center gap-2 rounded-xl bg-white px-6 py-3.5 font-bold text-blue-700 transition hover:bg-blue-50"
-                                    >
-                                        Email Our Team
-                                        <ArrowUpRight size={19} />
-                                    </a>
 
                                 </div>
 

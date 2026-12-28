@@ -678,6 +678,7 @@ export default function DigitalMarketingPage() {
                         Scope and pricing are agreed during your free
                         consultation. Ad spend is always separate and paid from
                         your own accounts.
+                        After the free trial and pilot, plans are month-to-month: cancel any time with 30 days&apos; notice.
                     </p>
 
                 </div>

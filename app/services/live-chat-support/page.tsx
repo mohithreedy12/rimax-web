@@ -760,6 +760,7 @@ export default function LiveChatSupportPage() {
                     <p className="mt-6 text-center text-sm leading-6 text-gray-500">
                         Hours, team size and pricing are agreed during your
                         free consultation.
+                        After the free trial and pilot, plans are month-to-month: cancel any time with 30 days&apos; notice.
                     </p>
 
                 </div>
@@ -834,7 +835,7 @@ export default function LiveChatSupportPage() {
                 <div className="relative mx-auto max-w-4xl px-6 text-center">
 
                     <p className="mb-4 text-sm font-bold uppercase tracking-[3px] text-blue-100">
-                        Let's Work Together
+                        Let&apos;s Work Together
                     </p>
 
                     <h2 className="text-3xl font-extrabold leading-tight sm:text-4xl">

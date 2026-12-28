@@ -24,6 +24,7 @@ const quickLinks = [
     /* These two sections now live on the About page */
     { label: "Why RiMax", href: "/about#why-rimax" },
     { label: "Our Process", href: "/about#process" },
+    { label: "Careers", href: "/careers" },
     { label: "Contact", href: "/contact" },
 ];
 

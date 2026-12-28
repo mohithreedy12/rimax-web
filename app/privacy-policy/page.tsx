@@ -79,7 +79,7 @@ const sections: LegalSection[] = [
         list: [
             "Vercel - hosts our website and provides privacy-friendly visitor statistics.",
             "Resend - delivers contact form submissions to our business inbox.",
-            "Google Workspace - hosts our business email.",
+            "Google Workspace - hosts our business email, and Google Calendar handles meeting bookings when you book a call with us.",
         ],
         after: [
             "These providers process information on our behalf and only as needed to provide their services. We may also share information with professional advisers (such as our accountants or lawyers), or with authorities when the law requires it.",

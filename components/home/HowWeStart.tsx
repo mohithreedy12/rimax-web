@@ -1,9 +1,9 @@
 import Link from "next/link";
-import { ArrowRight, PhoneCall, Settings2, Rocket } from "lucide-react";
+import { ArrowRight, PhoneCall, FlaskConical, ClipboardCheck, Rocket } from "lucide-react";
 
 /* ==================================
    HOW WE START (home page)
-   The 3-step short version. The full step-by-step
+   The 4-step short version: consultation, free trial, pilot, scale. The full step-by-step
    process stays on the About page (/about#process).
 ================================== */
 
@@ -14,14 +14,19 @@ const steps = [
         text: "We learn how your business works, which tools you use and what you'd like to hand over.",
     },
     {
-        icon: Settings2,
-        title: "Team set-up",
-        text: "Your RiMax team is trained on your processes and given access to your tools. No new software for you.",
+        icon: FlaskConical,
+        title: "1-week free trial",
+        text: "Your RiMax team works on one service for 5 working days, inside your tools. Free, with no commitment.",
+    },
+    {
+        icon: ClipboardCheck,
+        title: "1-month pilot",
+        text: "We run the work for a month against targets agreed with you, with a report every week.",
     },
     {
         icon: Rocket,
-        title: "Go live",
-        text: "We start handling the work and keep you updated, so you always know what's happening.",
+        title: "Scale up",
+        text: "Happy with the results? Continue month-to-month, with no long contract, and grow at your pace.",
     },
 ];
 
@@ -47,10 +52,10 @@ export default function HowWeStart() {
                     {/* line joining the steps (desktop) */}
                     <div
                         aria-hidden="true"
-                        className="absolute left-[16%] right-[16%] top-14 hidden h-0.5 bg-gradient-to-r from-blue-200 via-orange-200 to-blue-200 md:block"
+                        className="absolute left-[12%] right-[12%] top-14 hidden h-0.5 bg-gradient-to-r from-blue-200 via-orange-200 to-blue-200 lg:block"
                     />
 
-                    <ol className="relative grid gap-6 md:grid-cols-3">
+                    <ol className="relative grid gap-6 md:grid-cols-2 lg:grid-cols-4">
 
                         {steps.map((step, index) => {
                             const Icon = step.icon;

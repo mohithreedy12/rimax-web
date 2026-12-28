@@ -28,7 +28,17 @@ const faqs = [
     {
         question: "How do we get started?",
         answer:
-            "Send us a message through the contact form. We'll set up a free consultation, agree a clear plan, train your team on your business and then go live. The steps are shown above.",
+            "Send us a message or book a 30-minute call. After a free consultation, we agree a clear plan, run a 1-week free trial on one service, then a 1-month pilot before scaling up. The steps are shown above.",
+    },
+    {
+        question: "Do I have to sign a long contract?",
+        answer:
+            "No. You start with a 1-week free trial and a 1-month pilot. After that, plans are month-to-month, and you can cancel any time with 30 days' notice.",
+    },
+    {
+        question: "Which languages does your team speak?",
+        answer:
+            "Our team speaks fluent English and Hindi, and Telugu too. Most of our client work is in English.",
     },
     {
         question: "Can you handle support and marketing together?",
