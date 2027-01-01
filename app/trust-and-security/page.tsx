@@ -13,6 +13,7 @@ import {
     UserCheck,
 } from "lucide-react";
 import { pageMetadata } from "@/lib/seo";
+import { CIN, INCORPORATED, LEGAL_NAME, OPERATIONS_OFFICE, REGISTERED_OFFICE } from "@/lib/company";
 
 /* ==================================
    TRUST & SECURITY  ->  www.rimaxtech.com/trust-and-security
@@ -137,9 +138,11 @@ const sections = [
 /* ---------- Company details ---------- */
 const company = [
     { label: "Brand name", value: "RiMax Technologies" },
-    { label: "Legal entity", value: "RiMax Tech Global Solutions Pvt Ltd" },
-    { label: "Registered in", value: "India" },
-    { label: "Location", value: "Hyderabad, India" },
+    { label: "Legal entity", value: LEGAL_NAME },
+    { label: "CIN", value: CIN },
+    { label: "Incorporated", value: `${INCORPORATED}, India` },
+    { label: "Registered office", value: REGISTERED_OFFICE },
+    { label: "Operations office", value: OPERATIONS_OFFICE },
     { label: "Contact", value: "contact@rimaxtech.com" },
 ];
 

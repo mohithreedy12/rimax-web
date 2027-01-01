@@ -64,6 +64,9 @@ export default function CareersPage() {
                         daily operations for businesses around the world. If you enjoy
                         helping people and doing good work, we&apos;d love to hear from you.
                     </p>
+                    <p className="mt-4 text-sm font-medium text-gray-500">
+                        No open roles are listed right now, but we&apos;re always happy to receive CVs.
+                    </p>
                     <a
                         href={`mailto:${HR_EMAIL}?subject=Job%20application`}
                         className="mt-8 inline-flex items-center gap-2 rounded-xl bg-blue-700 px-7 py-4 font-semibold text-white shadow-lg transition hover:bg-blue-800"

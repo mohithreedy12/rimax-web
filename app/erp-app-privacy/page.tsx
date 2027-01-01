@@ -1,5 +1,6 @@
 import LegalPage, { type LegalSection } from "@/components/common/LegalPage";
 import { pageMetadata } from "@/lib/seo";
+import { CIN, LEGAL_NAME, OPERATIONS_OFFICE, REGISTERED_OFFICE } from "@/lib/company";
 
 export const metadata = pageMetadata({
     path: "/erp-app-privacy",
@@ -14,7 +15,7 @@ export const metadata = pageMetadata({
    Only write things here that are true for the ERP.
 ================================== */
 
-const LAST_UPDATED = "30 December 2026";
+const LAST_UPDATED = "1 January 2027";
 const CONTACT_EMAIL = "contact@rimaxtech.com";
 
 const sections: LegalSection[] = [
@@ -113,7 +114,11 @@ const sections: LegalSection[] = [
     },
     {
         title: "11. Contact",
-        body: ["RiMax Tech Global Solutions Pvt Ltd, Hyderabad, India.", `Email: ${CONTACT_EMAIL}`],
+        body: [
+            `${LEGAL_NAME} (CIN ${CIN}).`,
+            `Registered office: ${REGISTERED_OFFICE}. Operations office: ${OPERATIONS_OFFICE}.`,
+            `Email: ${CONTACT_EMAIL}`,
+        ],
     },
 ];
 

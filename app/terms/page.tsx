@@ -1,5 +1,6 @@
 import LegalPage, { type LegalSection } from "@/components/common/LegalPage";
 import { pageMetadata } from "@/lib/seo";
+import { CIN, LEGAL_NAME, OPERATIONS_OFFICE, REGISTERED_OFFICE } from "@/lib/company";
 
 export const metadata = pageMetadata({
     path: "/terms",
@@ -13,14 +14,14 @@ export const metadata = pageMetadata({
    Update LAST_UPDATED whenever you change this page.
 ================================== */
 
-const LAST_UPDATED = "26 December 2026";
+const LAST_UPDATED = "1 January 2027";
 const CONTACT_EMAIL = "contact@rimaxtech.com";
 
 const sections: LegalSection[] = [
     {
         title: "1. About these terms",
         body: [
-            "These terms apply to your use of www.rimaxtech.com (the \"website\"), run by RiMax Tech Global Solutions Pvt Ltd, which trades as RiMax Technologies (\"RiMax\", \"we\", \"us\"). By using the website, you agree to these terms.",
+            `These terms apply to your use of www.rimaxtech.com (the "website"), run by ${LEGAL_NAME} (CIN ${CIN}), which trades as RiMax Technologies ("RiMax", "we", "us"). By using the website, you agree to these terms.`,
             "Our services to clients are covered by a separate written agreement. If that agreement says something different from these terms, the agreement applies.",
         ],
     },
@@ -81,7 +82,8 @@ const sections: LegalSection[] = [
     {
         title: "10. Contact us",
         body: [
-            "RiMax Tech Global Solutions Pvt Ltd (RiMax Technologies), Hyderabad, India.",
+            `${LEGAL_NAME} (RiMax Technologies). CIN: ${CIN}.`,
+            `Registered office: ${REGISTERED_OFFICE}. Operations office: ${OPERATIONS_OFFICE}.`,
             `Email: ${CONTACT_EMAIL}`,
         ],
     },

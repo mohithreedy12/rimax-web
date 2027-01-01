@@ -3,6 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { CIN, LEGAL_NAME, REGISTERED_OFFICE } from "@/lib/company";
 import {
     Mail,
     MapPin,
@@ -267,10 +268,15 @@ export default function Footer() {
 
                     <div className="flex flex-col items-center gap-2 text-sm text-gray-400 md:flex-row md:gap-4">
 
-                        <p>
-                            © {new Date().getFullYear()} RiMax Technologies, a brand of{" "}
-                            RiMax Tech Global Solutions Pvt Ltd. All rights reserved.
-                        </p>
+                        <div>
+                            <p>
+                                © {new Date().getFullYear()} RiMax Technologies, a brand of{" "}
+                                {LEGAL_NAME}. All rights reserved.
+                            </p>
+                            <p className="mt-1 text-xs text-gray-500">
+                                CIN {CIN} · Registered office: {REGISTERED_OFFICE}
+                            </p>
+                        </div>
 
                         <span className="hidden text-slate-700 md:inline" aria-hidden="true">
                             |

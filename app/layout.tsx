@@ -90,6 +90,12 @@ const organizationJsonLd = {
     "@type": "Organization",
     name: "RiMax Technologies",
     legalName: "RiMax Tech Global Solutions Pvt Ltd",
+    identifier: {
+        "@type": "PropertyValue",
+        propertyID: "CIN",
+        value: "U82200AP2026PTC130381",
+    },
+    foundingDate: "2026-12-31",
     url: SITE_URL,
     logo: `${SITE_URL}/logos/rimax-icon-512.png`,
     email: "contact@rimaxtech.com",

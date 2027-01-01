@@ -253,7 +253,7 @@ export default function BusinessOperationsPage() {
                         </p>
 
                         <h1 className="text-4xl font-extrabold leading-tight text-gray-900 sm:text-5xl lg:text-6xl">
-                            Hand over the busywork,
+                            Hand over the busywork,{" "}
                             <span className="block text-purple-700">
                                 keep the business
                             </span>
@@ -677,7 +677,12 @@ export default function BusinessOperationsPage() {
                     <p className="mt-5 text-center text-sm text-gray-500">
                         Hours, team size and pricing are agreed during your
                         free consultation.
-                        After the free trial and pilot, plans are month-to-month: cancel any time with 30 days&apos; notice.
+                        Start with a{" "}
+                        <Link href="/about#process" className="font-semibold text-gray-700 underline hover:text-gray-900">
+                            1-week free trial
+                        </Link>{" "}
+                        (5 working days on one service), then a 1-month pilot. After that,
+                        plans are month-to-month with 30 days&apos; notice.
                     </p>
 
                 </div>

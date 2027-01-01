@@ -17,6 +17,7 @@ import {
 } from "lucide-react";
 import BrandWatermark from "@/components/common/BrandWatermark";
 import { BOOKING_URL } from "@/lib/booking";
+import { CIN, LEGAL_NAME } from "@/lib/company";
 
 /* ==================================================
    SERVICES
@@ -1027,8 +1028,8 @@ export default function ContactCTA({ asPage = false }: { asPage?: boolean }) {
                                 </button>
 
                                 <p className="text-center text-xs leading-5 text-gray-500">
-                                    We&apos;ll review your enquiry and get back to you
-                                    as soon as possible. By submitting this form,
+                                    We reply to every enquiry within 1 working day.
+                                    By submitting this form,
                                     you agree to our{" "}
                                     <a
                                         href="/privacy-policy"
@@ -1037,19 +1038,6 @@ export default function ContactCTA({ asPage = false }: { asPage?: boolean }) {
                                         Privacy Policy
                                     </a>
                                     .
-                                </p>
-
-                                {/* Prefer to talk? */}
-                                <p className="text-center text-sm text-gray-600">
-                                    Prefer to talk?{" "}
-                                    <a
-                                        href={BOOKING_URL}
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                        className="font-semibold text-blue-700 underline hover:text-blue-800"
-                                    >
-                                        Book a 30-minute call
-                                    </a>
                                 </p>
 
                             </form>
@@ -1147,7 +1135,7 @@ export default function ContactCTA({ asPage = false }: { asPage?: boolean }) {
 
                                     <div>
                                         <h4 className="font-bold text-gray-900">
-                                            Headquarters
+                                            Operations Office
                                         </h4>
 
                                         <p className="mt-1 text-gray-700">
@@ -1196,13 +1184,14 @@ export default function ContactCTA({ asPage = false }: { asPage?: boolean }) {
                                         </p>
 
                                         <p className="mt-1 text-sm text-gray-500">
-                                            Client support available up to 24/7
+                                            These are our sales and admin hours. Support for
+                                            your customers runs on your schedule, up to 24/7.
                                         </p>
                                     </div>
 
                                 </div>
 
-                                {/* COMPANY DETAILS (add the CIN here once it arrives) */}
+                                {/* COMPANY DETAILS (values live in lib/company.ts) */}
 
                                 <div className="mt-4 flex items-start gap-4 rounded-2xl bg-slate-50 p-5">
 
@@ -1216,11 +1205,19 @@ export default function ContactCTA({ asPage = false }: { asPage?: boolean }) {
                                         </h4>
 
                                         <p className="mt-1 text-gray-700">
-                                            RiMax Tech Global Solutions Pvt Ltd
+                                            {LEGAL_NAME}
                                         </p>
 
                                         <p className="mt-1 text-sm text-gray-500">
-                                            Trading as RiMax Technologies · Registered in India
+                                            Trading as RiMax Technologies
+                                        </p>
+
+                                        <p className="mt-1 text-sm text-gray-500">
+                                            CIN {CIN}
+                                        </p>
+
+                                        <p className="mt-1 text-sm text-gray-500">
+                                            Registered office: Kurnool, Andhra Pradesh
                                         </p>
                                     </div>
 

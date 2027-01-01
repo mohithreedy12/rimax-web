@@ -1,5 +1,6 @@
 import LegalPage, { type LegalSection } from "@/components/common/LegalPage";
 import { pageMetadata } from "@/lib/seo";
+import { CIN, LEGAL_NAME, OPERATIONS_OFFICE, REGISTERED_OFFICE } from "@/lib/company";
 
 export const metadata = pageMetadata({
     path: "/privacy-policy",
@@ -14,14 +15,14 @@ export const metadata = pageMetadata({
    Only write things here that are true for RiMax.
 ================================== */
 
-const LAST_UPDATED = "26 December 2026";
+const LAST_UPDATED = "1 January 2027";
 const CONTACT_EMAIL = "contact@rimaxtech.com";
 
 const sections: LegalSection[] = [
     {
         title: "1. Who we are",
         body: [
-            "RiMax Technologies is a brand of RiMax Tech Global Solutions Pvt Ltd, a company registered in India (\"RiMax\", \"we\", \"us\"). We provide customer support, business operations and digital marketing services. We are based in Hyderabad, India, and work with businesses in the USA, UK, Netherlands, Australia and the Middle East.",
+            `RiMax Technologies is a brand of ${LEGAL_NAME}, a company registered in India (CIN ${CIN}) ("RiMax", "we", "us"), with its registered office in ${REGISTERED_OFFICE}. We provide customer support, business operations and digital marketing services from our operations office in Hyderabad, India, and work with businesses in the USA, UK, Netherlands, Australia and the Middle East.`,
             "This policy covers two things: the personal information we collect for our own business (for example, through this website), and the personal information we handle on behalf of our clients when we work for them.",
         ],
     },
@@ -148,7 +149,8 @@ const sections: LegalSection[] = [
     {
         title: "17. Contact us",
         body: [
-            "RiMax Tech Global Solutions Pvt Ltd (RiMax Technologies), Hyderabad, India.",
+            `${LEGAL_NAME} (RiMax Technologies). CIN: ${CIN}.`,
+            `Registered office: ${REGISTERED_OFFICE}. Operations office: ${OPERATIONS_OFFICE}.`,
             `Email: ${CONTACT_EMAIL}`,
         ],
     },

@@ -184,7 +184,7 @@ export default function ServiceTiles({
                             href="/services#tools"
                             className="inline-flex items-center gap-2 font-semibold text-blue-700 transition hover:gap-3"
                         >
-                            See the 40+ tools we work in
+                            See the 45+ tools we work in
                             <ArrowRight size={18} aria-hidden="true" />
                         </Link>
                     </div>
